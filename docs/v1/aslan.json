@@ -1,33 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-11-28T20:30:14+03:00",
+ "updated": "2026-11-29T05:07:54+03:00",
  "days": [
-  {
-   "date": "2026-11-27",
-   "focus": "İçsel Arınma",
-   "short": "Zihnindeki ağırlıkları bırakıp evinde huzurlu anlar yarat.",
-   "text": "Kendi kabuğuna çekilip ailevi meseleleri ya da geçmiş duyguları sakince gözden geçirmek isteyebilirsin. Uzak hedefler veya katı inançlar zihninde baskı yaratabilir; olayları akışına bırakmayı dene. Evinde oluşturacağın sakin bir köşe, düşüncelerini toparlaman için gereken alanı sağlayacaktır. Birtakım kararları aceleye getirmeden iç sesini dinlemek en doğrusu olur.",
-   "motivation": "İç sesine alan aç.",
-   "basis": "12. evindeki Ay'ın 4. evdeki Merkür ile üçgen ve 9. evdeki Satürn ile kare açısı.",
-   "sky_events": [
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 5°07'",
-    "Ay Yengeç'te 13°50'",
-    "Merkür Akrep'te 16°55'",
-    "Venüs Terazi'de 26°08'",
-    "Mars Başak'ta 0°33'",
-    "Jüpiter Aslan'da 26°37'",
-    "Satürn Koç'ta 8°05' ℞",
-    "Uranüs İkizler'de 3°36' ℞",
-    "Neptün Koç'ta 1°41' ℞",
-    "Plüton Kova'da 3°29'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-11-28",
    "focus": "Kendini Gösterme",
@@ -234,6 +209,30 @@
     "Uranüs İkizler'de 3°16' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°39'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2026-12-06",
+   "focus": "Yaratıcı Heves",
+   "short": "Yaratıcı fikirlerini hayata geçirecek pratik adımlar at.",
+   "text": "Zihnini canlandıracak keyifli fikirlere ve sanatsal uğraşlara yönelme arzun belirginleşiyor. Yaratıcılığını ortaya koyabileceğin projelere başlamak motivasyonunu tazeleyecektir. Bütçeni sarsacak ani heveslere karşı dikkatli kalarak eğlenceli üretimlere odaklanabilirsin. Uzun süredir ertelediğin bir hobine zaman ayırıp içindeki üretkenliği görünür kıl.",
+   "motivation": "Üretken heves neşeni besler.",
+   "basis": "Merkür'ün 5. evine geçişi ve neşeli ifadeyi desteklemesi.",
+   "sky_events": [
+    "Merkür bugün Yay'a geçiyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 14°14'",
+    "Ay Akrep'te 14°40'",
+    "Merkür Yay'da 0°01'",
+    "Venüs Akrep'te 1°20'",
+    "Mars Başak'ta 3°50'",
+    "Jüpiter Aslan'da 26°57'",
+    "Satürn Koç'ta 7°56' ℞",
+    "Uranüs İkizler'de 3°14' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°40'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

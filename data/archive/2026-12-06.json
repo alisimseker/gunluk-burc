@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-11-29T05:07:54+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 14°14'",
+   "Ay Akrep'te 14°40'",
+   "Merkür Yay'da 0°01'",
+   "Venüs Akrep'te 1°20'",
+   "Mars Başak'ta 3°50'",
+   "Jüpiter Aslan'da 26°57'",
+   "Satürn Koç'ta 7°56' ℞",
+   "Uranüs İkizler'de 3°14' ℞",
+   "Neptün Koç'ta 1°37' ℞",
+   "Plüton Kova'da 3°40'"
+  ],
+  "events": [
+   "Merkür bugün Yay'a geçiyor."
+  ],
+  "moon_phase": "Küçülen Hilal"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Öğrenme Merakı",
+   "short": "Ufkunu açacak yeni bilgilere odaklan, büyük resmi gör.",
+   "text": "Merak ettiğin bir konuyu derinlemesine araştırmak zihnine tazelik katabilir. Merkür'ün yeni seyahatiyle birlikte ufkunu açacak felsefi veya eğitsel konulara yönelmek isteyebilirsin. Günlük işlerini toparlarken anlık telaşlara kapılmak yerine büyük resme odaklan. Bugün kendine yeni bir kitap seçebilir veya seni geliştirecek bir seminer programına göz atabilirsin.",
+   "motivation": "Öğrenme hevesi ufkunu açar.",
+   "basis": "Merkür'ün 9. evine geçişi ve 1. evindeki Neptün ile yaptığı üçgen açı."
+  },
+  "boga": {
+   "focus": "Maddi Netlik",
+   "short": "Paylaşılan bütçeyi açıkça konuşarak zihnini rahatlat.",
+   "text": "Paylaşılan kaynaklar ve bütçe planları zihninde daha net bir çerçeveye oturuyor. Harcamalar konusunda dürtüsel davranmak yerine hesap defterini açıp gerçek rakamları görmek güven verecektir. Yakın bağ kurduğun insanlarla parasal detayları açıkça konuşmaktan çekinme. Akşam saatlerini gereksiz masrafları gözden geçirip sadeleştirmeye ayırabilirsin.",
+   "motivation": "Maddi açıklık kafayı rahatlatır.",
+   "basis": "Merkür'ün ortak kaynakları simgeleyen 8. evine geçişi."
+  },
+  "ikizler": {
+   "focus": "Açık Diyalog",
+   "short": "İkili görüşmelerde açık ve dinleyici bir dil benimse.",
+   "text": "Birlikte yürüdüğün insanlarla kurduğun iletişimde yeni bir sayfa açılıyor. Merkür'ün karşıt burcuna geçişi, karşındaki kişilerin fikirlerini daha dikkatli dinlemeni gerektirebilir. Ev içindeki aceleci tavırlardan kaçınarak uzlaşmacı bir dil benimsemek işleri kolaylaştırır. Önemli bir anlaşma veya ortak karar varsa, tüm maddeleri sakin kafayla konuşmayı dene.",
+   "motivation": "Karşılıklı dinlemek çözümü kolaylaştırır.",
+   "basis": "Yönetici gezegenin Merkür'ün 7. evine geçiş yapması."
+  },
+  "yengec": {
+   "focus": "Çalışma Çizelgesi",
+   "short": "Günlük akışını organize ederek zihnine ferahlık kat.",
+   "text": "Günlük iş akışını yeniden planlamak ve ertelediğin detayları listelemek için elverişli bir gündesin. Merkür'ün çalışma alanına geçişi, zihnini organize etmene ve pratik çözümler üretmene yardımcı oluyor. Yakın çevrenle ani tartışmalara girmeden kendi işine odaklanman enerjini korur. Bedenini dinlendirecek hafif bir beslenme planı oluşturup masanı düzenleyebilirsin.",
+   "motivation": "Tertipli zihin gününü hafifletir.",
+   "basis": "Merkür'ün günlük işler ve sağlık alanını simgeleyen 6. evine girişi."
+  },
+  "aslan": {
+   "focus": "Yaratıcı Heves",
+   "short": "Yaratıcı fikirlerini hayata geçirecek pratik adımlar at.",
+   "text": "Zihnini canlandıracak keyifli fikirlere ve sanatsal uğraşlara yönelme arzun belirginleşiyor. Yaratıcılığını ortaya koyabileceğin projelere başlamak motivasyonunu tazeleyecektir. Bütçeni sarsacak ani heveslere karşı dikkatli kalarak eğlenceli üretimlere odaklanabilirsin. Uzun süredir ertelediğin bir hobine zaman ayırıp içindeki üretkenliği görünür kıl.",
+   "motivation": "Üretken heves neşeni besler.",
+   "basis": "Merkür'ün 5. evine geçişi ve neşeli ifadeyi desteklemesi."
+  },
+  "basak": {
+   "focus": "Aile Sohbetleri",
+   "short": "Evindeki düzeni tazeleyerek sakinliğini koru.",
+   "text": "Evin ve ailenle ilgili meseleleri masaya yatırıp sakin çözümler arayacağın bir gün. Merkür'ün yuva alanına geçmesiyle birlikte yaşam alanında düzenleme yapmak veya aile fertleriyle fikir alışverişinde bulunmak öne çıkıyor. Kendi isteklerinde aşırı ısrarcı olmadan herkesi dinleyen bir tavır benimsemelisin. Akşamı evinde sakin bir düzenleme yaparak değerlendirebilirsin.",
+   "motivation": "Sakin yuva kalbe güçtür.",
+   "basis": "Yönetici gezegenin Merkür'ün 4. evine geçişi."
+  },
+  "terazi": {
+   "focus": "Yazılı İletişim",
+   "short": "Yarım kalan yazışmaları toparlayıp zihnini berraklaştır.",
+   "text": "Düşüncelerini aktarırken daha hevesli ve meraklı olacağın bir döneme adım atıyorsun. Merkür'ün zihinsel evine geçişi, yeni yazışmalar, kısa planlar ve kardeşlerle temasları hareketlendirebilir. Arka planda biriken huzursuzlukları büyütmek yerine elindeki somut metinlere ve işlere yoğunlaş. Yarım kalmış bir yazışmayı tamamlamak ya da yeni bir konu hakkında notlar almak için uygun.",
+   "motivation": "Yazılı düşünceler zihni berraklaştırır.",
+   "basis": "Merkür'ün 3. evine geçmesi ve zihinsel hızı artırması."
+  },
+  "akrep": {
+   "focus": "Kazanç Planlaması",
+   "short": "Maddi yeteneklerine odaklanıp bütçeni sağlama al.",
+   "text": "Burcundaki Ay hislerini keskinleştirirken, Merkür'ün para alanına geçişi kazançlarını akılcı yönetme isteğini artırıyor. Sahip olduğun bilgi ve yetenekleri gelire dönüştürme konusunda taze fikirler üretebilirsin. Sosyal çevrende oluşabilecek ani gerginliklere kapılmadan kendi kaynaklarına odaklan. Önümüzdeki günlerin harcama dengesini netleştirecek pratik bir plan hazırlayabilirsin.",
+   "motivation": "Akılcı plan güvence sağlar.",
+   "basis": "Merkür'ün para ve maddi kazanımları temsil eden 2. evine geçişi."
+  },
+  "yay": {
+   "focus": "Zihinsel Canlanma",
+   "short": "Fikirlerini açıkça ifade et, hedeflerini somutlaştır.",
+   "text": "Zihnindeki suskunluk yerini sözcüklerin akıcılığına ve ifade isteğine bırakıyor. Merkür'ün burcuna geçmesiyle birlikte kendini ve düşüncelerini daha dolaysız aktarma fırsatı bulacaksın. Kariyer alanında ani çıkışlar yapmaktan kaçınarak mantıklı öneriler sunman itibarını korur. Aklındaki projeleri kağıda dökerek somut bir yol haritası çıkarmaya başlayabilirsin.",
+   "motivation": "Net kelimeler yönünü belirler.",
+   "basis": "Merkür'ün bugün 1. evine adım atması."
+  },
+  "oglak": {
+   "focus": "Stratejik Tefekkür",
+   "short": "Stratejilerini sessizlikte olgunlaştırıp sakin kal.",
+   "text": "Düşüncelerini bir süreliğine dış dünyadan çekip içsel muhasebe yapma ihtiyacı duyabilirsin. Merkür'ün 12. evine geçişi, stratejilerini perde arkasında olgunlaştırmak için elverişli bir zemin sunuyor. Uzak hedeflerinle ilgili acele kararlar almadan önce gözlemci kalmayı tercih etmelisin. Günün yorgunluğunu atmak için sessiz bir ortamda zihnini dinlendirecek notlar alabilirsin.",
+   "motivation": "Sessiz tefekkür stratejiyi güçlendirir.",
+   "basis": "Merkür'ün iç dünyayı temsil eden 12. evine geçmesi."
+  },
+  "kova": {
+   "focus": "Gelecek Tasarısı",
+   "short": "Dostlarınla fikir alışverişi yapıp yeni yollar keşfet.",
+   "text": "Ortak hedeflere sahip olduğun insanlarla fikir teatisi yapmak sana taze bir bakış açısı sunabilir. Merkür'ün 11. evine geçişiyle birlikte geleceğe dönük planlarını dostlarınla tartışmak isteyebilirsin. Maddi paylaşımlarda fevri tepkilerden uzak durup yapıcı bir yaklaşım geliştirmelisin. İlgilendiğin bir topluluk veya çalışma varsa, oradaki sürece katkı sunacak bir öneri geliştirebilirsin.",
+   "motivation": "Birlikte üretilen fikirler yeşerir.",
+   "basis": "Merkür'ün umutlar ve sosyal topluluklar evi olan 11. eve geçişi."
+  },
+  "balik": {
+   "focus": "Mesleki Konuşmalar",
+   "short": "Kariyer hedeflerini netleştirip profesyonel adımlar at.",
+   "text": "Mesleki hedeflerin ve sorumluluklarınla ilgili iletişim trafiği belirgin şekilde hızlanıyor. Merkür'ün 10. evine geçişi, üstlerinle veya iş çevrenle yapacağın görüşmelerde mantıklı tezler sunmanı destekliyor. İkili ilişkilerde fevri tavırlardan kaçınıp profesyonel sınırlarını korumaya özen göstermelisin. Geleceğe dönük bir kariyer adımını netleştirmek için bugün somut bir taslak hazırlayabilirsin.",
+   "motivation": "Mesleki ciddiyet yolu açar.",
+   "basis": "Merkür'ün kariyer ve statü evi olan 10. eve geçiş yapması."
+  }
+ }
+}

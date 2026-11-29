@@ -1,33 +1,8 @@
 {
  "sign": "terazi",
  "name": "Terazi",
- "updated": "2026-11-28T20:30:14+03:00",
+ "updated": "2026-11-29T05:07:54+03:00",
  "days": [
-  {
-   "date": "2026-11-27",
-   "focus": "Mesleki Değerler",
-   "short": "Hedeflerini kendi değerinle örtüşen temeller üzerine kur.",
-   "text": "Toplumsal duruşun ve hedeflerinle ilgili konularda maddi güvenliğini gözeten kararlar alabilirsin. İkili ilişkilerinde ya da ortaklıklarda karşılaştığın katı talepler seni zorlayabilir; sakinliğini korumalısın. Kendi yeteneklerini ve değerini doğru tanımlayarak iş görüşmelerinde sağlam bir zemin bulabilirsin. Profesyonel adımlarını ölçülü ve net tutman fayda sağlar.",
-   "motivation": "Duruşunla değerine sahip çık.",
-   "basis": "10. evindeki Ay'ın 2. evdeki Merkür ile üçgen ve 7. evdeki Satürn ile kare açısı.",
-   "sky_events": [
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 5°07'",
-    "Ay Yengeç'te 13°50'",
-    "Merkür Akrep'te 16°55'",
-    "Venüs Terazi'de 26°08'",
-    "Mars Başak'ta 0°33'",
-    "Jüpiter Aslan'da 26°37'",
-    "Satürn Koç'ta 8°05' ℞",
-    "Uranüs İkizler'de 3°36' ℞",
-    "Neptün Koç'ta 1°41' ℞",
-    "Plüton Kova'da 3°29'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-11-28",
    "focus": "Gelecek Umutları",
@@ -234,6 +209,30 @@
     "Uranüs İkizler'de 3°16' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°39'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2026-12-06",
+   "focus": "Yazılı İletişim",
+   "short": "Yarım kalan yazışmaları toparlayıp zihnini berraklaştır.",
+   "text": "Düşüncelerini aktarırken daha hevesli ve meraklı olacağın bir döneme adım atıyorsun. Merkür'ün zihinsel evine geçişi, yeni yazışmalar, kısa planlar ve kardeşlerle temasları hareketlendirebilir. Arka planda biriken huzursuzlukları büyütmek yerine elindeki somut metinlere ve işlere yoğunlaş. Yarım kalmış bir yazışmayı tamamlamak ya da yeni bir konu hakkında notlar almak için uygun.",
+   "motivation": "Yazılı düşünceler zihni berraklaştırır.",
+   "basis": "Merkür'ün 3. evine geçmesi ve zihinsel hızı artırması.",
+   "sky_events": [
+    "Merkür bugün Yay'a geçiyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 14°14'",
+    "Ay Akrep'te 14°40'",
+    "Merkür Yay'da 0°01'",
+    "Venüs Akrep'te 1°20'",
+    "Mars Başak'ta 3°50'",
+    "Jüpiter Aslan'da 26°57'",
+    "Satürn Koç'ta 7°56' ℞",
+    "Uranüs İkizler'de 3°14' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°40'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

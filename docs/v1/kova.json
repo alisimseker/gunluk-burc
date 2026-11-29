@@ -1,33 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-11-28T20:30:14+03:00",
+ "updated": "2026-11-29T05:07:54+03:00",
  "days": [
-  {
-   "date": "2026-11-27",
-   "focus": "Çalışma Disiplini",
-   "short": "Günlük işlerini titizlikle tamamlayıp hedefine sadık kal.",
-   "text": "Mesleki hedeflerini günlük iş akışınla uyumlu hale getirmek için sezgisel ve pratik bir zemin bulabilirsin. Yakın çevrenden gelen katı eleştiriler veya iletişimdeki pürüzler hevesini kırmasın. Görevlerini adım adım tamamlamak zihinsel yorgunluğunu bertaraf edecektir. Sağlığına ve bedeninin ihtiyaçlarına kulak verip çalışma masanı düzenlemek sana hafiflik kazandırır.",
-   "motivation": "Adım adım düzen kur.",
-   "basis": "6. evindeki Ay'ın 10. evdeki Merkür ile üçgen ve 3. evdeki Satürn ile kare açısı.",
-   "sky_events": [
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 5°07'",
-    "Ay Yengeç'te 13°50'",
-    "Merkür Akrep'te 16°55'",
-    "Venüs Terazi'de 26°08'",
-    "Mars Başak'ta 0°33'",
-    "Jüpiter Aslan'da 26°37'",
-    "Satürn Koç'ta 8°05' ℞",
-    "Uranüs İkizler'de 3°36' ℞",
-    "Neptün Koç'ta 1°41' ℞",
-    "Plüton Kova'da 3°29'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-11-28",
    "focus": "İkili Dengeler",
@@ -234,6 +209,30 @@
     "Uranüs İkizler'de 3°16' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°39'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2026-12-06",
+   "focus": "Gelecek Tasarısı",
+   "short": "Dostlarınla fikir alışverişi yapıp yeni yollar keşfet.",
+   "text": "Ortak hedeflere sahip olduğun insanlarla fikir teatisi yapmak sana taze bir bakış açısı sunabilir. Merkür'ün 11. evine geçişiyle birlikte geleceğe dönük planlarını dostlarınla tartışmak isteyebilirsin. Maddi paylaşımlarda fevri tepkilerden uzak durup yapıcı bir yaklaşım geliştirmelisin. İlgilendiğin bir topluluk veya çalışma varsa, oradaki sürece katkı sunacak bir öneri geliştirebilirsin.",
+   "motivation": "Birlikte üretilen fikirler yeşerir.",
+   "basis": "Merkür'ün umutlar ve sosyal topluluklar evi olan 11. eve geçişi.",
+   "sky_events": [
+    "Merkür bugün Yay'a geçiyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 14°14'",
+    "Ay Akrep'te 14°40'",
+    "Merkür Yay'da 0°01'",
+    "Venüs Akrep'te 1°20'",
+    "Mars Başak'ta 3°50'",
+    "Jüpiter Aslan'da 26°57'",
+    "Satürn Koç'ta 7°56' ℞",
+    "Uranüs İkizler'de 3°14' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°40'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

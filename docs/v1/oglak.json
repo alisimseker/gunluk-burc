@@ -1,33 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-11-28T20:30:14+03:00",
+ "updated": "2026-11-29T05:07:54+03:00",
  "days": [
-  {
-   "date": "2026-11-27",
-   "focus": "Ortak Hedefler",
-   "short": "İş birliklerinde yapıcı kalarak evdeki dengeyi gözet.",
-   "text": "Sosyal çevrenle ve iş birliklerinde kurduğun temaslarda anlayışlı bir dil hakim olabilir. Ev içindeki sorumluluklar ya da ailevi talepler ile karşındaki insanların beklentileri arasında kalabilirsin. Herkesi aynı anda memnun etmeye çalışmak yerine önceliklerini netleştirmelisin. İkili bir diyaloğu dostça bir zeminde sürdürmek sana manevi destek sunacaktır.",
-   "motivation": "Önceliklerini bilerek köprüler kur.",
-   "basis": "7. evindeki Ay'ın 11. evdeki Merkür ile üçgen ve 4. evdeki Satürn ile kare açısı.",
-   "sky_events": [
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 5°07'",
-    "Ay Yengeç'te 13°50'",
-    "Merkür Akrep'te 16°55'",
-    "Venüs Terazi'de 26°08'",
-    "Mars Başak'ta 0°33'",
-    "Jüpiter Aslan'da 26°37'",
-    "Satürn Koç'ta 8°05' ℞",
-    "Uranüs İkizler'de 3°36' ℞",
-    "Neptün Koç'ta 1°41' ℞",
-    "Plüton Kova'da 3°29'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-11-28",
    "focus": "Duygusal Derinlik",
@@ -234,6 +209,30 @@
     "Uranüs İkizler'de 3°16' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°39'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2026-12-06",
+   "focus": "Stratejik Tefekkür",
+   "short": "Stratejilerini sessizlikte olgunlaştırıp sakin kal.",
+   "text": "Düşüncelerini bir süreliğine dış dünyadan çekip içsel muhasebe yapma ihtiyacı duyabilirsin. Merkür'ün 12. evine geçişi, stratejilerini perde arkasında olgunlaştırmak için elverişli bir zemin sunuyor. Uzak hedeflerinle ilgili acele kararlar almadan önce gözlemci kalmayı tercih etmelisin. Günün yorgunluğunu atmak için sessiz bir ortamda zihnini dinlendirecek notlar alabilirsin.",
+   "motivation": "Sessiz tefekkür stratejiyi güçlendirir.",
+   "basis": "Merkür'ün iç dünyayı temsil eden 12. evine geçmesi.",
+   "sky_events": [
+    "Merkür bugün Yay'a geçiyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 14°14'",
+    "Ay Akrep'te 14°40'",
+    "Merkür Yay'da 0°01'",
+    "Venüs Akrep'te 1°20'",
+    "Mars Başak'ta 3°50'",
+    "Jüpiter Aslan'da 26°57'",
+    "Satürn Koç'ta 7°56' ℞",
+    "Uranüs İkizler'de 3°14' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°40'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

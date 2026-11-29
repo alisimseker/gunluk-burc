@@ -1,33 +1,8 @@
 {
  "sign": "yengec",
  "name": "Yengeç",
- "updated": "2026-11-28T20:30:14+03:00",
+ "updated": "2026-11-29T05:07:54+03:00",
  "days": [
-  {
-   "date": "2026-11-27",
-   "focus": "Yaratıcı İfade",
-   "short": "Kendi hislerine kulak vererek yaratıcı tarafını görünür kıl.",
-   "text": "Kendi isteklerine ve sana keyif veren yaratıcı uğraşlara odaklanmak ruhunu canlandırabilir. Kariyerinde hissettiğin görev baskısı seni kısıtlamış gibi hissettirse de yaratıcılığın çıkış kapısı sunuyor. Fikirlerini ertelemeden kağıda dökmek veya sevdiklerinle paylaşmak rahatlatıcı olacaktır. Görevlerinle kişisel tutkuların arasında makul bir denge kurmaya çalış.",
-   "motivation": "İçindeki coşkuyu ciddiyetle besle.",
-   "basis": "1. evindeki Ay'ın 5. evdeki Merkür ile üçgen ve 10. evdeki Satürn ile kare açısı.",
-   "sky_events": [
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 5°07'",
-    "Ay Yengeç'te 13°50'",
-    "Merkür Akrep'te 16°55'",
-    "Venüs Terazi'de 26°08'",
-    "Mars Başak'ta 0°33'",
-    "Jüpiter Aslan'da 26°37'",
-    "Satürn Koç'ta 8°05' ℞",
-    "Uranüs İkizler'de 3°36' ℞",
-    "Neptün Koç'ta 1°41' ℞",
-    "Plüton Kova'da 3°29'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-11-28",
    "focus": "Öz Değer ve Bütçe",
@@ -234,6 +209,30 @@
     "Uranüs İkizler'de 3°16' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°39'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2026-12-06",
+   "focus": "Çalışma Çizelgesi",
+   "short": "Günlük akışını organize ederek zihnine ferahlık kat.",
+   "text": "Günlük iş akışını yeniden planlamak ve ertelediğin detayları listelemek için elverişli bir gündesin. Merkür'ün çalışma alanına geçişi, zihnini organize etmene ve pratik çözümler üretmene yardımcı oluyor. Yakın çevrenle ani tartışmalara girmeden kendi işine odaklanman enerjini korur. Bedenini dinlendirecek hafif bir beslenme planı oluşturup masanı düzenleyebilirsin.",
+   "motivation": "Tertipli zihin gününü hafifletir.",
+   "basis": "Merkür'ün günlük işler ve sağlık alanını simgeleyen 6. evine girişi.",
+   "sky_events": [
+    "Merkür bugün Yay'a geçiyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 14°14'",
+    "Ay Akrep'te 14°40'",
+    "Merkür Yay'da 0°01'",
+    "Venüs Akrep'te 1°20'",
+    "Mars Başak'ta 3°50'",
+    "Jüpiter Aslan'da 26°57'",
+    "Satürn Koç'ta 7°56' ℞",
+    "Uranüs İkizler'de 3°14' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°40'"
    ],
    "moon_phase": "Küçülen Hilal"
   }
