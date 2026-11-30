@@ -1,36 +1,8 @@
 {
  "sign": "akrep",
  "name": "Akrep",
- "updated": "2026-11-29T20:46:25+03:00",
+ "updated": "2026-11-30T05:57:21+03:00",
  "days": [
-  {
-   "date": "2026-11-28",
-   "focus": "Kariyer Odağı",
-   "short": "Mesleki hedeflerinde netleşmek görünürlüğünü artıracaktır.",
-   "text": "Günün ilk saatlerindeki uzak hevesler, Ay'ın tepe noktana geçişiyle somut sorumluluklara dönüşüyor. Burcundaki Merkür düşüncelerini derinleştirirken, iş ortamında kararlı duruşunla dikkat çekebilirsin. İç dünyanda çözümlenmemiş konuları profesyonel hayatına yansıtmamaya dikkat etmen fayda sağlar. Önündeki en önemli görevi belirleyip ona odaklanmak başarını pekiştirecektir.",
-   "motivation": "Hedefine sessiz bir inançla yürü.",
-   "basis": "Ay'ın onuncu eve geçişi ve Merkür'ün Akrep burcundaki konumu.",
-   "sky_events": [
-    "Ay bugün Aslan'a geçiyor.",
-    "Venüs ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 6°08'",
-    "Ay Yengeç'te 28°34'",
-    "Merkür Akrep'te 18°18'",
-    "Venüs Terazi'de 26°37'",
-    "Mars Başak'ta 0°56'",
-    "Jüpiter Aslan'da 26°40'",
-    "Satürn Koç'ta 8°04' ℞",
-    "Uranüs İkizler'de 3°34' ℞",
-    "Neptün Koç'ta 1°40' ℞",
-    "Plüton Kova'da 3°30'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-11-29",
    "focus": "Hedefe Sadakat",
@@ -235,6 +207,33 @@
     "Plüton Kova'da 3°40'"
    ],
    "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2026-12-07",
+   "focus": "Öz Değer Sınırı",
+   "short": "Kendi gücüne odaklanarak mesleki beklentileri dengede tutabilirsin.",
+   "text": "Kariyer hedeflerin ile kendi yeteneklerin arasında gerçekçi bir denge kurman gereken bir gündesin. Başkalarının takdirine aşırı odaklanmak yerine kendi öz değerini içsel olarak onaylamalısın. Maddi konularla ilgili sezgilerin sana doğru adımları fısıldayabilir. Gün içinde kendi önceliklerini listelemek karmaşayı engelleyecektir.",
+   "motivation": "İçsel gücüne dayanarak adımlarını at.",
+   "basis": "1. evindeki Ay ile 10. evindeki Jüpiter arasında kare açı oluşuyor.",
+   "sky_events": [
+    "Ay bugün Yay'a geçiyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor.",
+    "Merkür ile Neptün arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 15°15'",
+    "Ay Akrep'te 26°54'",
+    "Merkür Yay'da 1°32'",
+    "Venüs Akrep'te 2°01'",
+    "Mars Başak'ta 4°10'",
+    "Jüpiter Aslan'da 26°58'",
+    "Satürn Koç'ta 7°56' ℞",
+    "Uranüs İkizler'de 3°11' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°41'"
+   ],
+   "moon_phase": "Yeniay"
   }
  ]
 }

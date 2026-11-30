@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-11-30T05:57:21+03:00",
+ "model": "gemini-3.6-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 15°15'",
+   "Ay Akrep'te 26°54'",
+   "Merkür Yay'da 1°32'",
+   "Venüs Akrep'te 2°01'",
+   "Mars Başak'ta 4°10'",
+   "Jüpiter Aslan'da 26°58'",
+   "Satürn Koç'ta 7°56' ℞",
+   "Uranüs İkizler'de 3°11' ℞",
+   "Neptün Koç'ta 1°37' ℞",
+   "Plüton Kova'da 3°41'"
+  ],
+  "events": [
+   "Ay bugün Yay'a geçiyor.",
+   "Ay ile Jüpiter arasında kare açısı bugün tam oluyor.",
+   "Merkür ile Neptün arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Yeniay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Zihinsel Vizyon",
+   "short": "Zihnindeki sezgisel fikirler gelecek planlarına ışık tutuyor.",
+   "text": "Zihninde aniden beliren sezgisel çözümler, uzun zamandır üzerinde düşündüğün planlara farklı bir pencere açıyor. Hayallerinle mantığın arasında kurduğun bu köprü sayesinde kalıplaşmış düşünceleri esnetebilirsin. Gün içinde hedeflerine dair ilham dolu notlar almak sana yön gösterecektir. Abartılı beklentilerden uzak durup elindeki somut verilere odaklanmak dengede kalmanı sağlar.",
+   "motivation": "Sezgini mantığınla birleştirerek ilerle.",
+   "basis": "9. evindeki Merkür ile 1. evindeki Neptün arasındaki üçgen açı kesinleşiyor."
+  },
+  "boga": {
+   "focus": "İçsel Kavrayış",
+   "short": "Gizli kalmış duygusal süreçler zihninde net bir berraklığa kavuşuyor.",
+   "text": "Zihninin derinliklerindeki karmaşık konuları bugün daha yumuşak bir kabullenişle ele alabilirsin. İç dünyanda biriktirdiğin hisler, doğru bir farkındalıkla çözülmeye başlıyor. Çevrenin finansal beklentilerini abartmadan kendi sınırlarını korumaya gayret etmelisin. Gün içinde bir süre yalnız kalıp zihnini dinlendirmek zindelik verecektir.",
+   "motivation": "Zihnini içsel dinginliğin ritmine bırak.",
+   "basis": "8. evindeki Merkür ile 12. evindeki Neptün üçgen açı yapıyor."
+  },
+  "ikizler": {
+   "focus": "Diyalogda Zarafet",
+   "short": "İlişkilerinde kurduğun şefkatli dil dostluk bağlarını tazeliyor.",
+   "text": "Karşındaki insanlarla kurduğun diyaloglarda empati ön plana çıkıyor. Ortak hedefler paylaştığın kişilerle arandaki pürüzleri samimiyet ve anlayışla aşabilirsin. Abartılı vaatler vermekten sakınarak gerçekçi konular üzerinde uzlaşmaya bakmalısın. Yakın bir arkadaşınla yapacağın samimi konuşma kafandaki soru işaretlerini giderebilir.",
+   "motivation": "Anlayışlı dinlemek en güzel köprüdür.",
+   "basis": "7. evindeki Merkür ile 11. evindeki Neptün bugün üçgen açıda."
+  },
+  "yengec": {
+   "focus": "Sezgisel Adımlar",
+   "short": "Gündelik işlerinde sezgilerine kulak vermek karmaşayı önlüyor.",
+   "text": "İş ortamında veya günlük rutinlerinde karşılaştığın pürüzleri sezgisel pratikliğinle kolayca çözebilirsin. Zihnindeki yapıcı fikirler işlerini daha akıcı hale getirmene yardımcı oluyor. Harcamalar konusunda heyecana kapılmadan dengeli hareket etmeye özen göstermelisin. Tamamlaman gereken işleri sıraya koyup adım adım ilerlemek rahatlatıcı olacaktır.",
+   "motivation": "Pratik adımlarını sezgilerinle zenginleştir.",
+   "basis": "6. evindeki Merkür ile 10. evindeki Neptün arasındaki üçgen açı kesinleşiyor."
+  },
+  "aslan": {
+   "focus": "İçsel Hizalanma",
+   "short": "Ev ortamındaki beklentileri dengede tutarak huzurunu koruyabilirsin.",
+   "text": "Hane içindeki sorumluluklar ile kişisel isteklerin arasında kalmamak için tepkilerini kontrol etmen gerekebilir. Büyük beklentilere girmek yerine mevcut şartları sakince kabullenmek içsel dengeni korur. Yaratıcı uğraşlarına biraz zaman ayırarak zihnini tazeleyebilirsin. Akşam saatlerinde kendine yapacağın küçük bir jest moralini yükseltecektir.",
+   "motivation": "Dengeli tutum içsel gücünü besler.",
+   "basis": "4. evindeki Ay ile 1. evindeki Jüpiter bugün kare açı yapıyor."
+  },
+  "basak": {
+   "focus": "Geçmişin Şifası",
+   "short": "Ev ve aileyle ilgili konularda yapıcı düşünceler zihnini ferahlatıyor.",
+   "text": "Köklerinize veya geçmişten gelen duygusal bir meseleye bakışın bugün son derece anlayışlı bir hal alıyor. Zihninde uzun süredir biriken belirsizlikler yerini dingin bir kavrayışa bırakıyor. Kendi iç kabuğunda ani çıkışlar yapmaktan kaçınıp adımlarını sakince atmalısın. Yaşam alanında ufak bir düzenleme yapmak zihinsel yükünü hafifletecektir.",
+   "motivation": "Anlayışla bakan zihin huzuru yakalar.",
+   "basis": "4. evindeki Merkür ile 8. evindeki Neptün bugün üçgen açı kuruyor."
+  },
+  "terazi": {
+   "focus": "Empatik İletişim",
+   "short": "Sözcüklerindeki zarafet yakın çevrenle arandaki bağları güçlendiriyor.",
+   "text": "Düşüncelerini aktarırken sergilediğin yapıcı yaklaşım çevrendeki insanlarda olumlu bir etki bırakıyor. Yakın dostlarınla veya kardeşlerinle olan diyaloglarında sezgisel bir anlayış yakalayabilirsin. Sosyal çevrenden gelen aşırı beklentilere karşı net ama nazik sınırlar koymalısın. Kısa bir zihin molası verip bir şeyler yazmak zihnini durultacaktır.",
+   "motivation": "Nazik kelimeler doğru kapıları açar.",
+   "basis": "3. evindeki Merkür ile 7. evindeki Neptün üçgen açısı kesinleşiyor."
+  },
+  "akrep": {
+   "focus": "Öz Değer Sınırı",
+   "short": "Kendi gücüne odaklanarak mesleki beklentileri dengede tutabilirsin.",
+   "text": "Kariyer hedeflerin ile kendi yeteneklerin arasında gerçekçi bir denge kurman gereken bir gündesin. Başkalarının takdirine aşırı odaklanmak yerine kendi öz değerini içsel olarak onaylamalısın. Maddi konularla ilgili sezgilerin sana doğru adımları fısıldayabilir. Gün içinde kendi önceliklerini listelemek karmaşayı engelleyecektir.",
+   "motivation": "İçsel gücüne dayanarak adımlarını at.",
+   "basis": "1. evindeki Ay ile 10. evindeki Jüpiter arasında kare açı oluşuyor."
+  },
+  "yay": {
+   "focus": "Sanatsal Sezgi",
+   "short": "İlham dolu fikirlerin kendini özgürce ifade etmene imkan tanıyor.",
+   "text": "Zihninden geçen yaratıcı düşünceler bugün hayal gücünle birleşerek harika bir akış yakalıyor. Kendini anlatırken kullandığın yumuşak dil çevrendekilerde derin bir etki bırakacaktır. Büyük riskler almadan önce adımlarını gerçekçi temellere dayandırdığından emin olmalısın. İlgi duyduğun bir hobinle ilgilenmek sana muazzam bir tazelik katacaktır.",
+   "motivation": "İlhamını hayatın merkezine yerleştir.",
+   "basis": "1. evindeki Merkür ile 5. evindeki Neptün bugün üçgen açı yapıyor."
+  },
+  "oglak": {
+   "focus": "Ruhsal Kabulleniş",
+   "short": "İç dünyandaki sessizlik, geçmiş deneyimleri kabullenmeni kolaylaştırıyor.",
+   "text": "Zihninin geri planında kalan düşünceleri bugün daha şefkatli bir gözle değerlendirebilirsin. Ailevi bağlardan gelen duygusal yükleri sakince serbest bırakmak zihninde ferahlık yaratıyor. Ortaklaşa konularda abartılı heveslerden kaçınıp temkinli duruşunu korumalısın. Sakin bir ortamda iç sesini dinlemek sana ihtiyacın olan yanıtları getirecektir.",
+   "motivation": "Kabulleniş zihne en büyük hafifliktir.",
+   "basis": "12. evindeki Merkür ile 4. evindeki Neptün bugün üçgen açı yapıyor."
+  },
+  "kova": {
+   "focus": "Grup İçi Anlayış",
+   "short": "Geleceğe dair tasarılarında dostlarınla ortak bir dil yakalayabilirsin.",
+   "text": "Arkadaşlarınla paylaşacağın yaratıcı fikirler ve ortak hayaller bugün ilişkilerini güçlendiriyor. İletişim kurarken gösterdiğin empati, çevrendekilerin sana olan güvenini artıracaktır. Birebir ilişkilerinde abartılı beklentilere girmemeye özen göstermelisin. Ortak bir projede yapıcı fikirlerini paylaşmak hedeflerini berraklaştıracaktır.",
+   "motivation": "Birlikte kurulan hayaller yolları aydınlatır.",
+   "basis": "11. evindeki Merkür ile 3. evindeki Neptün üçgen açıda."
+  },
+  "balik": {
+   "focus": "Değer Üretimi",
+   "short": "Kariyerindeki sezgisel yaklaşımlar maddi hedeflerine katkı sağlıyor.",
+   "text": "Mesleki alanda zihninden geçen yaratıcı fikirleri pratik adımlara dönüştürme fırsatı bulabilirsin. Kendi içindeki kaynaklara ve yeteneklerine olan inancın güçleniyor. Günlük koşturmacada kapasiteni aşan sorumluluklar üstlenmekten kaçınmalısın. Yapacağın işleri öncelik sırasına göre planlamak gününü verimli kılacaktır.",
+   "motivation": "Sezgilerini işine yansıtarak parla.",
+   "basis": "10. evindeki Merkür ile 2. evindeki Neptün arasında üçgen açı tam."
+  }
+ }
+}

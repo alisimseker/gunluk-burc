@@ -1,36 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-11-29T20:46:25+03:00",
+ "updated": "2026-11-30T05:57:21+03:00",
  "days": [
-  {
-   "date": "2026-11-28",
-   "focus": "Hayat Sevinci",
-   "short": "İçindeki keşfetme arzusu yeni hedeflerle birleşiyor.",
-   "text": "Burcundaki Güneş sana hayat canlılığı verirken, Venüs ile Jüpiter arasındaki uyumlu açı sosyal çevrende keyifli fırsatlar doğuruyor. Gün ilerledikçe zihnin yeni bilgiler öğrenmeye, seyahat planları yapmaya veya farklı bakış açıları kazanmaya son derece açık hale geliyor. Arkadaşlarınla fikirlerini paylaşırken abartıya kaçmadan net kalmaya özen göster. İlgi duyduğun bir konuda araştırma yapmak sana ilham verecektir.",
-   "motivation": "Ufkunu neşeyle adımlayarak genişlet.",
-   "basis": "Güneş'in Yay'daki konumu ile Venüs-Jüpiter sekstili.",
-   "sky_events": [
-    "Ay bugün Aslan'a geçiyor.",
-    "Venüs ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 6°08'",
-    "Ay Yengeç'te 28°34'",
-    "Merkür Akrep'te 18°18'",
-    "Venüs Terazi'de 26°37'",
-    "Mars Başak'ta 0°56'",
-    "Jüpiter Aslan'da 26°40'",
-    "Satürn Koç'ta 8°04' ℞",
-    "Uranüs İkizler'de 3°34' ℞",
-    "Neptün Koç'ta 1°40' ℞",
-    "Plüton Kova'da 3°30'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-11-29",
    "focus": "Vizyon ve Kararlılık",
@@ -235,6 +207,33 @@
     "Plüton Kova'da 3°40'"
    ],
    "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2026-12-07",
+   "focus": "Sanatsal Sezgi",
+   "short": "İlham dolu fikirlerin kendini özgürce ifade etmene imkan tanıyor.",
+   "text": "Zihninden geçen yaratıcı düşünceler bugün hayal gücünle birleşerek harika bir akış yakalıyor. Kendini anlatırken kullandığın yumuşak dil çevrendekilerde derin bir etki bırakacaktır. Büyük riskler almadan önce adımlarını gerçekçi temellere dayandırdığından emin olmalısın. İlgi duyduğun bir hobinle ilgilenmek sana muazzam bir tazelik katacaktır.",
+   "motivation": "İlhamını hayatın merkezine yerleştir.",
+   "basis": "1. evindeki Merkür ile 5. evindeki Neptün bugün üçgen açı yapıyor.",
+   "sky_events": [
+    "Ay bugün Yay'a geçiyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor.",
+    "Merkür ile Neptün arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 15°15'",
+    "Ay Akrep'te 26°54'",
+    "Merkür Yay'da 1°32'",
+    "Venüs Akrep'te 2°01'",
+    "Mars Başak'ta 4°10'",
+    "Jüpiter Aslan'da 26°58'",
+    "Satürn Koç'ta 7°56' ℞",
+    "Uranüs İkizler'de 3°11' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°41'"
+   ],
+   "moon_phase": "Yeniay"
   }
  ]
 }

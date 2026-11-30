@@ -1,36 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-11-29T20:46:25+03:00",
+ "updated": "2026-11-30T05:57:21+03:00",
  "days": [
-  {
-   "date": "2026-11-28",
-   "focus": "Evde Dinginlik",
-   "short": "Günün temposunu yavaşlatıp kendi yaşam alanında sükunet bulabilirsin.",
-   "text": "Sabah saatlerindeki zihinsel hareketlilik yerini yuvanın sıcaklığına bırakıyor. Çalışma alanını güzelleştirmek veya aile fertleriyle keyifli bir sofra etrafında toplanmak içini ısıtabilir. Günlük sorumlulukların getirdiği yorgunluğu evindeki rahat köşende dinlenerek atlatmayı seçebilirsin. Akşam saatlerinde sevdiğin bir müzik eşliğinde mekanını toparlamak sana huzur verecektir.",
-   "motivation": "Huzuru kendi sığınağında büyüt.",
-   "basis": "Ay'ın gün içinde dördüncü eve geçişi ve Venüs-Jüpiter sekstili.",
-   "sky_events": [
-    "Ay bugün Aslan'a geçiyor.",
-    "Venüs ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 6°08'",
-    "Ay Yengeç'te 28°34'",
-    "Merkür Akrep'te 18°18'",
-    "Venüs Terazi'de 26°37'",
-    "Mars Başak'ta 0°56'",
-    "Jüpiter Aslan'da 26°40'",
-    "Satürn Koç'ta 8°04' ℞",
-    "Uranüs İkizler'de 3°34' ℞",
-    "Neptün Koç'ta 1°40' ℞",
-    "Plüton Kova'da 3°30'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-11-29",
    "focus": "Hane Sükuneti",
@@ -235,6 +207,33 @@
     "Plüton Kova'da 3°40'"
    ],
    "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2026-12-07",
+   "focus": "İçsel Kavrayış",
+   "short": "Gizli kalmış duygusal süreçler zihninde net bir berraklığa kavuşuyor.",
+   "text": "Zihninin derinliklerindeki karmaşık konuları bugün daha yumuşak bir kabullenişle ele alabilirsin. İç dünyanda biriktirdiğin hisler, doğru bir farkındalıkla çözülmeye başlıyor. Çevrenin finansal beklentilerini abartmadan kendi sınırlarını korumaya gayret etmelisin. Gün içinde bir süre yalnız kalıp zihnini dinlendirmek zindelik verecektir.",
+   "motivation": "Zihnini içsel dinginliğin ritmine bırak.",
+   "basis": "8. evindeki Merkür ile 12. evindeki Neptün üçgen açı yapıyor.",
+   "sky_events": [
+    "Ay bugün Yay'a geçiyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor.",
+    "Merkür ile Neptün arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 15°15'",
+    "Ay Akrep'te 26°54'",
+    "Merkür Yay'da 1°32'",
+    "Venüs Akrep'te 2°01'",
+    "Mars Başak'ta 4°10'",
+    "Jüpiter Aslan'da 26°58'",
+    "Satürn Koç'ta 7°56' ℞",
+    "Uranüs İkizler'de 3°11' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°41'"
+   ],
+   "moon_phase": "Yeniay"
   }
  ]
 }
