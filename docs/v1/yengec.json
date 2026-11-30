@@ -1,33 +1,8 @@
 {
  "sign": "yengec",
  "name": "Yengeç",
- "updated": "2026-11-30T05:57:21+03:00",
+ "updated": "2026-12-01T01:45:50+03:00",
  "days": [
-  {
-   "date": "2026-11-29",
-   "focus": "Somut Güvence",
-   "short": "Kişisel bütçeni ve çalışma düzenini sağlam prensiplerle güçlendirebilirsin.",
-   "text": "İkinci evindeki Ay'ın onuncu evindeki Satürn ile kurduğu üçgen açı, maddi konularda ayaklarını yere çok daha sağlam basmanı sağlıyor. Altıncı evdeki Güneş ise mesleki sorumluluklarını özenle yürütmen adına sana gereken canlılığı sunuyor. Emek verdiğin işlerin karşılığını almak için bütçe planını gözden geçirebilirsin. Harcamalarında temkinli kalıp verimliliğini artıracak adımlar atmak gününü hafifletecektir.",
-   "motivation": "Emeğini bilinçle büyüt.",
-   "basis": "Ay ikinci evinde, onuncu evindeki Satürn ile üçgen açıda.",
-   "sky_events": [
-    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 7°08'",
-    "Ay Aslan'da 12°58'",
-    "Merkür Akrep'te 19°42'",
-    "Venüs Terazi'de 27°07'",
-    "Mars Başak'ta 1°19'",
-    "Jüpiter Aslan'da 26°43'",
-    "Satürn Koç'ta 8°03' ℞",
-    "Uranüs İkizler'de 3°31' ℞",
-    "Neptün Koç'ta 1°40' ℞",
-    "Plüton Kova'da 3°31'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-11-30",
    "focus": "Bütçe ve İletişim",

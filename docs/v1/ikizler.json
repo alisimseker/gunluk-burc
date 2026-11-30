@@ -1,33 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-11-30T05:57:21+03:00",
+ "updated": "2026-12-01T01:45:50+03:00",
  "days": [
-  {
-   "date": "2026-11-29",
-   "focus": "Fikir Birliği",
-   "short": "Düşüncelerini netlikle aktararak çevrendekilerle ortak kararlara varabilirsin.",
-   "text": "Üçüncü evindeki Ay ile yedinci evindeki Güneş arasındaki üçgen açı, ikili diyaloglarda samimi ve güçlü bir uyum yakalamanı sağlıyor. On birinci evindeki Satürn'ün etkisiyle paylaştığın her düşünce sosyal çevrende ciddiyetle karşılık bulabilir. Görüşmelerinde dürüst ve doğrudan bir tutum sergilemek işlerini kolaylaştırır. Önemli bir anlaşma veya ortak bir plan için zihnindeki fikirleri bugün açıkça masaya yatırabilirsin.",
-   "motivation": "Açık sözle uzlaş.",
-   "basis": "Ay üçüncü evinde, yedinci evindeki Güneş ile üçgen açıda.",
-   "sky_events": [
-    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 7°08'",
-    "Ay Aslan'da 12°58'",
-    "Merkür Akrep'te 19°42'",
-    "Venüs Terazi'de 27°07'",
-    "Mars Başak'ta 1°19'",
-    "Jüpiter Aslan'da 26°43'",
-    "Satürn Koç'ta 8°03' ℞",
-    "Uranüs İkizler'de 3°31' ℞",
-    "Neptün Koç'ta 1°40' ℞",
-    "Plüton Kova'da 3°31'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-11-30",
    "focus": "İlişkilerde Güven",
