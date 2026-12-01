@@ -1,7 +1,7 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-01T01:45:50+03:00",
+ "updated": "2026-12-01T13:08:56+03:00",
  "days": [
   {
    "date": "2026-11-30",
@@ -207,6 +207,33 @@
     "Uranüs İkizler'de 3°11' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°41'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2026-12-08",
+   "focus": "Gelecek vizyonu",
+   "short": "Ufuk çizgini genişleten yeni fikirler ve öğrenme isteğin artıyor.",
+   "text": "Zihinsel süreçlerin ve öğrenme iştahın oldukça aktif. Plüton ile gerçekleşen etkileşim, stratejik düşünceleri destekliyor. Satürn'ün desteğiyle sorumluluklarını daha kolay yapılandırabilirsin. Gün içindeki ani hareketlilik ve iş tempon arasında denge kurmaya özen göster.",
+   "motivation": "Vizyonunu genişleterek ileriye odaklan.",
+   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni.",
+   "sky_events": [
+    "Merkür ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 16°16'",
+    "Ay Yay'da 9°00'",
+    "Merkür Yay'da 3°03'",
+    "Venüs Akrep'te 2°43'",
+    "Mars Başak'ta 4°30'",
+    "Jüpiter Aslan'da 26°59'",
+    "Satürn Koç'ta 7°56' ℞",
+    "Uranüs İkizler'de 3°09' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°43'"
    ],
    "moon_phase": "Yeniay"
   }

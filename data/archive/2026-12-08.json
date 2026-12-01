@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-01T13:08:56+03:00",
+ "model": "gemini-3.6-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 16°16'",
+   "Ay Yay'da 9°00'",
+   "Merkür Yay'da 3°03'",
+   "Venüs Akrep'te 2°43'",
+   "Mars Başak'ta 4°30'",
+   "Jüpiter Aslan'da 26°59'",
+   "Satürn Koç'ta 7°56' ℞",
+   "Uranüs İkizler'de 3°09' ℞",
+   "Neptün Koç'ta 1°37' ℞",
+   "Plüton Kova'da 3°43'"
+  ],
+  "events": [
+   "Merkür ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+   "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Mars arasında kare açısı bugün tam oluyor.",
+   "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Yeniay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Gelecek vizyonu",
+   "short": "Ufuk çizgini genişleten yeni fikirler ve öğrenme isteğin artıyor.",
+   "text": "Zihinsel süreçlerin ve öğrenme iştahın oldukça aktif. Plüton ile gerçekleşen etkileşim, stratejik düşünceleri destekliyor. Satürn'ün desteğiyle sorumluluklarını daha kolay yapılandırabilirsin. Gün içindeki ani hareketlilik ve iş tempon arasında denge kurmaya özen göster.",
+   "motivation": "Vizyonunu genişleterek ileriye odaklan.",
+   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni."
+  },
+  "boga": {
+   "focus": "Ortak kazançlar",
+   "short": "Finansal konularda derinleşmek ve bütçe planlarını gözden geçirmek elinde.",
+   "text": "Ortaklaşa yürütülen işlerde veya paylaşılan bütçelerde önemli bir netlik kazanabilirsin. Plüton, kariyer hedeflerin ile finansal kararların arasında köprü kurmanı sağlıyor. İş temponun yarattığı yoğunlukla kişisel hedeflerini birbirine karıştırmadan, sakin bir yaklaşımla ilerlemeyi dene.",
+   "motivation": "Kaynağını akılcı yöntemlerle yönet.",
+   "basis": "Ay'ın Plüton ile altmışlık açısı ve Mars ile yaptığı kare açı."
+  },
+  "ikizler": {
+   "focus": "İkili ilişkiler",
+   "short": "Kurduğun diyaloglarda açık sözlülük, uzlaşmayı kolaylaştırabilir.",
+   "text": "İş veya özel hayatındaki ortaklıklar, gündeminin merkezinde yer alıyor. Plüton, bakış açını derinleştirerek daha etkili iletişim kurmana yardımcı oluyor. Arkadaş ortamındaki sorumluluklarını hatırla. Bugün, karşındaki kişilerle olan temasta netleşen ifadeler aradığın dengeyi getirebilir.",
+   "motivation": "Samimiyetle kurulan bağlar güçlenir.",
+   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni."
+  },
+  "yengec": {
+   "focus": "Günlük düzen",
+   "short": "İş süreçlerini hızlandırırken detaylara odaklanmak sana zaman kazandırır.",
+   "text": "Günlük işlerini toparlamak ve çalışma biçimini verimli hale getirmek için odaklanmalısın. İş arkadaşlarınla olan etkileşiminde Plüton'un dönüştürücü etkisini fark edebilirsin. Otorite figürleriyle iletişiminde disiplinli bir tutum sergilemen, hedeflerine ulaşmanı destekleyebilir. Kendi hızını korumaya gayret et.",
+   "motivation": "Disiplinli adımlar verimi artırır.",
+   "basis": "Ay'ın Satürn ile üçgeni ve Mars ile yaptığı kare açı."
+  },
+  "aslan": {
+   "focus": "Yaratıcı projeler",
+   "short": "İlham dolu fikirlerinle çevreni etkilemek için doğru zaman.",
+   "text": "Yaratıcı enerjini kullanmak ve eğlenceli uğraşlara yönelmek zihnini rahatlatabilir. İlişkilerinde Plüton'un desteğiyle daha derin ve anlamlı diyaloglar kurabilirsin. Satürn, uzun vadeli hedeflerine odaklanman konusunda sana rehberlik ediyor. Küçük çaplı tartışmalardan kaçınarak odağını koru.",
+   "motivation": "Yaratıcılığını cesaretle ortaya koy.",
+   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni."
+  },
+  "basak": {
+   "focus": "Yuva huzuru",
+   "short": "Aile içi konularda netleşmek, içsel dengeni yeniden kurmanı sağlar.",
+   "text": "Yaşam alanını düzenlemek veya aile büyükleriyle iletişim kurmak önceliğin olabilir. İş ortamındaki gözlemlerini ailenle paylaşmak, zihnini berraklaştırıyor. Plüton'un yardımıyla günlük rutinindeki eksikleri fark edebilirsin. Kendini yormadan ve acele etmeden, sağlam adımlarla ilerlemeyi seç.",
+   "motivation": "Yuvanı güvenle merkezde tut.",
+   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Mars ile yaptığı kare açı."
+  },
+  "terazi": {
+   "focus": "İletişim ağları",
+   "short": "Sözlerinde zarafeti ve netliği buluşturarak çevrene ışık tut.",
+   "text": "Kardeşlerinle veya yakın çevrenle olan diyaloglarda dürüstlük önemli bir yer tutuyor. Plüton'un desteğiyle, projelerin için daha derin fikirler üretebilirsin. İlişkilerinde disiplinli ve yapıcı bir duruş sergilemen, güveni inşa etmene yardımcı olacak. Bugün, kendi iç sesini dinlemeye vakit ayır.",
+   "motivation": "Doğru kelimelerle köprüler kur.",
+   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni."
+  },
+  "akrep": {
+   "focus": "Bütçe ve Ev",
+   "short": "Maddi kararlarında ailevi köklerden güç alırken arkadaş harcamalarına dikkat et.",
+   "text": "Venüs senin burcunda parlarken kişisel imajına dair özgüvenin oldukça yüksek. Ay'ın ikinci evindeki seyri ve Satürn ile kurduğu yapıcı üçgen, günlük iş rutinlerindeki disiplinin kazançlarına olumlu yansıyacağını gösteriyor. Sosyal gruplardan gelebilecek anlık harcama baskılarına karşı ölçülü durmanda fayda var. Ev ve aile alanındaki değişimler bütçeni doğru yönlendirmen için net fikirler sunuyor.",
+   "motivation": "Kaynaklarını kendi değerinle harmanlayıp güçlen.",
+   "basis": "Ay 2. evinde, Satürn ile üçgen açıda."
+  },
+  "yay": {
+   "focus": "Yeni başlangıçlar",
+   "short": "Kendine güveninle hedeflerine yürürken çevrenle olan uyumunu koru.",
+   "text": "Kişisel hedeflerin ve attığın adımlar bugün ön plana çıkıyor. İletişiminde Plüton'un derinlik katması, fikirlerinin daha ciddiye alınmasını sağlayabilir. Satürn'ün desteğiyle yaratıcılığını pratik alanlarda da kullanabilirsin. Kariyerindeki yoğunluk ve kişisel isteklerin arasında esnek olmaya çalış.",
+   "motivation": "Potansiyelini cesurca sergile.",
+   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni."
+  },
+  "oglak": {
+   "focus": "Zihinsel Düzen",
+   "short": "İç dünyandaki karmaşayı evindeki huzurla dindirip zihnini yeni güne hazırla.",
+   "text": "On ikinci evinde süzülen Ay, yuva alanındaki Satürn ile kurduğu dengeli bağ sayesinde içsel bir sükunet yakalamanı kolaylaştırıyor. Uzak planlar veya akademik konulardaki aceleci düşünceler zihnini yormasın. Arka planda olgunlaşan fikirlerin, finansal açıdan yeni ve kalıcı kavrayışlar geliştirmene imkan tanıyor. Kendi kabuğuna çekilip zihnini derlemek bugün sana berrak kararlar kazandıracak.",
+   "motivation": "Zihnini dinginleştirerek gerçek gücünü keşfet.",
+   "basis": "Ay 12. evinde, Satürn ile üçgen açıda."
+  },
+  "kova": {
+   "focus": "Sosyal vizyon",
+   "short": "Arkadaşlarınla paylaştığın projeler geleceğe dair vizyonunu güçlendiriyor.",
+   "text": "Sosyal çevren ve grup çalışmaları, zihnini aktif tutan unsurlar arasında. Plüton'un kişisel kararlarındaki dönüştürücü etkisi, hedeflerinde netleşmeni sağlıyor. İletişimsel konularda Satürn'ün disipliniyle kalıcı kararlar alabilirsin. Ortak hedefler üzerindeki baskı, daha kararlı ilerlemeni sağlayabilir.",
+   "motivation": "Gelecek vizyonunu netlikle inşa et.",
+   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni."
+  },
+  "balik": {
+   "focus": "Kariyer hedefleri",
+   "short": "Mesleki alandaki sorumlulukların, uzun vadeli başarının temelini atıyor.",
+   "text": "Kariyerinle ilgili net kararlar almak ve yeteneklerini sergilemek önceliğin olsun. Plüton, sezgilerini kullanarak mesleki stratejilerini geliştirmeni destekliyor. Finansal konularda Satürn'ün etkisiyle daha temkinli ve planlı hareket edebilirsin. İkili ilişkilerindeki yoğunluğu yönetirken hedeflerine sadık kal.",
+   "motivation": "Başarıyı sabırla örülen planla yakala.",
+   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni."
+  }
+ }
+}
