@@ -1,7 +1,7 @@
 {
  "sign": "terazi",
  "name": "Terazi",
- "updated": "2026-12-02T10:01:23+03:00",
+ "updated": "2026-12-02T19:58:49+03:00",
  "days": [
   {
    "date": "2026-12-01",
@@ -207,6 +207,32 @@
     "Uranüs İkizler'de 3°09' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°43'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2026-12-09",
+   "focus": "Zihinsel Atılımlar",
+   "short": "Yeni zihinsel projelere adım atarken bütçeni aşırı harcamalara karşı koru.",
+   "text": "3. evinde doğan Yeniay, yeni bir öğrenme sürecini veya fikir projesini başlatmak için güçlü bir ivme veriyor. Aynı zamanda 2. evindeki Venüs'ün Plüton ile kurduğu dik açı, harcamalarda duygusal kararlar almaya meylini artırabilir. Bir eğitime ya da plana başlamadan önce bütçeni rasyonel biçimde gözden geçirmelisin. Kelimelerini planlı kullanmak başarı getirir.",
+   "motivation": "Fikirlerini dengeli adımlarla somutlaştır.",
+   "basis": "3. evindeki Yay Yeniayı ve Venüs-Plüton kare açısı.",
+   "sky_events": [
+    "Bugün Yeniay (Yay burcunda) gerçekleşiyor.",
+    "Merkür ile Mars arasında kare açısı bugün tam oluyor.",
+    "Venüs ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 17°17'",
+    "Ay Yay'da 20°59'",
+    "Merkür Yay'da 4°35'",
+    "Venüs Akrep'te 3°27'",
+    "Mars Başak'ta 4°49'",
+    "Jüpiter Aslan'da 27°00'",
+    "Satürn Koç'ta 7°55' ℞",
+    "Uranüs İkizler'de 3°07' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°44'"
    ],
    "moon_phase": "Yeniay"
   }

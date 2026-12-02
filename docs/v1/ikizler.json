@@ -1,7 +1,7 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-02T10:01:23+03:00",
+ "updated": "2026-12-02T19:58:49+03:00",
  "days": [
   {
    "date": "2026-12-01",
@@ -207,6 +207,32 @@
     "Uranüs İkizler'de 3°09' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°43'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2026-12-09",
+   "focus": "Yeni Anlaşmalar",
+   "short": "İlişkilerinde taze kararlar alırken ev içi tartışmalardan uzak durmaya çalış.",
+   "text": "Yay burcundaki Yeniay ile ortaklaşa projelerde veya sözleşmelerde taze bir döneme giriyorsun. Ancak 7. evindeki Merkür'ün ev alanındaki Mars ile yaptığı sert açı, aile içi fevri tepkilerin iş kararlarını bulandırmasına yol açabilir. Söz bitirmeden önce detayları sakince kontrol etmek faydalı olur. Zihnini net tutarak ilerlediğinde adımların daha sağlam atılacaktır.",
+   "motivation": "Taze kararları sağduyuyla taçlandır.",
+   "basis": "7. evinde gerçekleşen Yay Yeniayı ve Merkür-Mars karesi.",
+   "sky_events": [
+    "Bugün Yeniay (Yay burcunda) gerçekleşiyor.",
+    "Merkür ile Mars arasında kare açısı bugün tam oluyor.",
+    "Venüs ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 17°17'",
+    "Ay Yay'da 20°59'",
+    "Merkür Yay'da 4°35'",
+    "Venüs Akrep'te 3°27'",
+    "Mars Başak'ta 4°49'",
+    "Jüpiter Aslan'da 27°00'",
+    "Satürn Koç'ta 7°55' ℞",
+    "Uranüs İkizler'de 3°07' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°44'"
    ],
    "moon_phase": "Yeniay"
   }

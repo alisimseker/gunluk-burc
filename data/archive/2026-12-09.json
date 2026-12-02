@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-02T19:58:49+03:00",
+ "model": "gemini-3.6-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 17°17'",
+   "Ay Yay'da 20°59'",
+   "Merkür Yay'da 4°35'",
+   "Venüs Akrep'te 3°27'",
+   "Mars Başak'ta 4°49'",
+   "Jüpiter Aslan'da 27°00'",
+   "Satürn Koç'ta 7°55' ℞",
+   "Uranüs İkizler'de 3°07' ℞",
+   "Neptün Koç'ta 1°37' ℞",
+   "Plüton Kova'da 3°44'"
+  ],
+  "events": [
+   "Bugün Yeniay (Yay burcunda) gerçekleşiyor.",
+   "Merkür ile Mars arasında kare açısı bugün tam oluyor.",
+   "Venüs ile Plüton arasında kare açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Yeniay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Gelecek vizyonu",
+   "short": "Ufuklarını genişletecek taze kararlar kapıda.",
+   "text": "Hayata bakışını değiştirecek yeni kararlar almanın tam zamanı. Yay burcundaki Yeniay sana yepyeni kapılar aralarken, zihinsel hedeflerinle günlük işlerin arasında ufak sürtüşmeler yaşanabilir. Planlarını esnek tutarak ilerle. Uzun vadeli hedeflerine odaklanmak için harika bir döneme giriyorsun.",
+   "motivation": "Vizyonunu genişleterek yeni yollar aç.",
+   "basis": "Yay burcunda Yeniay gerçekleşiyor, Ay 9. evinde."
+  },
+  "boga": {
+   "focus": "Ortak kazançlar",
+   "short": "Mali konularda ve ortak bütçede yeni kararlar alıyorsun.",
+   "text": "Ortak finansal kaynaklar ve borçlar konusunda taze bir sayfa açılıyor. Yay burcundaki Yeniay, maddi hayatında dönüşüm rüzgarları estirirken harcamalarını gözden geçirmene imkan tanıyor. Beklenmeyen masraflara karşı dikkatli olmanda fayda var. Kaynaklarını daha stratejik yönetmeyi dene.",
+   "motivation": "Ortak kaynakları dikkatle yönet.",
+   "basis": "Ay 8. evinde Yay burcunda Yeniay ile ilerliyor."
+  },
+  "ikizler": {
+   "focus": "Yeni Anlaşmalar",
+   "short": "İlişkilerinde taze kararlar alırken ev içi tartışmalardan uzak durmaya çalış.",
+   "text": "Yay burcundaki Yeniay ile ortaklaşa projelerde veya sözleşmelerde taze bir döneme giriyorsun. Ancak 7. evindeki Merkür'ün ev alanındaki Mars ile yaptığı sert açı, aile içi fevri tepkilerin iş kararlarını bulandırmasına yol açabilir. Söz bitirmeden önce detayları sakince kontrol etmek faydalı olur. Zihnini net tutarak ilerlediğinde adımların daha sağlam atılacaktır.",
+   "motivation": "Taze kararları sağduyuyla taçlandır.",
+   "basis": "7. evinde gerçekleşen Yay Yeniayı ve Merkür-Mars karesi."
+  },
+  "yengec": {
+   "focus": "Günlük düzen",
+   "short": "Çalışma rutinini ve günlük hayatını yeniliyorsun.",
+   "text": "Yaşam tarzını ve günlük iş akışını yeniden şekillendirmek için güçlü bir döneme adım atıyorsun. Yay burcundaki Yeniay, çalışma alışkanlıklarında taze bir düzen kurmana vesile olacak. İletişim trafiğin artarken detaylarda kaybolmamaya özen göster. Sağlığını ön planda tutan pratik adımlar at.",
+   "motivation": "Günlük akışını bilinçle yeniden kur.",
+   "basis": "Ay 6. evinde Yay burcunda Yeniay formunda."
+  },
+  "aslan": {
+   "focus": "Yaratıcı adımlar",
+   "short": "İçindeki tutkuyu üretime dönüştür.",
+   "text": "Beşinci evinde parlayan Yay Yeniayı, yaratıcı projelerini ve tutkularını canlandırmak için sahneyi sana bırakıyor. Hobilerine ve kalpten bağlı olduğun konulara daha fazla zaman ayırarak neşeyle dolabilirsin. Günlük koşturmacalar arasında kendini ifade etmenin özgürleştirici yolunu bulabilirsin. Sahip olduğun ilhamı somutlaştırarak projelerini ileriye taşıyabilirsin.",
+   "motivation": "İlhamını cesur adımlarla somutlaştır.",
+   "basis": "Ay Yay burcunda ve 5. evinde seyahat ediyor."
+  },
+  "basak": {
+   "focus": "Yuva huzuru",
+   "short": "Ev ve aile hayatında taze bir düzen kurma zamanı.",
+   "text": "Yaşam alanını ve ailevi ilişkilerini yeniden yapılandırmak adına güzel bir fırsat yakalıyorsun. Yay burcundaki Yeniay, iç huzurunu tazeleyecek kararlar almana öncülük ediyor. Kendi isteklerinle ev içindeki sorumlulukları dengede tutmak önemli olacak. Sakin ve kararlı adımlarla ilerle.",
+   "motivation": "Köklerini sevgiyle ve dengeyle besle.",
+   "basis": "Ay Yay burcunda, 4. evinde Yeniay var."
+  },
+  "terazi": {
+   "focus": "Zihinsel Atılımlar",
+   "short": "Yeni zihinsel projelere adım atarken bütçeni aşırı harcamalara karşı koru.",
+   "text": "3. evinde doğan Yeniay, yeni bir öğrenme sürecini veya fikir projesini başlatmak için güçlü bir ivme veriyor. Aynı zamanda 2. evindeki Venüs'ün Plüton ile kurduğu dik açı, harcamalarda duygusal kararlar almaya meylini artırabilir. Bir eğitime ya da plana başlamadan önce bütçeni rasyonel biçimde gözden geçirmelisin. Kelimelerini planlı kullanmak başarı getirir.",
+   "motivation": "Fikirlerini dengeli adımlarla somutlaştır.",
+   "basis": "3. evindeki Yay Yeniayı ve Venüs-Plüton kare açısı."
+  },
+  "akrep": {
+   "focus": "Bütçe ve kazanç",
+   "short": "Maddi kaynaklarını ve öz değerini yeniden değerlendiriyorsun.",
+   "text": "Kazançlarını artırma yollarını ararken karşına taze fırsatlar çıkabilir. Yay burcundaki Yeniay, parasal konulara farklı bir gözle bakmanı sağlarken sosyal çevrenle olan masraflarda dengeyi korumanı istiyor. Kendi değerine sahip çıkarak somut adımlar atmayı dene.",
+   "motivation": "Öz değerini sağlam temellere oturt.",
+   "basis": "Ay 2. evinde Yay burcunda Yeniay oluşturuyor."
+  },
+  "yay": {
+   "focus": "Yeni başlangıçlar",
+   "short": "Burcundaki Yeniay hayatına yepyeni bir yön veriyor.",
+   "text": "Kişisel hayatında ve hedeflerinde taze bir sayfa açılıyor. Burcunda gerçekleşen Yeniay, sana yepyeni bir enerji ve öz güven sunarken kariyer alanındaki yoğunluklarla baş etmeni gerektiriyor. Kendini ifade ederken net ve kararlı bir tutum sergile. Hedeflerine doğru cesurca ilerle.",
+   "motivation": "Kendi ışığınla yepyeni bir yol çiz.",
+   "basis": "Burcunda Yeniay gerçekleşiyor, Ay 1. evinde."
+  },
+  "oglak": {
+   "focus": "Zihinsel düzen",
+   "short": "İç dünyanı dinlemek ve eski döngüleri kapatmak için ideal.",
+   "text": "Arka planda yürüttüğün işleri toparlamak ve ruhsal olarak tazelenmek adına önemli bir gün. Yay burcundaki Yeniay, bilinçaltındaki yükleri geride bırakman için sana alan açıyor. İnançlarını ve uzak hedeflerini gözden geçirirken aceleci kararlar almaktan kaçın. Sessizliği bir rehber olarak kullan.",
+   "motivation": "İçsel huzurunu sessizlikle koru.",
+   "basis": "Ay 12. evinde Yay burcunda Yeniay yaratıyor."
+  },
+  "kova": {
+   "focus": "Gelecek vizyonu",
+   "short": "Sosyal çevrende yepyeni bir dönem başlıyor.",
+   "text": "On birinci evindeki Yay Yeniayı, umutlarını ve topluluk içindeki hedeflerini yeniden şekillendiriyor. Arkadaş gruplarınla birlikte ortak projelere adım atmak veya geleceğe yönelik planlar yapmak için destekleyici etkiler altındasın. Sosyal hayatına taze bir soluk getirirken ideallerini gözden geçirebilirsin. Paylaşımcı bir duruşla etrafındaki insanlara ilham verebilirsin.",
+   "motivation": "Gelecek hayallerine taze bir yön ver.",
+   "basis": "Ay Yay burcunda, 11. evinde Yeniay fazında."
+  },
+  "balik": {
+   "focus": "Kariyer hedefleri",
+   "short": "İş hayatında ve toplumsal statünde taze bir sayfa açılıyor.",
+   "text": "Mesleki hayatında ve sorumluluklarında taze bir yönelim dikkat çekiyor. Yay burcundaki Yeniay, kariyerinde yeni bir vizyon belirlemen için güçlü bir başlangıç sunuyor. Ikili ilişkilerindeki dengeyi koruyarak profesyonel adımlarını atabilirsin. Hedeflerine odaklanmak için kararlı ol.",
+   "motivation": "Mesleki yolunu kararlılıkla şekillendir.",
+   "basis": "Ay 10. evinde Yay burcunda Yeniay yapıyor."
+  }
+ }
+}

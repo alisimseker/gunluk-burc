@@ -1,7 +1,7 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-02T10:01:23+03:00",
+ "updated": "2026-12-02T19:58:49+03:00",
  "days": [
   {
    "date": "2026-12-01",
@@ -207,6 +207,32 @@
     "Uranüs İkizler'de 3°09' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°43'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2026-12-09",
+   "focus": "Yeni başlangıçlar",
+   "short": "Burcundaki Yeniay hayatına yepyeni bir yön veriyor.",
+   "text": "Kişisel hayatında ve hedeflerinde taze bir sayfa açılıyor. Burcunda gerçekleşen Yeniay, sana yepyeni bir enerji ve öz güven sunarken kariyer alanındaki yoğunluklarla baş etmeni gerektiriyor. Kendini ifade ederken net ve kararlı bir tutum sergile. Hedeflerine doğru cesurca ilerle.",
+   "motivation": "Kendi ışığınla yepyeni bir yol çiz.",
+   "basis": "Burcunda Yeniay gerçekleşiyor, Ay 1. evinde.",
+   "sky_events": [
+    "Bugün Yeniay (Yay burcunda) gerçekleşiyor.",
+    "Merkür ile Mars arasında kare açısı bugün tam oluyor.",
+    "Venüs ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 17°17'",
+    "Ay Yay'da 20°59'",
+    "Merkür Yay'da 4°35'",
+    "Venüs Akrep'te 3°27'",
+    "Mars Başak'ta 4°49'",
+    "Jüpiter Aslan'da 27°00'",
+    "Satürn Koç'ta 7°55' ℞",
+    "Uranüs İkizler'de 3°07' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°44'"
    ],
    "moon_phase": "Yeniay"
   }

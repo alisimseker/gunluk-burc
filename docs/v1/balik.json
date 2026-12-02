@@ -1,7 +1,7 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-02T10:01:23+03:00",
+ "updated": "2026-12-02T19:58:49+03:00",
  "days": [
   {
    "date": "2026-12-01",
@@ -207,6 +207,32 @@
     "Uranüs İkizler'de 3°09' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°43'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2026-12-09",
+   "focus": "Kariyer hedefleri",
+   "short": "İş hayatında ve toplumsal statünde taze bir sayfa açılıyor.",
+   "text": "Mesleki hayatında ve sorumluluklarında taze bir yönelim dikkat çekiyor. Yay burcundaki Yeniay, kariyerinde yeni bir vizyon belirlemen için güçlü bir başlangıç sunuyor. Ikili ilişkilerindeki dengeyi koruyarak profesyonel adımlarını atabilirsin. Hedeflerine odaklanmak için kararlı ol.",
+   "motivation": "Mesleki yolunu kararlılıkla şekillendir.",
+   "basis": "Ay 10. evinde Yay burcunda Yeniay yapıyor.",
+   "sky_events": [
+    "Bugün Yeniay (Yay burcunda) gerçekleşiyor.",
+    "Merkür ile Mars arasında kare açısı bugün tam oluyor.",
+    "Venüs ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 17°17'",
+    "Ay Yay'da 20°59'",
+    "Merkür Yay'da 4°35'",
+    "Venüs Akrep'te 3°27'",
+    "Mars Başak'ta 4°49'",
+    "Jüpiter Aslan'da 27°00'",
+    "Satürn Koç'ta 7°55' ℞",
+    "Uranüs İkizler'de 3°07' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°44'"
    ],
    "moon_phase": "Yeniay"
   }
