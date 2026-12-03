@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-03T14:39:29+03:00",
+ "model": "gemini-3.5-flash-lite",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 18°18'",
+   "Ay Oğlak'ta 2°53'",
+   "Merkür Yay'da 6°06'",
+   "Venüs Akrep'te 4°11'",
+   "Mars Başak'ta 5°08'",
+   "Jüpiter Aslan'da 27°00'",
+   "Satürn Koç'ta 7°55' ℞",
+   "Uranüs İkizler'de 3°04' ℞",
+   "Neptün Koç'ta 1°37' ℞",
+   "Plüton Kova'da 3°46'"
+  ],
+  "events": [
+   "Ay bugün Oğlak'a geçiyor.",
+   "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+   "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
+   "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
+   "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Yeniay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Kariyer adımları",
+   "short": "Kariyer hedeflerin için pratik adımlar at.",
+   "text": "Bugün Oğlak burcuna geçen Ay, iş yaşamındaki sorumluluklarına odaklanmanı sağlıyor. Venüs ile kurduğu olumlu açı finansal ortaklıklarda destek verirken, Mars ile olan uyumu günlük işlerini hızlandırıyor. Neptün ve Satürn ile oluşan kare açılar ise kişisel hedeflerinle üzerindeki baskı arasında denge kurman gerektiğini hatırlatıyor. İş yükünü hafifletmek için tempolu ve disiplinli bir plan yap.",
+   "motivation": "İş disipliniyle geleceği inşa et",
+   "basis": "Ay 10. evinde, Mars ile üçgen, Satürn ile kare açı yaparken Oğlak burcuna geçiyor."
+  },
+  "boga": {
+   "focus": "Ufuk Çizgisi",
+   "short": "Ay'ın Oğlak burcuna geçişiyle yeni ufuklara bakıyorsun.",
+   "text": "Zihinsel olarak genişleme arzusu duyduğun bir döneme giriyorsun. Ay'ın Oğlak burcuna ilerlemesi, uzak hedeflerini daha gerçekçi bir süzgeçten geçirmeni sağlıyor. Başak burcundaki Mars'ın destekleyici enerjisi, yaratıcı uğraşlarında verimliliğini artırırken seni motive ediyor. Venüs'ün kurduğu sekstil açı sayesinde sosyal ilişkilerinde tatlı ve huzurlu bir akış yakalayabilirsin. Uzun vadeli planlarını kağıda dökerek somutlaştır.",
+   "motivation": "Uzak hedeflere sağlam adımlarla yaklaş.",
+   "basis": "Ay Oğlak burcunda ilerliyor ve Mars ile üçgen açı oluşturuyor."
+  },
+  "ikizler": {
+   "focus": "Ortak Kaynaklar",
+   "short": "Oğlak burcuna geçen Ay ile bütçe konuları öne çıkıyor.",
+   "text": "Finansal paylaşımlar ve ortaklaşa yürütülen işler bugün gündeminin üst sıralarında yer alıyor. Ay'ın Oğlak burcundaki seyahati, maddiyata dair daha ciddi ve planlı bir tutum takınmanı istiyor. Mars'ın ev alanındaki konumuyla desteklenen üçgen açı, hane içinde yapılması gereken düzenlemeleri hızlandırıyor. Venüs'ün kurduğu uyumlu köprü, çalışma ortamında dengeli bir iletişim kurmanı kolaylaştırıyor. Hesap cetvelini gözden geçirip gereksiz harcamaları ayıkla.",
+   "motivation": "Maddi dengeni akılcı yöntemlerle koru.",
+   "basis": "Ay Oğlak burcuna geçiyor; Mars ile üçgen, Venüs ile sekstil açı kuruyor."
+  },
+  "yengec": {
+   "focus": "İkili İlişkiler",
+   "short": "Ay'ın Oğlak burcuna geçişi ortaklıkları aydınlatıyor.",
+   "text": "Karşılıklı ilişkilerde sorumlulukların ve ortak kararların önem kazandığı bir sürece adım atıyorsun. Ay'ın Oğlak burcuna geçişi, bağ kurduğun kişilerle olan dinamiklerini daha rasyonel ele almanı sağlıyor. Başak burcundaki Mars'ın iletişim evinden verdiği destek, sözlü ifadelerinde net ve ikna edici olmanı destekliyor. Venüs ile gerçekleşen altmışlık açı, keyifli paylaşımlar için hoş bir alan yaratıyor. İlişkilerindeki beklentileri açıkça masaya yatır.",
+   "motivation": "Bağlarını sağduyu ve şefkatle besle.",
+   "basis": "Ay Oğlak burcunda, Venüs ile altmışlık ve Mars ile üçgen açı yapmaktadır."
+  },
+  "aslan": {
+   "focus": "Günlük Düzen",
+   "short": "Oğlak burcuna geçen Ay tempoluları artırıyor.",
+   "text": "Çalışma hayatın ve günlük rutininle ilgili konular bugün odak noktanı oluşturuyor. Ay'ın Oğlak burcuna geçişi, işleri yoluna koymak ve düzen sağlamak adına sana disiplin veriyor. Mars'ın kazanç alanındaki üçgen açısı, maddi konularda atacağın adımlara pratik bir ivme kazandırıyor. Venüs'ün hane içi uyumu destekleyen açısı ise iç huzurunu tazelemene yardımcı oluyor. Günlük iş listeni yaparak zihnini sadeleştir.",
+   "motivation": "Üretken enerjini pratik çözümlerle buluştur.",
+   "basis": "Ay Oğlak burcuna geçiyor; Mars ile üçgen, Venüs ile sekstil açıda."
+  },
+  "basak": {
+   "focus": "Yaratıcı Alanlar",
+   "short": "Ay'ın Oğlak burcuna geçişiyle keyiflere zaman ayırıyorsun.",
+   "text": "Kendi burcundaki Mars'ın enerjisiyle dolup taşarken, Ay'ın Oğlak burcuna geçişi yaratıcı projelerine odaklanmanı sağlıyor. Kendini ortaya koymak ve yeteneklerini sergilemek adına oldukça verimli bir zaman dilimindesin. Venüs'ün iletişim alanındaki olumlu açısı, yakın çevrenle olan diyaloglarında tatlı bir ton yakalamanı destekliyor. Üzerinde çalıştığın hobilerini veya kişisel projelerini ilerletmek için bu enerjiyi kullan.",
+   "motivation": "Yaratıcı tutkularını cesaretle hayata geçir.",
+   "basis": "Ay Oğlak burcuna geçiyor; burcundaki Mars ile üçgen açı yapıyor."
+  },
+  "terazi": {
+   "focus": "Yuva Huzuru",
+   "short": "Oğlak burcuna geçen Ay ev içi konuları canlandırıyor.",
+   "text": "Yaşam alanın, aile ilişkilerin ve iç dünyan bugün senin için öncelikli hale geliyor. Ay'ın Oğlak burcuna geçişi, hane içinde yapılması gereken yapısal düzenlemelere dikkat çekiyor. Mars'ın dinlenme alanındaki olumlu desteği, arka planda yürüttüğün işlerde sana gizli bir güç veriyor. Venüs'ün öz değer alanındaki altmışlık açısı, maddi kaynaklarını yönetirken kendini daha güvende hissetmeni sağlıyor. Evinde huzurlu bir köşe yaratarongününü sakinleştir.",
+   "motivation": "Köklerinde bulduğun sakinliği koru.",
+   "basis": "Ay Oğlak burcuna geçiyor; Mars ile üçgen, Venüs ile sekstil açıda."
+  },
+  "akrep": {
+   "focus": "İletişim ve Akış",
+   "short": "Ay'ın Oğlak burcuna geçişi zihnini netleştiriyor.",
+   "text": "Yakın çevrenle olan diyalogların ve bilgi alışverişin bugün hız kazanıyor. Ay'ın Oğlak burcuna ilerlemesi, fikirlerini ifade ederken daha somut ve mantıklı argümanlar sunmanı sağlıyor. Kendi burcunda parlayan Venüs, kişisel cazibeni artırırken sosyal çevrende de hoş bir rüzgar estiriyor. Mars'ın grup aktivitelerindeki destekleyici konumu, ortak hedefler için başlattığın projelere ivme kazandırıyor. Planlarını net bir dille çevrendekilere aktar.",
+   "motivation": "Düşüncelerini net adımlarla somutlaştır.",
+   "basis": "Ay Oğlak burcuna geçiyor; burcundaki Venüs ile altmışlık açı yapıyor."
+  },
+  "yay": {
+   "focus": "Maddi Değerler",
+   "short": "Oğlak burcuna geçen Ay kazançları gündeme getiriyor.",
+   "text": "Güneş'in burcundaki konumu sana canlılık katarken, Ay'ın Oğlak burcuna geçişi maddi konuları öne çıkarıyor. Bütçeni gözden geçirmek ve kaynaklarını daha verimli yönetmek adına mantıklı kararlar alabilirsin. Kariyer evindeki Mars'ın destekleyici açısı, iş hayatındaki çabalarının somut karşılığını bulmasında sana yardımcı oluyor. Venüs'ün iç dünyandaki huzuru destekleyen açısı, ruhsal olarak dinlenmene olanak tanıyor. Finansal hedeflerini gerçekçi bir plana oturt.",
+   "motivation": "Kaynaklarını bilinçli adımlarla yönet.",
+   "basis": "Ay Oğlak burcuna geçiyor; Mars ile üçgen açı kuruyor."
+  },
+  "oglak": {
+   "focus": "Kişisel Kararlar",
+   "short": "Ay'ın kendi burcuna geçişiyle inisiyatif alıyorsun.",
+   "text": "Bugün Ay'ın senin burcuna geçişiyle birlikte kişisel hayatında ve hedeflerinde ipleri eline alıyorsun. Görünürlüğün artarken, çevrendeki insanlarla kurduğun bağlarda daha yapıcı bir tutum sergileyebilirsin. Başak burcundaki Mars'ın uzak alanla kurduğu uyumlu açı, vizyoner projeler için sana pratik bir cesaret veriyor. Venüs'ün sosyal gruplar evinden yaptığı sekstil açı, arkadaşlık ilişkilerini tazelemene vesile oluyor. Kendi önceliklerini kararlılıkla belirle.",
+   "motivation": "Kendi çizginle geleceğe güvenle yürü.",
+   "basis": "Ay Oğlak burcuna geçiyor; Mars ile üçgen, Venüs ile sekstil açı yapıyor."
+  },
+  "kova": {
+   "focus": "İçsel Alan",
+   "short": "Oğlak burcuna geçen Ay seni dinlenmeye davet ediyor.",
+   "text": "Sosyal koşturmacalardan biraz uzaklaşıp kendi kabuğuna çekilmek isteyebileceğin bir döneme giriyorsun. Ay'ın Oğlak burcuna geçişi, iç dünyanı dinlemen ve zihnini dinlendirmen için sana fırsat tanıyor. Kariyer evindeki Venüs'ün kurduğu olumlu açı, mesleki ilişkilerinde zarif ve uzlaşmacı bir tavır takınmanı kolaylaştırıyor. Ortaklaşa finansal konularda Mars'ın destekleyici enerjisinden faydalanabilirsin. Günün geri kalanında kendine sessiz bir zaman ayır.",
+   "motivation": "Sessizliğin getirdiği durulukla tazelen.",
+   "basis": "Ay Oğlak burcuna geçiyor; Venüs ile sekstil açı yapıyor."
+  },
+  "balik": {
+   "focus": "Sosyal projeler",
+   "short": "Grup çalışmalarıyla ortak hedeflere odaklan.",
+   "text": "Ay'ın Oğlak burcuna geçişiyle birlikte sosyal çevren ve ortak hedeflerin ön plana çıkıyor. Venüs'ün kurduğu altmışlık açı uzaklardan gelecek güzel haberleri müjdelerken, Mars ile yapılan üçgen ikili ilişkilerde iş birliğini güçlendiriyor. Neptün ve Satürn'ün maddi konulardaki kare açıları bütçeni gözden geçirmeni gerektirebilir. Arkadaş gruplarınla ortak projeler geliştirerek verimli bir gün geçirebilirsin.",
+   "motivation": "Grup gücüyle yeni ufuklara açıl",
+   "basis": "Ay 11. evine geçerken Venüs ile altmışlık, Satürn ile kare açı yapıyor."
+  }
+ }
+}

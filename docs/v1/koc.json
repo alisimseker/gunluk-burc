@@ -1,33 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-02T19:58:49+03:00",
+ "updated": "2026-12-03T14:39:29+03:00",
  "days": [
-  {
-   "date": "2026-12-01",
-   "focus": "Çalışma Temposu",
-   "short": "Masandaki birikmiş evrakları ve işleri ayıklamak sana hafiflik getirebilir.",
-   "text": "Günlük akışındaki detaylar ile büyük hedeflerin arasında sıkışmış hissedebilirsin. Başak burcundaki Son Dördün, tamamlanması gereken pratik işlere odaklanmanı istiyor. Yarım kalmış küçük görevleri sırayla bitirmek kafandaki karmaşayı hızla dağıtacaktır. Bugün enerjini dağıtmak yerine listene sadık kalmayı dene.",
-   "motivation": "Tamamlanan küçük işler özgürleştirir.",
-   "basis": "Başak burcunda 6. evinde gerçekleşen Son Dördün ve Yay'daki Güneş ile Ay arasındaki kare.",
-   "sky_events": [
-    "Bugün Son Dördün (Başak burcunda) gerçekleşiyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 9°10'",
-    "Ay Başak'ta 10°39'",
-    "Merkür Akrep'te 22°35'",
-    "Venüs Terazi'de 28°12'",
-    "Mars Başak'ta 2°04'",
-    "Jüpiter Aslan'da 26°48'",
-    "Satürn Koç'ta 8°00' ℞",
-    "Uranüs İkizler'de 3°26' ℞",
-    "Neptün Koç'ta 1°39' ℞",
-    "Plüton Kova'da 3°33'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-02",
    "focus": "Ortak İletişim",
@@ -233,6 +208,35 @@
     "Uranüs İkizler'de 3°07' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°44'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2026-12-10",
+   "focus": "Kariyer adımları",
+   "short": "Kariyer hedeflerin için pratik adımlar at.",
+   "text": "Bugün Oğlak burcuna geçen Ay, iş yaşamındaki sorumluluklarına odaklanmanı sağlıyor. Venüs ile kurduğu olumlu açı finansal ortaklıklarda destek verirken, Mars ile olan uyumu günlük işlerini hızlandırıyor. Neptün ve Satürn ile oluşan kare açılar ise kişisel hedeflerinle üzerindeki baskı arasında denge kurman gerektiğini hatırlatıyor. İş yükünü hafifletmek için tempolu ve disiplinli bir plan yap.",
+   "motivation": "İş disipliniyle geleceği inşa et",
+   "basis": "Ay 10. evinde, Mars ile üçgen, Satürn ile kare açı yaparken Oğlak burcuna geçiyor.",
+   "sky_events": [
+    "Ay bugün Oğlak'a geçiyor.",
+    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 18°18'",
+    "Ay Oğlak'ta 2°53'",
+    "Merkür Yay'da 6°06'",
+    "Venüs Akrep'te 4°11'",
+    "Mars Başak'ta 5°08'",
+    "Jüpiter Aslan'da 27°00'",
+    "Satürn Koç'ta 7°55' ℞",
+    "Uranüs İkizler'de 3°04' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°46'"
    ],
    "moon_phase": "Yeniay"
   }

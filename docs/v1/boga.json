@@ -1,33 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-02T19:58:49+03:00",
+ "updated": "2026-12-03T14:39:29+03:00",
  "days": [
-  {
-   "date": "2026-12-01",
-   "focus": "Keyif ve Bütçe",
-   "short": "Yaratıcı projelerine zaman ayırırken harcamalarını kontrol altında tutmalısın.",
-   "text": "Eğlenceli uğraşlara vakit ayırmak isterken bütçeni zorlama riski taşıyorsun. 5. evinde ilerleyen Ay, yeteneklerini sergileme arzunu öne çıkarırken Güneş'in karesi bütçe dengeni sarsabilir. Kendine küçük ve maliyetsiz bir mola alanı yaratmak iyi bir çözüm olabilir. Sahip olduklarınla yetinip üretmeye devam et.",
-   "motivation": "Sade zevkler en büyük zenginliktir.",
-   "basis": "Ay Başak burcunda 5. evinde ve Güneş ile kare açı yapıyor.",
-   "sky_events": [
-    "Bugün Son Dördün (Başak burcunda) gerçekleşiyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 9°10'",
-    "Ay Başak'ta 10°39'",
-    "Merkür Akrep'te 22°35'",
-    "Venüs Terazi'de 28°12'",
-    "Mars Başak'ta 2°04'",
-    "Jüpiter Aslan'da 26°48'",
-    "Satürn Koç'ta 8°00' ℞",
-    "Uranüs İkizler'de 3°26' ℞",
-    "Neptün Koç'ta 1°39' ℞",
-    "Plüton Kova'da 3°33'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-02",
    "focus": "Ortak Heyecanlar",
@@ -233,6 +208,35 @@
     "Uranüs İkizler'de 3°07' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°44'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2026-12-10",
+   "focus": "Ufuk Çizgisi",
+   "short": "Ay'ın Oğlak burcuna geçişiyle yeni ufuklara bakıyorsun.",
+   "text": "Zihinsel olarak genişleme arzusu duyduğun bir döneme giriyorsun. Ay'ın Oğlak burcuna ilerlemesi, uzak hedeflerini daha gerçekçi bir süzgeçten geçirmeni sağlıyor. Başak burcundaki Mars'ın destekleyici enerjisi, yaratıcı uğraşlarında verimliliğini artırırken seni motive ediyor. Venüs'ün kurduğu sekstil açı sayesinde sosyal ilişkilerinde tatlı ve huzurlu bir akış yakalayabilirsin. Uzun vadeli planlarını kağıda dökerek somutlaştır.",
+   "motivation": "Uzak hedeflere sağlam adımlarla yaklaş.",
+   "basis": "Ay Oğlak burcunda ilerliyor ve Mars ile üçgen açı oluşturuyor.",
+   "sky_events": [
+    "Ay bugün Oğlak'a geçiyor.",
+    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 18°18'",
+    "Ay Oğlak'ta 2°53'",
+    "Merkür Yay'da 6°06'",
+    "Venüs Akrep'te 4°11'",
+    "Mars Başak'ta 5°08'",
+    "Jüpiter Aslan'da 27°00'",
+    "Satürn Koç'ta 7°55' ℞",
+    "Uranüs İkizler'de 3°04' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°46'"
    ],
    "moon_phase": "Yeniay"
   }
