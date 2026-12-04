@@ -1,33 +1,8 @@
 {
  "sign": "yengec",
  "name": "Yengeç",
- "updated": "2026-12-03T23:59:50+03:00",
+ "updated": "2026-12-04T13:54:35+03:00",
  "days": [
-  {
-   "date": "2026-12-02",
-   "focus": "Düşünceleri Paylaşmak",
-   "short": "Kardeşlerinle veya yakın dostlarınla keyifli projelere zemin hazırlayabilirsin.",
-   "text": "Zihninde dolanan yaratıcı düşünceleri yakın çevrene rahatlıkla açabilirsin. Kelimelerinle ilham yayabilir, içindeki neşeyi yazarak ya da konuşarak dışarı aktarabilirsin. Kısa yolculuklar veya sanatsal uğraşlar zihnini rahatlatabilir. Sevdiklerinle yapacağın samimi sohbetler sayesinde hem eğlenebilir hem de yeni fikirler üretebilirsin.",
-   "motivation": "Samimiyet düşüncelere renk katar.",
-   "basis": "3. evdeki Ay'ın 5. evdeki Merkür ile kurduğu sekstil açı tamlaşıyor.",
-   "sky_events": [
-    "Ay bugün Terazi'ye geçiyor.",
-    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 10°11'",
-    "Ay Başak'ta 23°58'",
-    "Merkür Akrep'te 24°03'",
-    "Venüs Terazi'de 28°47'",
-    "Mars Başak'ta 2°26'",
-    "Jüpiter Aslan'da 26°50'",
-    "Satürn Koç'ta 7°59' ℞",
-    "Uranüs İkizler'de 3°24' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°35'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-03",
    "focus": "Hane İçi Düzen",
@@ -239,6 +214,31 @@
     "Plüton Kova'da 3°46'"
    ],
    "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2026-12-11",
+   "focus": "Görev Ve Sorumluluk",
+   "short": "Mesleki hedeflerinde sistemli hareket ederek günlük ritmini kolaylaştır.",
+   "text": "Onuncu evinde düz harekete başlayan Satürn, iş hayatındaki tıkalı alanları açarak hedeflerine odaklanmanı kolaylaştırıyor. Altıncı evindeki Merkür'ün Satürn ile kurduğu yapıcı temas, iş ortamında iletişim ve düzeni pratik adımlarla kurabileceğini gösteriyor. Günlük koşturmacada ayrıntıları atlamadan plan yapmak zihnini rahatlatacaktır.",
+   "motivation": "Sorumluluklarını bilinçli adımlarla hafiflet.",
+   "basis": "6. evindeki Merkür, 10. evinde düz harekete geçen Satürn ile üçgen açı oluşturuyor.",
+   "sky_events": [
+    "Satürn bugün düz harekete geçiyor.",
+    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 19°19'",
+    "Ay Oğlak'ta 14°43'",
+    "Merkür Yay'da 7°38'",
+    "Venüs Akrep'te 4°57'",
+    "Mars Başak'ta 5°26'",
+    "Jüpiter Aslan'da 27°01'",
+    "Satürn Koç'ta 7°55'",
+    "Uranüs İkizler'de 3°02' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°47'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
   }
  ]
 }

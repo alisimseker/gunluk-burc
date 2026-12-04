@@ -1,33 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-03T23:59:50+03:00",
+ "updated": "2026-12-04T13:54:35+03:00",
  "days": [
-  {
-   "date": "2026-12-02",
-   "focus": "Mesleki İletişim",
-   "short": "Kariyer hedeflerinde sosyal çevrenin bilgi birikiminden faydalanabilirsin.",
-   "text": "Bakış açını genişleten fikirleri toplumsal imajına entegre etmek için uygun bir gün. Arkadaş çevren veya dahil olduğun topluluklarla yapacağın bilgi alışverişi işlerini kolaylaştırır. Hedeflerine emin adımlarla yürürken diplomasiyi ve nezaketi elden bırakmamalısın. Mesleki alanda atacağın pratik adımlar saygınlığını artırabilir.",
-   "motivation": "Sağlam ilişkiler başarıyı destekler.",
-   "basis": "Ay'ın 9. evden 10. eve geçişi ve 11. evdeki Merkür ile altmışlık açısı.",
-   "sky_events": [
-    "Ay bugün Terazi'ye geçiyor.",
-    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 10°11'",
-    "Ay Başak'ta 23°58'",
-    "Merkür Akrep'te 24°03'",
-    "Venüs Terazi'de 28°47'",
-    "Mars Başak'ta 2°26'",
-    "Jüpiter Aslan'da 26°50'",
-    "Satürn Koç'ta 7°59' ℞",
-    "Uranüs İkizler'de 3°24' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°35'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-03",
    "focus": "Kariyer Stratejisi",
@@ -239,6 +214,31 @@
     "Plüton Kova'da 3°46'"
    ],
    "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2026-12-11",
+   "focus": "İçsel Yapılanma",
+   "short": "Kendi iç dünyanda yakaladığın sükunet yaşam alanına düzen kazandırıyor.",
+   "text": "Burcunda ilerleyen Ay sana güçlü bir farkındalık verirken, dördüncü evinde düz harekete geçen Satürn köklerine ve evine dair belirsizlikleri tamamlıyor. On ikinci evindeki Merkür ile dördüncü evindeki Satürn arasındaki üçgen, içsel olarak sakinleşip geçmiş deneyimlerinden pratik dersler çıkarabileceğini gösteriyor. Bugün kendine vakit ayırarak zihnini berraklaştırabilirsin.",
+   "motivation": "İçsel dengeni sağduyuyla koru.",
+   "basis": "12. evindeki Merkür, 4. evinde düz harekete geçen yöneticin Satürn ile üçgen yapıyor.",
+   "sky_events": [
+    "Satürn bugün düz harekete geçiyor.",
+    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 19°19'",
+    "Ay Oğlak'ta 14°43'",
+    "Merkür Yay'da 7°38'",
+    "Venüs Akrep'te 4°57'",
+    "Mars Başak'ta 5°26'",
+    "Jüpiter Aslan'da 27°01'",
+    "Satürn Koç'ta 7°55'",
+    "Uranüs İkizler'de 3°02' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°47'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
   }
  ]
 }

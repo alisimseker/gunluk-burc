@@ -1,33 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-03T23:59:50+03:00",
+ "updated": "2026-12-04T13:54:35+03:00",
  "days": [
-  {
-   "date": "2026-12-02",
-   "focus": "Ortak İletişim",
-   "short": "İkili ilişkilerinde net ve derinlikli bir iletişim kurma fırsatı yakalayabilirsin.",
-   "text": "Günlük koşturmacanın detaylarından sıyrılıp birebir ilişkilerine odaklanmak sana ferahlık getirebilir. Karşındaki kişiyle gizli kalmış veya teferruatlı bir finansal konuyu konuşmak için uygun şartlar oluşuyor. Düşüncelerini aktarırken incelikli ve yapıcı bir dille ilerlemeyi seçebilirsin. Ortaklıklarda sükuneti korumak atacağın adımları kolaylaştıracaktır.",
-   "motivation": "Samimi diyaloglar dengeli bağlar örer.",
-   "basis": "Ay'ın Başak'tan Terazi'ye geçişi ve Akrep'teki Merkür ile altmışlık açısı.",
-   "sky_events": [
-    "Ay bugün Terazi'ye geçiyor.",
-    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 10°11'",
-    "Ay Başak'ta 23°58'",
-    "Merkür Akrep'te 24°03'",
-    "Venüs Terazi'de 28°47'",
-    "Mars Başak'ta 2°26'",
-    "Jüpiter Aslan'da 26°50'",
-    "Satürn Koç'ta 7°59' ℞",
-    "Uranüs İkizler'de 3°24' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°35'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-03",
    "focus": "Birlikte Yeni Adımlar",
@@ -239,6 +214,31 @@
     "Plüton Kova'da 3°46'"
    ],
    "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2026-12-11",
+   "focus": "Uzun Vadeli Plan",
+   "short": "Kişisel duruşunu sağlamlaştırırken geleceğe dair fikirlerin somutlaşıyor.",
+   "text": "Kendi burcunda düz harekete geçen Satürn, duruşuna ve kararlılığına net bir zemin sunuyor. Dokuzuncu evindeki Merkür ile kurduğu olumlu temas, akademik, hukuki veya uzak planlarla ilgili fikirlerini düzene sokmana yardım ediyor. Kararlarını alırken sadece bugünü değil, ileriyi düşünerek adım atabilirsin. Bugün zihnindeki karmaşayı silip netleşmek için ideal.",
+   "motivation": "Kararlarını sağlam temellere oturtarak ilerle.",
+   "basis": "Satürn 1. evinde düz harekete geçerken Yay'daki Merkür ile üçgen açı yapıyor.",
+   "sky_events": [
+    "Satürn bugün düz harekete geçiyor.",
+    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 19°19'",
+    "Ay Oğlak'ta 14°43'",
+    "Merkür Yay'da 7°38'",
+    "Venüs Akrep'te 4°57'",
+    "Mars Başak'ta 5°26'",
+    "Jüpiter Aslan'da 27°01'",
+    "Satürn Koç'ta 7°55'",
+    "Uranüs İkizler'de 3°02' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°47'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
   }
  ]
 }

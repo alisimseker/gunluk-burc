@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-04T13:54:35+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 19°19'",
+   "Ay Oğlak'ta 14°43'",
+   "Merkür Yay'da 7°38'",
+   "Venüs Akrep'te 4°57'",
+   "Mars Başak'ta 5°26'",
+   "Jüpiter Aslan'da 27°01'",
+   "Satürn Koç'ta 7°55'",
+   "Uranüs İkizler'de 3°02' ℞",
+   "Neptün Koç'ta 1°37' ℞",
+   "Plüton Kova'da 3°47'"
+  ],
+  "events": [
+   "Satürn bugün düz harekete geçiyor.",
+   "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Büyüyen Hilal"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Uzun Vadeli Plan",
+   "short": "Kişisel duruşunu sağlamlaştırırken geleceğe dair fikirlerin somutlaşıyor.",
+   "text": "Kendi burcunda düz harekete geçen Satürn, duruşuna ve kararlılığına net bir zemin sunuyor. Dokuzuncu evindeki Merkür ile kurduğu olumlu temas, akademik, hukuki veya uzak planlarla ilgili fikirlerini düzene sokmana yardım ediyor. Kararlarını alırken sadece bugünü değil, ileriyi düşünerek adım atabilirsin. Bugün zihnindeki karmaşayı silip netleşmek için ideal.",
+   "motivation": "Kararlarını sağlam temellere oturtarak ilerle.",
+   "basis": "Satürn 1. evinde düz harekete geçerken Yay'daki Merkür ile üçgen açı yapıyor."
+  },
+  "boga": {
+   "focus": "Ortak Denge",
+   "short": "Yakın ilişkilerinde kurduğun pratik iletişim çözüm yollarını aralıyor.",
+   "text": "Yedinci evindeki Venüs ile beşinci evindeki Mars arasındaki uyum, birebir ilişkilerinde yapıcı bir akış yakalamanı sağlıyor. Sevdiklerinle ortak projelere yönelmek veya bekleyen meseleleri konuşmak kolaylaşıyor. Zihninin derinliklerindeki kaygılar, Satürn'ün on ikinci evinde ileri gitmesiyle yavaş yavaş dağılıyor. Karşılıklı jestlerle gününü güzelleştirebilirsin.",
+   "motivation": "Sevgini samimi eylemlerle görünür kıl.",
+   "basis": "7. evindeki Venüs, 5. evindeki Mars ile altmışlık açı yapıyor."
+  },
+  "ikizler": {
+   "focus": "Yapıcı Sözleşmeler",
+   "short": "Sosyal çevren ve ortaklıklarında net ve güvenilir konuşmalar öne çıkıyor.",
+   "text": "Karşıt burcundaki Merkür ile 11. evindeki Satürn arasındaki üçgen açı, insanlarla kurduğun bağlarda sözlerinin ağırlık kazanmasını sağlıyor. Grup çalışmalarında veya ikili görüşmelerde açık ve net anlaşmalar sağlayabilirsin. On birinci evinde düz harekete geçen Satürn, gelecek hayallerin konusunda daha kararlı hareket etmeni destekliyor.",
+   "motivation": "Düşüncelerini netlikle eyleme dönüştür.",
+   "basis": "7. evindeki Merkür, 11. evindeki Satürn ile üçgen açı yapıyor."
+  },
+  "yengec": {
+   "focus": "Görev Ve Sorumluluk",
+   "short": "Mesleki hedeflerinde sistemli hareket ederek günlük ritmini kolaylaştır.",
+   "text": "Onuncu evinde düz harekete başlayan Satürn, iş hayatındaki tıkalı alanları açarak hedeflerine odaklanmanı kolaylaştırıyor. Altıncı evindeki Merkür'ün Satürn ile kurduğu yapıcı temas, iş ortamında iletişim ve düzeni pratik adımlarla kurabileceğini gösteriyor. Günlük koşturmacada ayrıntıları atlamadan plan yapmak zihnini rahatlatacaktır.",
+   "motivation": "Sorumluluklarını bilinçli adımlarla hafiflet.",
+   "basis": "6. evindeki Merkür, 10. evinde düz harekete geçen Satürn ile üçgen açı oluşturuyor."
+  },
+  "aslan": {
+   "focus": "Yaratıcı Disiplin",
+   "short": "Eğlenceli fikirlerini pratik planlara dönüştürerek kalıcı adımlar at.",
+   "text": "Beşinci evinde hareket eden Merkür, dokuzuncu evindeki Satürn ile uyumlu bir açı kuruyor. Hobilerini, sanatsal projelerini veya keyif aldığın konuları ciddiyetle ele alıp somutlaştırmak için elverişli bir zamandasın. Dokuzuncu evindeki Satürn’ün ileri harekete geçişi de vizyonunu genişletirken sana daha sağlam bir bakış açısı kazandırıyor.",
+   "motivation": "Hayallerini pratik uygulamalarla taçlandır.",
+   "basis": "5. evindeki Merkür, 9. evindeki Satürn ile üçgen açı yapıyor."
+  },
+  "basak": {
+   "focus": "Kişisel Eylem",
+   "short": "Enerjini ve iletişim gücünü birleştirerek zihnindeki tasarıları başlat.",
+   "text": "Birinci evindeki Mars, üçüncü evindeki Venüs ile uyum içinde hareket ederken kişisel girişimlerinde tatlı bir dinamizm yakalıyorsun. Düşüncelerini net ve etkileyici bir şekilde aktarman kolaylaşıyor. Dördüncü evindeki Merkür ile sekizinci evindeki Satürn üçgeni ise ev içi veya ailevi finansal detayları çözüme kavuşturman için sağlam bir temel sunuyor.",
+   "motivation": "Adımlarını özgüven ve netlikle at.",
+   "basis": "1. evindeki Mars, 3. evindeki Venüs ile altmışlık açı kuruyor."
+  },
+  "terazi": {
+   "focus": "Sağlam Anlaşmalar",
+   "short": "İletişimde yakaladığın olgun yaklaşım ilişkilerinde güven ortamı yaratıyor.",
+   "text": "Üçüncü evindeki Merkür'ün yedinci evindeki Satürn ile yaptığı üçgen açı, ikili diyaloglarda ve pazarlıklarda yapıcı sonuçlar almanızı sağlıyor. Yedinci evindeki Satürn’ün düz harekete geçmesi, ortaklıklarındaki belirsizlikleri ortadan kaldırmaya yardımcı oluyor. Yakın çevrenle yürüttüğün fikir alışverişlerinde ciddi ve çözüm odaklı bir dil tercih edebilirsin.",
+   "motivation": "Bağlarını dürüstlük ve olgunlukla besle.",
+   "basis": "3. evindeki Merkür, 7. evinde düz harekete geçen Satürn ile üçgen yapıyor."
+  },
+  "akrep": {
+   "focus": "Bireysel İfade",
+   "short": "Kendini rahatça ortaya koyarken sosyal çevrenle uyum içinde çalışabilirsin.",
+   "text": "Birinci evinde ilerleyen Venüs, on birinci evindeki Mars ile yapıcı bir açı içinde. Bu etkileşim, duruşunla dikkat çekmeni ve sosyal gruplarda iş birliği kurmanı kolaylaştırıyor. İkinci evindeki Merkür ile altıncı evindeki Satürn üçgeni ise bütçe veya günlük çalışma rutinlerini daha planlı yürütmene destek oluyor.",
+   "motivation": "Özgün duruşunla çevrene ilham ol.",
+   "basis": "1. evindeki Venüs, 11. evindeki Mars ile altmışlık açı yapıyor."
+  },
+  "yay": {
+   "focus": "Kararlı Adımlar",
+   "short": "Zihnindeki özgün fikirleri ciddiyetle ele alıp somut projelere dönüştür.",
+   "text": "Burcunda ilerleyen Merkür, beşinci evindeki Satürn ile harika bir üçgen oluşturuyor. Zihninden geçen projeleri veya yaratıcı tasarıları disipline edip uygulamaya koyabilirsin. Beşinci evindeki Satürn’ün düz harekete geçmesiyle yeteneklerini sergilerken kendinden daha emin hissetmen mümkün. Sözlerinle etkileme gücün bugün oldukça yüksek.",
+   "motivation": "Düşüncelerine kararlılık katarak ilerle.",
+   "basis": "1. evindeki Merkür, 5. evindeki Satürn ile üçgen açı yapıyor."
+  },
+  "oglak": {
+   "focus": "İçsel Yapılanma",
+   "short": "Kendi iç dünyanda yakaladığın sükunet yaşam alanına düzen kazandırıyor.",
+   "text": "Burcunda ilerleyen Ay sana güçlü bir farkındalık verirken, dördüncü evinde düz harekete geçen Satürn köklerine ve evine dair belirsizlikleri tamamlıyor. On ikinci evindeki Merkür ile dördüncü evindeki Satürn arasındaki üçgen, içsel olarak sakinleşip geçmiş deneyimlerinden pratik dersler çıkarabileceğini gösteriyor. Bugün kendine vakit ayırarak zihnini berraklaştırabilirsin.",
+   "motivation": "İçsel dengeni sağduyuyla koru.",
+   "basis": "12. evindeki Merkür, 4. evinde düz harekete geçen yöneticin Satürn ile üçgen yapıyor."
+  },
+  "kova": {
+   "focus": "Zihinsel netlik",
+   "short": "Aylardır askıda kalan yazışmalar ve projeler bugün akıcı bir netlik kazanıyor.",
+   "text": "Aylardır kafanı kurcalayan veya geciken projelerde sözcüklerin nihayet yerli yerine oturduğunu görebilirsin. Satürn'ün düz hareketiyle birlikte öğrenme süreçlerinde ve resmi yazışmalarda çok daha akıcı ilerleyeceksin. Arkadaş gruplarınla yapacağın istişareler, aklındaki soyut projeleri gerçekçi taslaklara dönüştürebilir. Bugün yarım bıraktığın bir metni tamamlamak ya da bekleyen bir başvuruyu netleştirmek zihnini fazlasıyla rahatlatacaktır.",
+   "motivation": "Düşüncelerini somut kılavuzlara dönüştür.",
+   "basis": "3. evindeki Satürn'ün düz harekete geçmesi ve Merkür ile üçgen açı yapması."
+  },
+  "balik": {
+   "focus": "Kariyer Planı",
+   "short": "Mesleki alandaki açık konuşmalar kaynaklarını daha doğru yönetmeni sağlıyor.",
+   "text": "Onuncu evindeki Merkür, ikinci evindeki Satürn ile üçgen açı yapıyor. İş hayatında otorite figürleriyle yapacağın görüşmeler veya mesleki hedeflerin konusunda alacağın kararlar oldukça ayakları yere basan nitelikte. İkinci evinde düz harekete geçen Satürn, kişisel kaynakların ve öz değerin konusundaki tıkanıklıkları aşmana destek veriyor. Planlı hareket etmek seni rahatlatacak.",
+   "motivation": "Mesleki adımlarını kararlılıkla somutlaştır.",
+   "basis": "10. evindeki Merkür, 2. evinde düz harekete geçen Satürn ile üçgen açı kuruyor."
+  }
+ }
+}

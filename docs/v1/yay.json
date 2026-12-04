@@ -1,33 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-03T23:59:50+03:00",
+ "updated": "2026-12-04T13:54:35+03:00",
  "days": [
-  {
-   "date": "2026-12-02",
-   "focus": "Sosyal Çevre ve Sezgi",
-   "short": "Toplumsal hedeflerini arkadaş gruplarınla paylaşarak destek bulabilirsin.",
-   "text": "Kariyerindeki detayları tamamladıktan sonra yönünü sosyal projelere ve dostluklara çevirebilirsin. Arka planda yürüttüğün zihinsel çalışmalar gruplar içinde daha net ifade sunmana yardımcı olur. Sezgilerine güvenerek kalabalıklar içinde yapıcı bir rol üstlenebilirsin. Geleceğe dair hedeflerini samimi sohbetlerle şekillendirebilirsin.",
-   "motivation": "Ortak hedefler dostlukla büyür.",
-   "basis": "Ay'ın Terazi burcuna geçişi ve Akrep'teki Merkür ile altmışlık açısı.",
-   "sky_events": [
-    "Ay bugün Terazi'ye geçiyor.",
-    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 10°11'",
-    "Ay Başak'ta 23°58'",
-    "Merkür Akrep'te 24°03'",
-    "Venüs Terazi'de 28°47'",
-    "Mars Başak'ta 2°26'",
-    "Jüpiter Aslan'da 26°50'",
-    "Satürn Koç'ta 7°59' ℞",
-    "Uranüs İkizler'de 3°24' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°35'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-03",
    "focus": "Gelecek İdealleri",
@@ -239,6 +214,31 @@
     "Plüton Kova'da 3°46'"
    ],
    "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2026-12-11",
+   "focus": "Kararlı Adımlar",
+   "short": "Zihnindeki özgün fikirleri ciddiyetle ele alıp somut projelere dönüştür.",
+   "text": "Burcunda ilerleyen Merkür, beşinci evindeki Satürn ile harika bir üçgen oluşturuyor. Zihninden geçen projeleri veya yaratıcı tasarıları disipline edip uygulamaya koyabilirsin. Beşinci evindeki Satürn’ün düz harekete geçmesiyle yeteneklerini sergilerken kendinden daha emin hissetmen mümkün. Sözlerinle etkileme gücün bugün oldukça yüksek.",
+   "motivation": "Düşüncelerine kararlılık katarak ilerle.",
+   "basis": "1. evindeki Merkür, 5. evindeki Satürn ile üçgen açı yapıyor.",
+   "sky_events": [
+    "Satürn bugün düz harekete geçiyor.",
+    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 19°19'",
+    "Ay Oğlak'ta 14°43'",
+    "Merkür Yay'da 7°38'",
+    "Venüs Akrep'te 4°57'",
+    "Mars Başak'ta 5°26'",
+    "Jüpiter Aslan'da 27°01'",
+    "Satürn Koç'ta 7°55'",
+    "Uranüs İkizler'de 3°02' ℞",
+    "Neptün Koç'ta 1°37' ℞",
+    "Plüton Kova'da 3°47'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
   }
  ]
 }
