@@ -1,34 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-04T20:55:23+03:00",
+ "updated": "2026-12-05T05:56:07+03:00",
  "days": [
-  {
-   "date": "2026-12-03",
-   "focus": "Farklı İletişimler",
-   "short": "Sosyal gruplarla kuracağın taze diyaloglar yeni fikirler doğurabilir.",
-   "text": "Zihnindeki parlak düşünceleri çevrenle paylaşmak sana beklenmedik kapılar açabilir. Kısa yolculuklar veya yapılacak görüşmeler esnasında özgün yaklaşımlarınla dikkat çekebilirsin. Arkadaş çevrenle bir araya gelerek ortak hedefler üzerine sohbet etmek keyifli bir akış oluşturacak. Düşüncelerini samimi ama net bir biçimde aktarmaya özen göster.",
-   "motivation": "Yenilikçi kelimelerle bağlantılarını tazele.",
-   "basis": "Ay 3. evinde, 11. evindeki Uranüs ile üçgen açıda.",
-   "sky_events": [
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 11°11'",
-    "Ay Terazi'de 6°58'",
-    "Merkür Akrep'te 25°31'",
-    "Venüs Terazi'de 29°23'",
-    "Mars Başak'ta 2°47'",
-    "Jüpiter Aslan'da 26°52'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°21' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°36'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-04",
    "focus": "Yuva Sığınakları",
@@ -237,6 +211,32 @@
     "Uranüs İkizler'de 3°02' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°47'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-12",
+   "focus": "Hane Bütçesi",
+   "short": "Evin için yapacağın akılcı harcamalar güven hissini pekiştiriyor.",
+   "text": "Ailenin ya da yaşam alanının ihtiyaçlarını karşılarken bütçeni titizlikle yönetmek sana içsel bir rahatlık sağlayacak. Eve dair bir tamiratı çözmek veya pratik bir eşya edinmek için bütçeni gözden geçirebilirsin. Maddi konularda atacağın sağlam ve hesaplı adımlar sevdiklerine de huzur veriyor. Günün ilerleyen saatlerinde birebir temasların ve ortak kararların ağırlık kazandığını fark edebilirsin.",
+   "motivation": "Hesaplı adımlar güveni tazeler.",
+   "basis": "4. evindeki Venüs ile 2. evindeki Mars arasındaki altmışlık açı kesinleşiyor.",
+   "sky_events": [
+    "Ay bugün Kova'ya geçiyor.",
+    "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 20°20'",
+    "Ay Oğlak'ta 26°30'",
+    "Merkür Yay'da 9°11'",
+    "Venüs Akrep'te 5°44'",
+    "Mars Başak'ta 5°44'",
+    "Jüpiter Aslan'da 27°01'",
+    "Satürn Koç'ta 7°55'",
+    "Uranüs İkizler'de 2°59' ℞",
+    "Neptün Koç'ta 1°36' ℞",
+    "Plüton Kova'da 3°48'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

@@ -1,34 +1,8 @@
 {
  "sign": "terazi",
  "name": "Terazi",
- "updated": "2026-12-04T20:55:23+03:00",
+ "updated": "2026-12-05T05:56:07+03:00",
  "days": [
-  {
-   "date": "2026-12-03",
-   "focus": "Kişisel İfade",
-   "short": "Kendi isteklerini öne çıkarmak duruşuna zarafet ve güç kazandıracak.",
-   "text": "Güne kendi ihtiyaçlarını ve beklentilerini ilk sıraya alarak başlamak seni güçlendiriyor. Yaratıcı potansiyelini dışarıya yansıtmak hem moralini yükseltecek hem de tarzını belirginleştirecek. Çevrendekilerle dengeli ama kararlı bir şekilde iletişim kurabilirsin. Kendi yolunu çizerken özgün fikirlerine güvenmeyi ihmal etme.",
-   "motivation": "Kendi çizgini zarafetle ortaya koy.",
-   "basis": "Ay 1. evinde, 5. evindeki Plüton ile üçgen açıda.",
-   "sky_events": [
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 11°11'",
-    "Ay Terazi'de 6°58'",
-    "Merkür Akrep'te 25°31'",
-    "Venüs Terazi'de 29°23'",
-    "Mars Başak'ta 2°47'",
-    "Jüpiter Aslan'da 26°52'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°21' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°36'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-04",
    "focus": "Maddi Dengeler",
@@ -237,6 +211,32 @@
     "Uranüs İkizler'de 3°02' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°47'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-12",
+   "focus": "Sessiz Üretkenlik",
+   "short": "Kendi köşende yürüttüğün hazırlıklar maddi hedeflerine sessizce güç katıyor.",
+   "text": "Dış dünyanın gürültüsünden uzaklaşıp arka planda bütçeni veya kaynaklarını gözden geçirmek sana berraklık getirecek. Başkalarına duyurmadan üzerinde çalıştığın bir uğraş, öz değerini ve gelir potansiyelini besleyebilir. Kendi emeğine duyduğun güveni artırmak için geçmiş tecrübelerden ders çıkarabilirsin. Gereksiz harcama dürtülerini sakinleştirmek adına kendine biraz dingin zaman tanı.",
+   "motivation": "Sakin emek bereketi besler.",
+   "basis": "2. evindeki Venüs ile 12. evindeki Mars arasındaki altmışlık açı kesinleşiyor.",
+   "sky_events": [
+    "Ay bugün Kova'ya geçiyor.",
+    "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 20°20'",
+    "Ay Oğlak'ta 26°30'",
+    "Merkür Yay'da 9°11'",
+    "Venüs Akrep'te 5°44'",
+    "Mars Başak'ta 5°44'",
+    "Jüpiter Aslan'da 27°01'",
+    "Satürn Koç'ta 7°55'",
+    "Uranüs İkizler'de 2°59' ℞",
+    "Neptün Koç'ta 1°36' ℞",
+    "Plüton Kova'da 3°48'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

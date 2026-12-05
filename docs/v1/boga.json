@@ -1,34 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-04T20:55:23+03:00",
+ "updated": "2026-12-05T05:56:07+03:00",
  "days": [
-  {
-   "date": "2026-12-03",
-   "focus": "İş Rutini Düzenleme",
-   "short": "Günlük işlerinde yakaladığın sistemli yaklaşım kariyer hedeflerini besliyor.",
-   "text": "Masanın üzerindeki veya zihnindeki birikmiş işleri toparlamak bugün sana büyük bir hafifleme hissi verecek. Günlük sorumluluklarını tamamlarken profesyonel hedeflerinden ilham alabilirsin. Küçük ama kararlı adımlarla ilerlemek mesleki duruşunu daha güçlü kılacaktır. Kendine çalışma alanında daha konforlu bir ortam yaratmayı deneyebilirsin.",
-   "motivation": "Düzenli çaba görünür sonuçlar getirir.",
-   "basis": "Ay 6. evinde, 10. evindeki Plüton ile üçgen açıda.",
-   "sky_events": [
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 11°11'",
-    "Ay Terazi'de 6°58'",
-    "Merkür Akrep'te 25°31'",
-    "Venüs Terazi'de 29°23'",
-    "Mars Başak'ta 2°47'",
-    "Jüpiter Aslan'da 26°52'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°21' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°36'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-04",
    "focus": "İlişkilerde Uyum",
@@ -237,6 +211,32 @@
     "Uranüs İkizler'de 3°02' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°47'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-12",
+   "focus": "İlişkilerde Uyum",
+   "short": "Birlikteliklerinde tutku ile özeni bir araya getirmek bağları canlandırıyor.",
+   "text": "İkili ilişkilerinde derin hislerle pratik adımları buluşturmak gününe hoş bir denge getiriyor. Sevdiğin kişiyle veya ortağınla yapacağın keyifli bir plan, aradaki iletişimi daha canlı ve samimi kılabilir. Kendini yaratıcı yollarla ortaya koyarken karşındakinin ihtiyaçlarına da özen göstermen bağları kuvvetlendirir. Birlikte üretilen çözümler her iki taraf için de ferahlık sağlayacaktır.",
+   "motivation": "Özenli tavır sevgiyi büyütür.",
+   "basis": "7. evindeki Venüs ile 5. evindeki Mars arasındaki altmışlık açı kesinleşiyor.",
+   "sky_events": [
+    "Ay bugün Kova'ya geçiyor.",
+    "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 20°20'",
+    "Ay Oğlak'ta 26°30'",
+    "Merkür Yay'da 9°11'",
+    "Venüs Akrep'te 5°44'",
+    "Mars Başak'ta 5°44'",
+    "Jüpiter Aslan'da 27°01'",
+    "Satürn Koç'ta 7°55'",
+    "Uranüs İkizler'de 2°59' ℞",
+    "Neptün Koç'ta 1°36' ℞",
+    "Plüton Kova'da 3°48'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

@@ -1,34 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-04T20:55:23+03:00",
+ "updated": "2026-12-05T05:56:07+03:00",
  "days": [
-  {
-   "date": "2026-12-03",
-   "focus": "Kariyer Stratejisi",
-   "short": "Hedeflerine odaklanarak atacağın adımlar mesleki saygınlığını pekiştirir.",
-   "text": "İş hayatında veya üstlendiğin sorumluluklarda sergileyeceğin ciddi tutum takdir toplayabilir. Maddi kazanımlarını uzun vadeli planlarla birleştirmek sana güçlü bir zemin hazırlıyor. Yetkilerini ve sorumluluklarını pratik biçimde yöneterek net sonuçlar elde edebilirsin. Adımlarını sakin ve planlı atarak ilerlemeyi sürdür.",
-   "motivation": "Disiplinli duruş kalıcı başarıyı getirir.",
-   "basis": "Ay 10. evinde, 2. evindeki Plüton ile üçgen açıda.",
-   "sky_events": [
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 11°11'",
-    "Ay Terazi'de 6°58'",
-    "Merkür Akrep'te 25°31'",
-    "Venüs Terazi'de 29°23'",
-    "Mars Başak'ta 2°47'",
-    "Jüpiter Aslan'da 26°52'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°21' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°36'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-04",
    "focus": "Dostluk Bağları",
@@ -237,6 +211,32 @@
     "Uranüs İkizler'de 3°02' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°47'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-12",
+   "focus": "Ufuk Açıcı Dostluklar",
+   "short": "Arkadaşlarınla paylaşacağın vizyoner fikirler yeni pencereler açıyor.",
+   "text": "Sosyal çevrendeki dostlarınla yapacağın derin paylaşımlar hayata dair inançlarını ve vizyonunu tazeliyor. Eğitim, seyahat veya yeni bir uzmanlık alanı üzerine konuşmak, ortak hedefleri görünür kılabilir. Farklı kültürlerden ya da çevrelerden insanlarla bir araya gelmek sana pratik çözüm yolları sunacaktır. Ay burcundan ayrılıp para alanına geçerken, edindiğin ilhamları kazanca dönüştürme fikrini tartabilirsin.",
+   "motivation": "Yeni fikirler ufkunu tazeler.",
+   "basis": "11. evindeki Venüs ile 9. evindeki Mars arasındaki altmışlık açı kesinleşiyor.",
+   "sky_events": [
+    "Ay bugün Kova'ya geçiyor.",
+    "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 20°20'",
+    "Ay Oğlak'ta 26°30'",
+    "Merkür Yay'da 9°11'",
+    "Venüs Akrep'te 5°44'",
+    "Mars Başak'ta 5°44'",
+    "Jüpiter Aslan'da 27°01'",
+    "Satürn Koç'ta 7°55'",
+    "Uranüs İkizler'de 2°59' ℞",
+    "Neptün Koç'ta 1°36' ℞",
+    "Plüton Kova'da 3°48'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

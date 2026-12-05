@@ -1,34 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-04T20:55:23+03:00",
+ "updated": "2026-12-05T05:56:07+03:00",
  "days": [
-  {
-   "date": "2026-12-03",
-   "focus": "Ufuk Genişletme",
-   "short": "Yeni şeyler öğrenmek ve farklı vizyonlar geliştirmek ruhunu özgürleştirecek.",
-   "text": "Bakış açını tazeleyecek araştırmalara veya eğitim konularına vakit ayırmak bugün sana ilham veriyor. Kişisel duruşundaki dönüşüm, olaylara daha geniş bir pencereden bakmanı sağlıyor. Yeni kültürler, felsefeler veya projeler hakkında bilgi edinmek zihnini canlandırabilir. İnançlarını pratik deneyimlerle beslemeyi deneyebilirsin.",
-   "motivation": "Yeni vizyonlarla özgürlüğüne yön ver.",
-   "basis": "Ay 9. evinde, 1. evindeki Plüton ile üçgen açıda.",
-   "sky_events": [
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 11°11'",
-    "Ay Terazi'de 6°58'",
-    "Merkür Akrep'te 25°31'",
-    "Venüs Terazi'de 29°23'",
-    "Mars Başak'ta 2°47'",
-    "Jüpiter Aslan'da 26°52'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°21' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°36'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-04",
    "focus": "Kariyerde Zarafet",
@@ -237,6 +211,32 @@
     "Uranüs İkizler'de 3°02' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°47'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-12",
+   "focus": "Kariyerde Dönüşüm",
+   "short": "Mesleki konularda gösterdiğin kararlılık ve özen itibarını güçlendiriyor.",
+   "text": "İş hayatında veya sorumluluklarında üstlendiğin görevleri titizlikle çözmek, saygınlığını ve ikna yeteneğini artırıyor. Ortak yürütülen bir bütçe ya da kaynak paylaşımında stratejik davranarak lehte sonuçlar elde edebilirsin. Ay'ın gün içinde burcuna geçmesiyle birlikte kendi isteklerine odaklanma hevesin belirginleşecek. Yeteneklerine güvenerek atacağın her pratik adım seni hedefine yaklaştırır.",
+   "motivation": "Stratejik emek saygınlık kazandırır.",
+   "basis": "10. evindeki Venüs ile 8. evindeki Mars arasındaki altmışlık açı kesinleşiyor.",
+   "sky_events": [
+    "Ay bugün Kova'ya geçiyor.",
+    "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 20°20'",
+    "Ay Oğlak'ta 26°30'",
+    "Merkür Yay'da 9°11'",
+    "Venüs Akrep'te 5°44'",
+    "Mars Başak'ta 5°44'",
+    "Jüpiter Aslan'da 27°01'",
+    "Satürn Koç'ta 7°55'",
+    "Uranüs İkizler'de 2°59' ℞",
+    "Neptün Koç'ta 1°36' ℞",
+    "Plüton Kova'da 3°48'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

@@ -1,34 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-04T20:55:23+03:00",
+ "updated": "2026-12-05T05:56:07+03:00",
  "days": [
-  {
-   "date": "2026-12-03",
-   "focus": "Duygusal Yenilenme",
-   "short": "Derinlerde saklı kalan pürüzleri çözmek zihinsel bir hafiflik sağlayacak.",
-   "text": "Paylaşımlı konularda ya da içsel değerlendirmelerinde mantıklı adımlar atmak bugün işini kolaylaştırıyor. Bilinçaltındaki yükleri fark edip onları sakince dönüştürme fırsatı bulabilirsin. Güven duygusunu sağlamlaştırmak için samimi ve gerçekçi diyaloglara yönelebilirsin. Kendi içsel dönüşümüne alan açarak gününü tamamla.",
-   "motivation": "Dönüşümün getirdiği hafifliği sevgiyle kucakla.",
-   "basis": "Ay 8. evinde, 12. evindeki Plüton ile üçgen açıda.",
-   "sky_events": [
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 11°11'",
-    "Ay Terazi'de 6°58'",
-    "Merkür Akrep'te 25°31'",
-    "Venüs Terazi'de 29°23'",
-    "Mars Başak'ta 2°47'",
-    "Jüpiter Aslan'da 26°52'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°21' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°36'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-04",
    "focus": "Genişleyen Ufuklar",
@@ -237,6 +211,32 @@
     "Uranüs İkizler'de 3°02' ℞",
     "Neptün Koç'ta 1°37' ℞",
     "Plüton Kova'da 3°47'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-12",
+   "focus": "İlişkilerde Anlayış",
+   "short": "Ortaklıklarda gösterdiğin yapıcı özen ortak idealleri canlandırıyor.",
+   "text": "Partnerinle ya da iş birliği yaptığın insanlarla geleceğe dönük planları konuşmak sana ferah bir alan açıyor. Karşı tarafın detaylı ve pratik yaklaşımını kendi geniş vizyonunla dengeleyerek sağlam anlaşmalara varabilirsin. Farklı fikirleri bir çatışma değil, zenginlik olarak görmek aradaki bağı kuvvetlendirir. Akşama doğru Ay'ın 12. evine geçişiyle birlikte biraz kendi kabuğuna çekilip dinlenmek iyi gelecektir.",
+   "motivation": "Hoşgörü ortak bağları derinleştirir.",
+   "basis": "9. evindeki Venüs ile 7. evindeki Mars arasındaki altmışlık açı kesinleşiyor.",
+   "sky_events": [
+    "Ay bugün Kova'ya geçiyor.",
+    "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 20°20'",
+    "Ay Oğlak'ta 26°30'",
+    "Merkür Yay'da 9°11'",
+    "Venüs Akrep'te 5°44'",
+    "Mars Başak'ta 5°44'",
+    "Jüpiter Aslan'da 27°01'",
+    "Satürn Koç'ta 7°55'",
+    "Uranüs İkizler'de 2°59' ℞",
+    "Neptün Koç'ta 1°36' ℞",
+    "Plüton Kova'da 3°48'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-05T05:56:07+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 20°20'",
+   "Ay Oğlak'ta 26°30'",
+   "Merkür Yay'da 9°11'",
+   "Venüs Akrep'te 5°44'",
+   "Mars Başak'ta 5°44'",
+   "Jüpiter Aslan'da 27°01'",
+   "Satürn Koç'ta 7°55'",
+   "Uranüs İkizler'de 2°59' ℞",
+   "Neptün Koç'ta 1°36' ℞",
+   "Plüton Kova'da 3°48'"
+  ],
+  "events": [
+   "Ay bugün Kova'ya geçiyor.",
+   "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+   "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Büyüyen Hilal"
+ },
+ "signs": {
+  "koc": {
+   "focus": "İş ve Paylaşım",
+   "short": "Çalışma düzenindeki pratik hamleler ortak paylaşımları rahatlatıyor.",
+   "text": "İşlerini düzene koyarken gösterdiğin titizlik, ortak kaynaklar veya bütçe meselelerinde elini güçlendiriyor. Günlük koşturmacanın detaylarını organize etmek, üzerinde baskı yaratan maddi ya da duygusal yükleri hafifletebilir. Ertelediğin bir dosya veya hesap varsa, pratik bir yaklaşımla ele alarak sonuca ulaştırabilirsin. Akşama doğru hedeflerinden arkadaş çevrene kayan odağınla birlikte biraz nefes al.",
+   "motivation": "Titiz emek yükleri hafifletir.",
+   "basis": "8. evindeki Venüs ile 6. evindeki Mars arasındaki altmışlık açı kesinleşiyor."
+  },
+  "boga": {
+   "focus": "İlişkilerde Uyum",
+   "short": "Birlikteliklerinde tutku ile özeni bir araya getirmek bağları canlandırıyor.",
+   "text": "İkili ilişkilerinde derin hislerle pratik adımları buluşturmak gününe hoş bir denge getiriyor. Sevdiğin kişiyle veya ortağınla yapacağın keyifli bir plan, aradaki iletişimi daha canlı ve samimi kılabilir. Kendini yaratıcı yollarla ortaya koyarken karşındakinin ihtiyaçlarına da özen göstermen bağları kuvvetlendirir. Birlikte üretilen çözümler her iki taraf için de ferahlık sağlayacaktır.",
+   "motivation": "Özenli tavır sevgiyi büyütür.",
+   "basis": "7. evindeki Venüs ile 5. evindeki Mars arasındaki altmışlık açı kesinleşiyor."
+  },
+  "ikizler": {
+   "focus": "Yaşam Alanı Düzeni",
+   "short": "Evindeki düzeni yenilemek günlük rutinlerine belirgin bir hafiflik kazandırıyor.",
+   "text": "Yaşadığın mekandaki ufak tefek aksaklıkları gidermek veya odanı derleyip toplamak zihnine hemen ferahlık getirecektir. Günlük koşturmacanın içinde evine ayıracağın kısa bir pratik mesai, bedenini de dinlendirir. Aile içi meselelerde detayları önemseyen tavrın takdir toplayabilir. Yaşam alanına kattığın küçük bir konfor dokunuşuyla kendini çok daha huzurlu hissedeceksin.",
+   "motivation": "Düzenli mekan zihne dinginliktir.",
+   "basis": "6. evindeki Venüs ile 4. evindeki Mars arasındaki altmışlık açı kesinleşiyor."
+  },
+  "yengec": {
+   "focus": "Keyifli İletişim",
+   "short": "Sözlerinle sevgini incelikle yansıtmak yakın bağları canlandırıyor.",
+   "text": "Hobilerine, sanatsal meraklarına ya da aşk hayatına dair hislerini ifade ederken sözcükleri büyük bir ustalıkla seçebilirsin. Kardeşlerinle veya yakın dostlarınla yapacağın samimi sohbetler hem moral veriyor hem de yeni fikirler doğuruyor. Yazmak, çizmek veya pratik bir el becerisiyle uğraşmak için zengin bir akış var. Duygularını net ama sıcak bir dille paylaşmaktan çekinme.",
+   "motivation": "İçten söz kalbe dokunur.",
+   "basis": "5. evindeki Venüs ile 3. evindeki Mars arasındaki altmışlık açı kesinleşiyor."
+  },
+  "aslan": {
+   "focus": "Hane Bütçesi",
+   "short": "Evin için yapacağın akılcı harcamalar güven hissini pekiştiriyor.",
+   "text": "Ailenin ya da yaşam alanının ihtiyaçlarını karşılarken bütçeni titizlikle yönetmek sana içsel bir rahatlık sağlayacak. Eve dair bir tamiratı çözmek veya pratik bir eşya edinmek için bütçeni gözden geçirebilirsin. Maddi konularda atacağın sağlam ve hesaplı adımlar sevdiklerine de huzur veriyor. Günün ilerleyen saatlerinde birebir temasların ve ortak kararların ağırlık kazandığını fark edebilirsin.",
+   "motivation": "Hesaplı adımlar güveni tazeler.",
+   "basis": "4. evindeki Venüs ile 2. evindeki Mars arasındaki altmışlık açı kesinleşiyor."
+  },
+  "basak": {
+   "focus": "İkna Gücü",
+   "short": "Düşüncelerini aktarırken sergilediğin netlik ve zarafet kapıları açıyor.",
+   "text": "Kendi isteklerini hayata geçirme arzun, sözlerindeki ikna edici ve samimi tonla birleşiyor. Etrafındaki insanlarla kurduğun temaslarda hem kararlı hem de ılımlı bir duruş sergileyerek pürüzleri kolayca giderebilirsin. Bir projeyi anlatmak, başvuruda bulunmak veya kısa bir seyahat planlamak için harika bir ritim yakalıyorsun. Düşüncelerini eyleme dökerken nezaketi elden bırakma.",
+   "motivation": "Zarafet eyleme güç katar.",
+   "basis": "1. evindeki Mars ile 3. evindeki Venüs arasındaki altmışlık açı kesinleşiyor."
+  },
+  "terazi": {
+   "focus": "Sessiz Üretkenlik",
+   "short": "Kendi köşende yürüttüğün hazırlıklar maddi hedeflerine sessizce güç katıyor.",
+   "text": "Dış dünyanın gürültüsünden uzaklaşıp arka planda bütçeni veya kaynaklarını gözden geçirmek sana berraklık getirecek. Başkalarına duyurmadan üzerinde çalıştığın bir uğraş, öz değerini ve gelir potansiyelini besleyebilir. Kendi emeğine duyduğun güveni artırmak için geçmiş tecrübelerden ders çıkarabilirsin. Gereksiz harcama dürtülerini sakinleştirmek adına kendine biraz dingin zaman tanı.",
+   "motivation": "Sakin emek bereketi besler.",
+   "basis": "2. evindeki Venüs ile 12. evindeki Mars arasındaki altmışlık açı kesinleşiyor."
+  },
+  "akrep": {
+   "focus": "Sosyal Çekim",
+   "short": "Dost meclislerinde sergilediğin sıcak duruş hedeflerine destek topluyor.",
+   "text": "Burcundaki Venüs sana doğal bir cazibe katarken, arkadaş çevrende aktif ve çalışkan yönünle parlıyorsun. Geleceğe dair bir umudunu veya ekip projesini hayata geçirmek adına somut adımlar atabilirsin. İnsanlarla kurduğun samimi köprüler, ortak bir amaca hizmet eden keyifli iş birliklerine kapı aralayabilir. Çevrenden gelen yapıcı önerileri değerlendirip kendi tarzınla harmanla.",
+   "motivation": "Paylaşılan amaçlar gücü çoğaltır.",
+   "basis": "Burcundaki Venüs ile 11. evindeki Mars arasındaki altmışlık açı kesinleşiyor."
+  },
+  "yay": {
+   "focus": "Mesleki Strateji",
+   "short": "Kendi içine çekilip kurguladığın planlar kariyerinde sağlam adımlar attırıyor.",
+   "text": "Kariyerine ve hedeflerine yönelik ayrıntıları toparlarken sezgilerine kulak vermek sana avantaj sağlıyor. Perde arkasında hazırladığın bir işi kusursuzlaştırmak için gösterdiğin titizlik, üstlerinin ya da sorumluluklarının gözünde değer bulacaktır. Hemen öne çıkmak yerine detayları mükemmelleştirmeye odaklanmak gününü çok daha verimli kılar. Zihnini toparladıkça kendini daha hazır hissedeceksin.",
+   "motivation": "Sezgisel hazırlık başarıyı perçinler.",
+   "basis": "12. evindeki Venüs ile 10. evindeki Mars arasındaki altmışlık açı kesinleşiyor."
+  },
+  "oglak": {
+   "focus": "Ufuk Açıcı Dostluklar",
+   "short": "Arkadaşlarınla paylaşacağın vizyoner fikirler yeni pencereler açıyor.",
+   "text": "Sosyal çevrendeki dostlarınla yapacağın derin paylaşımlar hayata dair inançlarını ve vizyonunu tazeliyor. Eğitim, seyahat veya yeni bir uzmanlık alanı üzerine konuşmak, ortak hedefleri görünür kılabilir. Farklı kültürlerden ya da çevrelerden insanlarla bir araya gelmek sana pratik çözüm yolları sunacaktır. Ay burcundan ayrılıp para alanına geçerken, edindiğin ilhamları kazanca dönüştürme fikrini tartabilirsin.",
+   "motivation": "Yeni fikirler ufkunu tazeler.",
+   "basis": "11. evindeki Venüs ile 9. evindeki Mars arasındaki altmışlık açı kesinleşiyor."
+  },
+  "kova": {
+   "focus": "Kariyerde Dönüşüm",
+   "short": "Mesleki konularda gösterdiğin kararlılık ve özen itibarını güçlendiriyor.",
+   "text": "İş hayatında veya sorumluluklarında üstlendiğin görevleri titizlikle çözmek, saygınlığını ve ikna yeteneğini artırıyor. Ortak yürütülen bir bütçe ya da kaynak paylaşımında stratejik davranarak lehte sonuçlar elde edebilirsin. Ay'ın gün içinde burcuna geçmesiyle birlikte kendi isteklerine odaklanma hevesin belirginleşecek. Yeteneklerine güvenerek atacağın her pratik adım seni hedefine yaklaştırır.",
+   "motivation": "Stratejik emek saygınlık kazandırır.",
+   "basis": "10. evindeki Venüs ile 8. evindeki Mars arasındaki altmışlık açı kesinleşiyor."
+  },
+  "balik": {
+   "focus": "İlişkilerde Anlayış",
+   "short": "Ortaklıklarda gösterdiğin yapıcı özen ortak idealleri canlandırıyor.",
+   "text": "Partnerinle ya da iş birliği yaptığın insanlarla geleceğe dönük planları konuşmak sana ferah bir alan açıyor. Karşı tarafın detaylı ve pratik yaklaşımını kendi geniş vizyonunla dengeleyerek sağlam anlaşmalara varabilirsin. Farklı fikirleri bir çatışma değil, zenginlik olarak görmek aradaki bağı kuvvetlendirir. Akşama doğru Ay'ın 12. evine geçişiyle birlikte biraz kendi kabuğuna çekilip dinlenmek iyi gelecektir.",
+   "motivation": "Hoşgörü ortak bağları derinleştirir.",
+   "basis": "9. evindeki Venüs ile 7. evindeki Mars arasındaki altmışlık açı kesinleşiyor."
+  }
+ }
+}
