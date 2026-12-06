@@ -1,34 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-05T20:56:07+03:00",
+ "updated": "2026-12-06T05:25:11+03:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "focus": "Dostluk Bağları",
-   "short": "Gelecek hayallerini paylaşmak ve sosyal gruplarda uyum yakalamak kolaylaşıyor.",
-   "text": "Venüs'ün 11. evine adım atmasıyla sosyal çevren ve dahil olduğun gruplar içinde daha sıcak bağlar kuruyorsun. Ortak hayaller kurabileceğin dostlarınla vakit geçirmek enerjini tazeleyecektir. Ortaklaşa kararlarda veya bütçe konularında aşırı iyimser tutumlara karşı dikkatli olmalısın. Sosyal alanlarda kendini ifade ederken doğal ve samimi kalmaya özen göster.",
-   "motivation": "Dostlukların getirdiği samimi neşeye açıl.",
-   "basis": "Venüs bugün 11. evine geçiyor.",
-   "sky_events": [
-    "Venüs bugün Akrep'e geçiyor.",
-    "Merkür ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Mars ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 12°12'",
-    "Ay Terazi'de 19°44'",
-    "Merkür Akrep'te 27°01'",
-    "Venüs Akrep'te 0°01'",
-    "Mars Başak'ta 3°09'",
-    "Jüpiter Aslan'da 26°54'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°19' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°37'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-05",
    "focus": "Ortak Vizyon",
@@ -237,6 +211,35 @@
     "Uranüs İkizler'de 2°59' ℞",
     "Neptün Koç'ta 1°36' ℞",
     "Plüton Kova'da 3°48'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-13",
+   "focus": "Bütçe disiplini",
+   "short": "Maddi kaynaklarını güvenceye almak için ev harcamalarını gözden geçirmelisin.",
+   "text": "Maddi güvenceni ve kişisel kazançlarını temsil eden 2. evinde ilerleyen Ay, harcama alışkanlıklarına odaklanmanı istiyor. 4. evindeki yönetici gezegenin Satürn ile kurduğu sekstil açı, yaşam alanınla ilgili giderleri daha sorumlu biçimde dengelemeni sağlıyor. 11. evindeki Venüs'ün karesi grup etkinliklerinde gereksiz bütçe çıkışları yaratabilir. 6. evindeki Uranüs üçgeninden destek alarak çalışma düzenindeki verimi artırabilirsin.",
+   "motivation": "Somut adımlarınla güvenliğini inşa et.",
+   "basis": "Ay 2. evinde Kova'da, 4. evindeki Satürn ile altmışlık açıda.",
+   "sky_events": [
+    "Jüpiter bugün retro hareketine başlıyor.",
+    "Neptün bugün düz harekete geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 21°21'",
+    "Ay Kova'da 8°19'",
+    "Merkür Yay'da 10°43'",
+    "Venüs Akrep'te 6°31'",
+    "Mars Başak'ta 6°01'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°57' ℞",
+    "Neptün Koç'ta 1°36'",
+    "Plüton Kova'da 3°50'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

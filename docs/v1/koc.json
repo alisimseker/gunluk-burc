@@ -1,34 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-05T20:56:07+03:00",
+ "updated": "2026-12-06T05:25:11+03:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "focus": "Finansal Derinlik",
-   "short": "Ortak bütçe ve paylaşımlarda sezgilerine güvenerek hareket edebilirsin.",
-   "text": "Bugün Venüs'ün 8. evine geçiş yapmasıyla birlikte ortaklı kazançlar ve derin duygusal bağlar odak noktana yerleşiyor. Yakın ilişkilerinde yüzeysel konulardan ziyade tam bir güven arayışında olabilirsin. Günlük iş planlarında ani değişiklikler çıktığında sakin kalıp adımlarını aceleye getirmemen yararlı olur. Harcamalarını gözden geçirirken gerçek ihtiyacın olan şeyleri ön planda tutabilirsin.",
-   "motivation": "Sezgilerinin sesine kulak vererek adımla.",
-   "basis": "Venüs bugün Akrep burcuna geçerek 8. evinde konumlanıyor.",
-   "sky_events": [
-    "Venüs bugün Akrep'e geçiyor.",
-    "Merkür ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Mars ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 12°12'",
-    "Ay Terazi'de 19°44'",
-    "Merkür Akrep'te 27°01'",
-    "Venüs Akrep'te 0°01'",
-    "Mars Başak'ta 3°09'",
-    "Jüpiter Aslan'da 26°54'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°19' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°37'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-05",
    "focus": "Detaylı İnceleme",
@@ -237,6 +211,35 @@
     "Uranüs İkizler'de 2°59' ℞",
     "Neptün Koç'ta 1°36' ℞",
     "Plüton Kova'da 3°48'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-13",
+   "focus": "Sosyal dayanışma",
+   "short": "Arkadaş çevrenle kurduğun somut temaslar ufkunu genişletiyor.",
+   "text": "11. evinde ilerleyen Ay, grup projelerinde ve dost meclislerinde söz sahibi olmanı kolaylaştırıyor. 1. evindeki Satürn ile gerçekleşen olumlu sekstil açı, hayallerini gerçeğe dönüştürmek için kişisel sorumluluk alabileceğin olgun bir bakış sunuyor. 8. evindeki Venüs ile oluşan kare açı maddi konularda küçük anlaşmazlıklar getirse de 9. evindeki Merkür sayesinde yapıcı konuşmalarla uzlaşıyı yakalayabilirsin. Ortak fikirleri eyleme dökmekten çekinme.",
+   "motivation": "Özgün fikirlerinle topluluğa güç ver.",
+   "basis": "Ay 11. evinde Kova'da, 1. evindeki Satürn ile altmışlık açıda.",
+   "sky_events": [
+    "Jüpiter bugün retro hareketine başlıyor.",
+    "Neptün bugün düz harekete geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 21°21'",
+    "Ay Kova'da 8°19'",
+    "Merkür Yay'da 10°43'",
+    "Venüs Akrep'te 6°31'",
+    "Mars Başak'ta 6°01'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°57' ℞",
+    "Neptün Koç'ta 1°36'",
+    "Plüton Kova'da 3°50'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

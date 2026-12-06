@@ -1,34 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-05T20:56:07+03:00",
+ "updated": "2026-12-06T05:25:11+03:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "focus": "Genişleyen Ufuklar",
-   "short": "Yeni bakış açıları keşfetmek ve hayatın anlamını sorgulamak seni besler.",
-   "text": "Venüs'ün 9. evine geçmesiyle birlikte farklı kültürler, öğrenme süreçleri ve yeni felsefeler ilgini çekmeye başlıyor. Zihnini zenginleştirecek okumalar yapmak veya yeni yerler keşfetmek ufkunu genişletecektir. Günlük rutinlerindeki beklenmedik aksamalar karşısında esnek kalmayı başarmalısın. Hayatın getirdiği yeni deneyimlere açık olmak sana tazelik katacaktır.",
-   "motivation": "Keşfetme arzunu cesurca hayata geçir.",
-   "basis": "Venüs bugün 9. evine geçiyor.",
-   "sky_events": [
-    "Venüs bugün Akrep'e geçiyor.",
-    "Merkür ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Mars ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 12°12'",
-    "Ay Terazi'de 19°44'",
-    "Merkür Akrep'te 27°01'",
-    "Venüs Akrep'te 0°01'",
-    "Mars Başak'ta 3°09'",
-    "Jüpiter Aslan'da 26°54'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°19' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°37'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-05",
    "focus": "Anlayış Geliştirmek",
@@ -237,6 +211,35 @@
     "Uranüs İkizler'de 2°59' ℞",
     "Neptün Koç'ta 1°36' ℞",
     "Plüton Kova'da 3°48'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-13",
+   "focus": "İçsel dinlenme",
+   "short": "Zihnini sakinleştirerek hedeflerin öncesinde güç toplayabilirsin.",
+   "text": "12. evindeki Ay, yoğun temponun ortasında biraz durup nefes almanın önemini hatırlatıyor. 2. evindeki Satürn ile sekstil açı kurması, içsel muhasebeni somut bir güvence hissine dönüştürmene yardım ediyor. 10. evindeki Merkür ile olan bağlantı ise mesleki hedeflerin için arka planda sessizce strateji geliştirmeni destekliyor. 9. evindeki Venüs'ün karesi uzak hayallerle gerçekleri çarpıştırabilir; sadeleşmeyi seç.",
+   "motivation": "Kendi iç sükunetine sahip çık.",
+   "basis": "Ay 12. evinde Kova'da, 2. evindeki Satürn ile altmışlık açıda.",
+   "sky_events": [
+    "Jüpiter bugün retro hareketine başlıyor.",
+    "Neptün bugün düz harekete geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 21°21'",
+    "Ay Kova'da 8°19'",
+    "Merkür Yay'da 10°43'",
+    "Venüs Akrep'te 6°31'",
+    "Mars Başak'ta 6°01'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°57' ℞",
+    "Neptün Koç'ta 1°36'",
+    "Plüton Kova'da 3°50'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

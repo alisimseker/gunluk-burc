@@ -1,34 +1,8 @@
 {
  "sign": "terazi",
  "name": "Terazi",
- "updated": "2026-12-05T20:56:07+03:00",
+ "updated": "2026-12-06T05:25:11+03:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "focus": "Maddi Dengeler",
-   "short": "Kendi duruşunu sergilerken maddi kaynaklarını taze bir bakışla ele alabilirsin.",
-   "text": "Bedensel ve zihinsel olarak ön planda hissettiğin bir gündesin. Yönetici gezegenin Venüs'ün Akrep burcuna geçişi, odağını harcamalarına ve kendi emeğine verdiğin değere kaydırıyor. Bütçeni gözden geçirirken aşırı riskli adımlardan veya abartılı planlardan uzak durmanda fayda var. Bugün kişisel isteklerini netleştirip gelirlerini daha sağlam bir temele oturtmak için pratik bir adım atabilirsin.",
-   "motivation": "Öz emeğine güvenle sahip çık.",
-   "basis": "Venüs bugün Akrep burcuna geçerek 2. evindeki seyrine başlıyor.",
-   "sky_events": [
-    "Venüs bugün Akrep'e geçiyor.",
-    "Merkür ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Mars ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 12°12'",
-    "Ay Terazi'de 19°44'",
-    "Merkür Akrep'te 27°01'",
-    "Venüs Akrep'te 0°01'",
-    "Mars Başak'ta 3°09'",
-    "Jüpiter Aslan'da 26°54'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°19' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°37'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-05",
    "focus": "Sessiz Hazırlık",
@@ -237,6 +211,35 @@
     "Uranüs İkizler'de 2°59' ℞",
     "Neptün Koç'ta 1°36' ℞",
     "Plüton Kova'da 3°48'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-13",
+   "focus": "Yaratıcı uğraşlar",
+   "short": "Sanatsal fikirlerini ve hobilerini ciddiyetle hayata geçirebilirsin.",
+   "text": "5. evindeki Ay, üretkenliğini ve neşeni artıran projelere odaklanmanı destekliyor. 7. evindeki Satürn ile kurulan sekstil açı, partnerinle ya da güvendiğin biriyle sağlam ortak kararlar almanı sağlıyor. 2. evindeki Venüs karesi keyfi harcamalara işaret etse de 3. evindeki Merkür ile kurulan uyumlu akış doğru adımlar atmana zemin hazırlıyor. Kendine zaman ayırıp içindeki özgün yetenekleri somutlaştır.",
+   "motivation": "Yaratıcı kıvılcımını disiplinle birleştir.",
+   "basis": "Ay 5. evinde Kova'da, 7. evindeki Satürn ile altmışlık açıda.",
+   "sky_events": [
+    "Jüpiter bugün retro hareketine başlıyor.",
+    "Neptün bugün düz harekete geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 21°21'",
+    "Ay Kova'da 8°19'",
+    "Merkür Yay'da 10°43'",
+    "Venüs Akrep'te 6°31'",
+    "Mars Başak'ta 6°01'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°57' ℞",
+    "Neptün Koç'ta 1°36'",
+    "Plüton Kova'da 3°50'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

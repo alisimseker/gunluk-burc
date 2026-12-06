@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-06T05:25:11+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 21°21'",
+   "Ay Kova'da 8°19'",
+   "Merkür Yay'da 10°43'",
+   "Venüs Akrep'te 6°31'",
+   "Mars Başak'ta 6°01'",
+   "Jüpiter Aslan'da 27°01' ℞",
+   "Satürn Koç'ta 7°56'",
+   "Uranüs İkizler'de 2°57' ℞",
+   "Neptün Koç'ta 1°36'",
+   "Plüton Kova'da 3°50'"
+  ],
+  "events": [
+   "Jüpiter bugün retro hareketine başlıyor.",
+   "Neptün bugün düz harekete geçiyor.",
+   "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+   "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
+   "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+   "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Büyüyen Hilal"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Sosyal dayanışma",
+   "short": "Arkadaş çevrenle kurduğun somut temaslar ufkunu genişletiyor.",
+   "text": "11. evinde ilerleyen Ay, grup projelerinde ve dost meclislerinde söz sahibi olmanı kolaylaştırıyor. 1. evindeki Satürn ile gerçekleşen olumlu sekstil açı, hayallerini gerçeğe dönüştürmek için kişisel sorumluluk alabileceğin olgun bir bakış sunuyor. 8. evindeki Venüs ile oluşan kare açı maddi konularda küçük anlaşmazlıklar getirse de 9. evindeki Merkür sayesinde yapıcı konuşmalarla uzlaşıyı yakalayabilirsin. Ortak fikirleri eyleme dökmekten çekinme.",
+   "motivation": "Özgün fikirlerinle topluluğa güç ver.",
+   "basis": "Ay 11. evinde Kova'da, 1. evindeki Satürn ile altmışlık açıda."
+  },
+  "boga": {
+   "focus": "Mesleki denge",
+   "short": "Hedeflerinle ortaklıkların arasındaki hassas çizgiyi gözetmelisin.",
+   "text": "Kariyer basamaklarında ilerlerken ikili ilişkilerden gelen beklentiler seni zorlayabilir. 10. evindeki Ay ile 7. evindeki Venüs arasındaki gergin açı, iş ve ortaklık arasındaki uyumu korumanı gerektiriyor. Neyse ki 2. evindeki Uranüs ile kurulan üçgen açı, bütçene ve yeteneklerine dair hızlı, pratik çözümler üretmene yardımcı oluyor. Kararlarında fevri olmadan, gerçekçi zeminde kalmaya dikkat et.",
+   "motivation": "Mesleki duruşunda adaletli ol.",
+   "basis": "Ay 10. evinde Kova'da, 7. evindeki Venüs ile kare açıda."
+  },
+  "ikizler": {
+   "focus": "Yenilikçi fikirler",
+   "short": "Zihnini açan yeni bakış açıları ikili görüşmelerine canlılık katıyor.",
+   "text": "9. evindeki Ay'ın burcundaki Uranüs ile kurduğu uyum, kalıpların dışına çıkmanı kolaylaştırıyor. Yeni bir eğitime adım atmak ya da uzaklarla bağlantılı bir konuyu çözmek için taze bir heves duyabilirsin. 7. evindeki Merkür ile gerçekleşen sekstil açı, karşı tarafla yapacağın diyalogların akıcı ve ufuk açıcı olmasını sağlıyor. Rutin işlerin getirdiği küçük pürüzleri dert etmeden vizyonuna odaklan.",
+   "motivation": "Düşüncelerindeki özgürlüğü güvenle paylaş.",
+   "basis": "Ay 9. evinde Kova'da, 1. evindeki Uranüs ile üçgen açıda."
+  },
+  "yengec": {
+   "focus": "Finansal muhasebe",
+   "short": "Ortak bütçeni ve harcamalarını ciddiyetle ele alarak rahatlayabilirsin.",
+   "text": "8. evinde ilerleyen Ay, borç-alacak dengesini ve ortak paylaşımları gündemine taşıyor. 10. evindeki Satürn ile kurulan sekstil açı, mesleki sorumluluklarının getirdiği olgunlukla maddi kararları sağlamlaştırmanı sağlıyor. Harcamalar konusunda 5. evindeki Venüs'ün karesi keyfi harcamalara meyil verse de 6. evindeki Merkür planlı kalmana destek veriyor. Hesap defterini netleştirip önünü görmeyi dene.",
+   "motivation": "Kaynaklarını olgunlukla yönet.",
+   "basis": "Ay 8. evinde Kova'da, 10. evindeki Satürn ile altmışlık açıda."
+  },
+  "aslan": {
+   "focus": "İkili bağlar",
+   "short": "Karşındaki kişilerin beklentileriyle ev içi ortamını dengelemen gerekebilir.",
+   "text": "Birlikteliklerin ve anlaşmaların öne çıktığı bir gündesin; 7. evindeki Ay seni muhataplarınla ortak nokta bulmaya çağırıyor. 4. evindeki Venüs karesi, ev ve aile odaklı isteklerle partnerinin talepleri arasında küçük bir çekişme yaratabilir. Neyse ki 5. evindeki Merkür ve 9. evindeki Satürn ile kurulan olumlu açılar, sağduyulu bir dille uzlaşmayı mümkün kılıyor. Kendi sınırlarını korurken empati kurmayı unutma.",
+   "motivation": "Karşılıklı saygıyı merkezde tut.",
+   "basis": "Ay 7. evinde Kova'da, 4. evindeki Venüs ile kare açıda."
+  },
+  "basak": {
+   "focus": "Günlük verimlilik",
+   "short": "Çalışma temponu sıradışı yöntemlerle hızlandırıp düzene kavuşturabilirsin.",
+   "text": "6. evindeki Ay, gündelik işlerini organize ederken sıra dışı metotlar denemeni kolaylaştırıyor. 10. evindeki Uranüs ile kurulan üçgen açı, mesleki rutinlerinde pratik kısayollar keşfetmeni sağlıyor. 3. evindeki Venüs ile oluşan kare açı, kardeşler ya da komşularla iletişimde aceleci yargılardan kaçınman gerektiğini hatırlatıyor. Eline aldığın işi sadeleştirerek gününü hafiflet.",
+   "motivation": "Pratik zekanla rutinlerini hafiflet.",
+   "basis": "Ay 6. evinde Kova'da, 10. evindeki Uranüs ile üçgen açıda."
+  },
+  "terazi": {
+   "focus": "Yaratıcı uğraşlar",
+   "short": "Sanatsal fikirlerini ve hobilerini ciddiyetle hayata geçirebilirsin.",
+   "text": "5. evindeki Ay, üretkenliğini ve neşeni artıran projelere odaklanmanı destekliyor. 7. evindeki Satürn ile kurulan sekstil açı, partnerinle ya da güvendiğin biriyle sağlam ortak kararlar almanı sağlıyor. 2. evindeki Venüs karesi keyfi harcamalara işaret etse de 3. evindeki Merkür ile kurulan uyumlu akış doğru adımlar atmana zemin hazırlıyor. Kendine zaman ayırıp içindeki özgün yetenekleri somutlaştır.",
+   "motivation": "Yaratıcı kıvılcımını disiplinle birleştir.",
+   "basis": "Ay 5. evinde Kova'da, 7. evindeki Satürn ile altmışlık açıda."
+  },
+  "akrep": {
+   "focus": "Ev Düzeni",
+   "short": "Kişisel arzularınla ailevi ihtiyaçlar arasında denge gözetmelisin.",
+   "text": "Yaşam alanında yapılması gereken düzenlemeler veya aile içi sorumluluklar seni biraz meşgul edebilir. Burcundaki Venüs'ün yarattığı içsel sabırsızlığı sakinleştirmek için ev ortamında huzurlu bir köşe yaratmaya çalış. Görevlerini adım adım planlamak içsel gerginliğini hafifletecektir. Bugün kendine baskı yapmadan evinle ilgili pratik bir işi halletmeyi seçebilirsin.",
+   "motivation": "Kendi alanında huzuru inşa et.",
+   "basis": "Kova'daki Ay'ın burcundaki Venüs ile yaptığı kare açı."
+  },
+  "yay": {
+   "focus": "Fikir alışverişi",
+   "short": "Zihnindeki projeleri doğrudan kelimelere dökerek net adımlar atabilirsin.",
+   "text": "3. evindeki Ay ile kendi burcundaki Merkür arasındaki sekstil açı, kendini sözlü ve yazılı olarak berrak şekilde anlatmanı sağlıyor. Yakın çevrenle geliştirdiğin projelerde 5. evindeki Satürn'ün desteğiyle uzun vadeli planlar yapabilirsin. 12. evindeki Venüs'ün karesi içsel şüpheler uyandırsa da 7. evindeki Uranüs ikili görüşmelerde canlandırıcı sürprizler getirecektir. Kafandaki fikirleri ertelemeden kağıda dök.",
+   "motivation": "Açık zihninle doğru sözü bul.",
+   "basis": "Ay 3. evinde Kova'da, 1. evindeki Merkür ile altmışlık açıda."
+  },
+  "oglak": {
+   "focus": "Bütçe disiplini",
+   "short": "Maddi kaynaklarını güvenceye almak için ev harcamalarını gözden geçirmelisin.",
+   "text": "Maddi güvenceni ve kişisel kazançlarını temsil eden 2. evinde ilerleyen Ay, harcama alışkanlıklarına odaklanmanı istiyor. 4. evindeki yönetici gezegenin Satürn ile kurduğu sekstil açı, yaşam alanınla ilgili giderleri daha sorumlu biçimde dengelemeni sağlıyor. 11. evindeki Venüs'ün karesi grup etkinliklerinde gereksiz bütçe çıkışları yaratabilir. 6. evindeki Uranüs üçgeninden destek alarak çalışma düzenindeki verimi artırabilirsin.",
+   "motivation": "Somut adımlarınla güvenliğini inşa et.",
+   "basis": "Ay 2. evinde Kova'da, 4. evindeki Satürn ile altmışlık açıda."
+  },
+  "kova": {
+   "focus": "Bireysel kararlar",
+   "short": "Kendi isteklerini belirlerken mesleki sorumluluklarını ihmal etmemelisin.",
+   "text": "Kendi burcunda süzülen Ay sana tazelik ve netlik kazandırırken, adımlarını belirleme arzunu yükseltiyor. 10. evindeki Venüs ile oluşan kare açı, kariyerindeki beklentilerle kendi kişisel hedeflerin arasında bir sınır çekmeni gerektirebilir. Neyse ki 3. evindeki Satürn ve 11. evindeki Merkür sayesinde mantıklı konuşmalarla çevreni ikna etmen çok kolay. Sezgisel gücünü yaratıcı kararlarla birleştir.",
+   "motivation": "Kendi yolunu kararlılıkla çiz.",
+   "basis": "Ay 1. evinde Kova'da, 10. evindeki Venüs ile kare açıda."
+  },
+  "balik": {
+   "focus": "İçsel dinlenme",
+   "short": "Zihnini sakinleştirerek hedeflerin öncesinde güç toplayabilirsin.",
+   "text": "12. evindeki Ay, yoğun temponun ortasında biraz durup nefes almanın önemini hatırlatıyor. 2. evindeki Satürn ile sekstil açı kurması, içsel muhasebeni somut bir güvence hissine dönüştürmene yardım ediyor. 10. evindeki Merkür ile olan bağlantı ise mesleki hedeflerin için arka planda sessizce strateji geliştirmeni destekliyor. 9. evindeki Venüs'ün karesi uzak hayallerle gerçekleri çarpıştırabilir; sadeleşmeyi seç.",
+   "motivation": "Kendi iç sükunetine sahip çık.",
+   "basis": "Ay 12. evinde Kova'da, 2. evindeki Satürn ile altmışlık açıda."
+  }
+ }
+}

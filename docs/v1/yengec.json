@@ -1,34 +1,8 @@
 {
  "sign": "yengec",
  "name": "Yengeç",
- "updated": "2026-12-05T20:56:07+03:00",
+ "updated": "2026-12-06T05:25:11+03:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "focus": "Yaratıcı İlham",
-   "short": "Hobilerine ve sana keyif veren uğraşlara vakit ayırmak ruhunu canlandırır.",
-   "text": "Venüs'ün 5. evine geçişiyle aşk, tutku ve yaratıcı projeler yaşamında ön plana çıkıyor. Kendini ifade ederken daha tutkulu ve samimi bir tarz benimsediğini fark edebilirsin. Maddi konularda abartılı harcamalar yapma eğilimine karşı planlı kalmakta fayda var. Sevdiklerinle geçireceğin kaliteli zamanlar sana güç katacaktır.",
-   "motivation": "İçindeki yaratıcı ışığı samimiyetle paylaş.",
-   "basis": "Venüs bugün 5. evine giriş yapıyor.",
-   "sky_events": [
-    "Venüs bugün Akrep'e geçiyor.",
-    "Merkür ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Mars ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 12°12'",
-    "Ay Terazi'de 19°44'",
-    "Merkür Akrep'te 27°01'",
-    "Venüs Akrep'te 0°01'",
-    "Mars Başak'ta 3°09'",
-    "Jüpiter Aslan'da 26°54'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°19' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°37'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-05",
    "focus": "Kendine Alan Açmak",
@@ -237,6 +211,35 @@
     "Uranüs İkizler'de 2°59' ℞",
     "Neptün Koç'ta 1°36' ℞",
     "Plüton Kova'da 3°48'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-13",
+   "focus": "Finansal muhasebe",
+   "short": "Ortak bütçeni ve harcamalarını ciddiyetle ele alarak rahatlayabilirsin.",
+   "text": "8. evinde ilerleyen Ay, borç-alacak dengesini ve ortak paylaşımları gündemine taşıyor. 10. evindeki Satürn ile kurulan sekstil açı, mesleki sorumluluklarının getirdiği olgunlukla maddi kararları sağlamlaştırmanı sağlıyor. Harcamalar konusunda 5. evindeki Venüs'ün karesi keyfi harcamalara meyil verse de 6. evindeki Merkür planlı kalmana destek veriyor. Hesap defterini netleştirip önünü görmeyi dene.",
+   "motivation": "Kaynaklarını olgunlukla yönet.",
+   "basis": "Ay 8. evinde Kova'da, 10. evindeki Satürn ile altmışlık açıda.",
+   "sky_events": [
+    "Jüpiter bugün retro hareketine başlıyor.",
+    "Neptün bugün düz harekete geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 21°21'",
+    "Ay Kova'da 8°19'",
+    "Merkür Yay'da 10°43'",
+    "Venüs Akrep'te 6°31'",
+    "Mars Başak'ta 6°01'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°57' ℞",
+    "Neptün Koç'ta 1°36'",
+    "Plüton Kova'da 3°50'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

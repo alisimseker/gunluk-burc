@@ -1,34 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-05T20:56:07+03:00",
+ "updated": "2026-12-06T05:25:11+03:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "focus": "İlişkilerde Uyum",
-   "short": "Ortaklıklarda ve ikili ilişkilerde daha yapıcı bağlar kurabilirsin.",
-   "text": "Yönetici gezegenin Venüs'ün 7. evine geçişi, birlikteliklerine ve iş ortaklıklarına taze bir soluk getiriyor. Karşındaki insanla samimi diyaloglar kurmak ve ortak bir zemin bulmak bugün daha kolaylaşacak. Ancak ailevi konularda aşırı abartılı vaatler vermekten kaçınmalısın. Partnerinin ihtiyaçlarına kulak verirken kendi sınırlarını korumayı da ihmal etme.",
-   "motivation": "Samimi diyaloglarla güvenli bağlar ör.",
-   "basis": "Venüs bugün 7. evine geçiş yapıyor.",
-   "sky_events": [
-    "Venüs bugün Akrep'e geçiyor.",
-    "Merkür ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Mars ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 12°12'",
-    "Ay Terazi'de 19°44'",
-    "Merkür Akrep'te 27°01'",
-    "Venüs Akrep'te 0°01'",
-    "Mars Başak'ta 3°09'",
-    "Jüpiter Aslan'da 26°54'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°19' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°37'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-05",
    "focus": "Birlikte Üretmek",
@@ -237,6 +211,35 @@
     "Uranüs İkizler'de 2°59' ℞",
     "Neptün Koç'ta 1°36' ℞",
     "Plüton Kova'da 3°48'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-13",
+   "focus": "Mesleki denge",
+   "short": "Hedeflerinle ortaklıkların arasındaki hassas çizgiyi gözetmelisin.",
+   "text": "Kariyer basamaklarında ilerlerken ikili ilişkilerden gelen beklentiler seni zorlayabilir. 10. evindeki Ay ile 7. evindeki Venüs arasındaki gergin açı, iş ve ortaklık arasındaki uyumu korumanı gerektiriyor. Neyse ki 2. evindeki Uranüs ile kurulan üçgen açı, bütçene ve yeteneklerine dair hızlı, pratik çözümler üretmene yardımcı oluyor. Kararlarında fevri olmadan, gerçekçi zeminde kalmaya dikkat et.",
+   "motivation": "Mesleki duruşunda adaletli ol.",
+   "basis": "Ay 10. evinde Kova'da, 7. evindeki Venüs ile kare açıda.",
+   "sky_events": [
+    "Jüpiter bugün retro hareketine başlıyor.",
+    "Neptün bugün düz harekete geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 21°21'",
+    "Ay Kova'da 8°19'",
+    "Merkür Yay'da 10°43'",
+    "Venüs Akrep'te 6°31'",
+    "Mars Başak'ta 6°01'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°57' ℞",
+    "Neptün Koç'ta 1°36'",
+    "Plüton Kova'da 3°50'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

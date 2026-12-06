@@ -1,34 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-05T20:56:07+03:00",
+ "updated": "2026-12-06T05:25:11+03:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "focus": "Çalışma Alanı Düzeni",
-   "short": "Günlük iş ortamında estetik ve sakin bir düzen oluşturma şansın var.",
-   "text": "Venüs'ün 6. evine adım atması, masanı, çalışma alanını ve günlük akışını daha keyifli hale getirmene imkan tanıyor. Birlikte çalıştığın kişilerle ilişkilerini güzelleştirmek günün verimini artırabilir. Zihninde gezinen fikir yoğunluğu arasında ani tepkiler vermekten sakınmalı, rutinlerine sadık kalmalısın. Sağlığına ve bedeninin ritmine gösterdiğin özen zihnini tazeleyecek.",
-   "motivation": "Günlük akışını zarafetle düzenlemeyi seç.",
-   "basis": "Venüs bugün 6. evine geçiyor.",
-   "sky_events": [
-    "Venüs bugün Akrep'e geçiyor.",
-    "Merkür ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Mars ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 12°12'",
-    "Ay Terazi'de 19°44'",
-    "Merkür Akrep'te 27°01'",
-    "Venüs Akrep'te 0°01'",
-    "Mars Başak'ta 3°09'",
-    "Jüpiter Aslan'da 26°54'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°19' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°37'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-05",
    "focus": "İçsel Düzen",
@@ -237,6 +211,35 @@
     "Uranüs İkizler'de 2°59' ℞",
     "Neptün Koç'ta 1°36' ℞",
     "Plüton Kova'da 3°48'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-13",
+   "focus": "Yenilikçi fikirler",
+   "short": "Zihnini açan yeni bakış açıları ikili görüşmelerine canlılık katıyor.",
+   "text": "9. evindeki Ay'ın burcundaki Uranüs ile kurduğu uyum, kalıpların dışına çıkmanı kolaylaştırıyor. Yeni bir eğitime adım atmak ya da uzaklarla bağlantılı bir konuyu çözmek için taze bir heves duyabilirsin. 7. evindeki Merkür ile gerçekleşen sekstil açı, karşı tarafla yapacağın diyalogların akıcı ve ufuk açıcı olmasını sağlıyor. Rutin işlerin getirdiği küçük pürüzleri dert etmeden vizyonuna odaklan.",
+   "motivation": "Düşüncelerindeki özgürlüğü güvenle paylaş.",
+   "basis": "Ay 9. evinde Kova'da, 1. evindeki Uranüs ile üçgen açıda.",
+   "sky_events": [
+    "Jüpiter bugün retro hareketine başlıyor.",
+    "Neptün bugün düz harekete geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 21°21'",
+    "Ay Kova'da 8°19'",
+    "Merkür Yay'da 10°43'",
+    "Venüs Akrep'te 6°31'",
+    "Mars Başak'ta 6°01'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°57' ℞",
+    "Neptün Koç'ta 1°36'",
+    "Plüton Kova'da 3°50'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

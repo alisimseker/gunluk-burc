@@ -1,34 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-05T20:56:07+03:00",
+ "updated": "2026-12-06T05:25:11+03:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "focus": "Kariyerde Zarafet",
-   "short": "Toplumsal imajını güçlendirmek ve hedeflerine uyumla yürümek mümkündür.",
-   "text": "Venüs'ün 10. evine geçiş yapması, mesleki duruşunu ve toplum önündeki görünürlüğünü daha cazip hale getiriyor. Üstlerinle ve otorite figürleriyle kuracağın yapıcı diyaloglar kapıları kolaylıkla açabilir. İlişkilerinde veya iş ortaklıklarında beklentilerini abartmamaya özen göstermelisin. Saygınlığını korumak adına atacağın ölçülü adımlar sana uzun vadede fayda sağlar.",
-   "motivation": "Hedeflerine zarafet ve güvenle ilerle.",
-   "basis": "Venüs bugün 10. evine geçiş yapıyor.",
-   "sky_events": [
-    "Venüs bugün Akrep'e geçiyor.",
-    "Merkür ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Mars ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 12°12'",
-    "Ay Terazi'de 19°44'",
-    "Merkür Akrep'te 27°01'",
-    "Venüs Akrep'te 0°01'",
-    "Mars Başak'ta 3°09'",
-    "Jüpiter Aslan'da 26°54'",
-    "Satürn Koç'ta 7°58' ℞",
-    "Uranüs İkizler'de 3°19' ℞",
-    "Neptün Koç'ta 1°38' ℞",
-    "Plüton Kova'da 3°37'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-05",
    "focus": "Sorumluluk Bilinci",
@@ -237,6 +211,35 @@
     "Uranüs İkizler'de 2°59' ℞",
     "Neptün Koç'ta 1°36' ℞",
     "Plüton Kova'da 3°48'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-13",
+   "focus": "Bireysel kararlar",
+   "short": "Kendi isteklerini belirlerken mesleki sorumluluklarını ihmal etmemelisin.",
+   "text": "Kendi burcunda süzülen Ay sana tazelik ve netlik kazandırırken, adımlarını belirleme arzunu yükseltiyor. 10. evindeki Venüs ile oluşan kare açı, kariyerindeki beklentilerle kendi kişisel hedeflerin arasında bir sınır çekmeni gerektirebilir. Neyse ki 3. evindeki Satürn ve 11. evindeki Merkür sayesinde mantıklı konuşmalarla çevreni ikna etmen çok kolay. Sezgisel gücünü yaratıcı kararlarla birleştir.",
+   "motivation": "Kendi yolunu kararlılıkla çiz.",
+   "basis": "Ay 1. evinde Kova'da, 10. evindeki Venüs ile kare açıda.",
+   "sky_events": [
+    "Jüpiter bugün retro hareketine başlıyor.",
+    "Neptün bugün düz harekete geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 21°21'",
+    "Ay Kova'da 8°19'",
+    "Merkür Yay'da 10°43'",
+    "Venüs Akrep'te 6°31'",
+    "Mars Başak'ta 6°01'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°57' ℞",
+    "Neptün Koç'ta 1°36'",
+    "Plüton Kova'da 3°50'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }
