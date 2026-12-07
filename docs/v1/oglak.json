@@ -1,35 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-06T20:50:59+03:00",
+ "updated": "2026-12-07T05:44:18+03:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "focus": "Ortak Vizyon",
-   "short": "Dostlarınla kurduğun yapıcı diyaloglar yeni kapılar açar.",
-   "text": "Geleceğe dair tasarılarını hayata geçirmek için sosyal çevrenden destek görebilirsin. Eğitime, seyahatlere ya da hayat felsefene dair ayrıntıları güven duyduğun insanlarla konuşmak seni motive edecektir. Maddi güvence arayışının getirdiği tedirginlikleri bir kenara bırakıp işbirliğine şans vermelisin. Uzun zamandır görüşmediğin bir arkadaşını arayarak fikir alışverişi yapabilirsin.",
-   "motivation": "İnanç birliktelikle katlanarak büyür.",
-   "basis": "On birinci evindeki Ay, dokuzuncu evindeki Mars ile altmışlık açı kuruyor.",
-   "sky_events": [
-    "Ay bugün Akrep'e geçiyor.",
-    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 13°13'",
-    "Ay Akrep'te 2°17'",
-    "Merkür Akrep'te 28°31'",
-    "Venüs Akrep'te 0°40'",
-    "Mars Başak'ta 3°29'",
-    "Jüpiter Aslan'da 26°55'",
-    "Satürn Koç'ta 7°57' ℞",
-    "Uranüs İkizler'de 3°16' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°39'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-06",
    "focus": "Stratejik Tefekkür",
@@ -240,6 +213,30 @@
     "Uranüs İkizler'de 2°57' ℞",
     "Neptün Koç'ta 1°36'",
     "Plüton Kova'da 3°50'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-14",
+   "focus": "Gizli Güç ve Kaynaklar",
+   "short": "İç dünyandaki sakinlik, pratik adımlarına huzur ve denge katıyor.",
+   "text": "Kendi kabuğuna çekilip dinlendiğin anlarda zihnine düşen sezgiler, kendi değerini ve pratik imkanlarını yeniden tartmana yardımcı oluyor. Yalnız kaldığında geliştirdiğin fikirleri somut bir zemine oturtmak bugün sana daha kolay gelebilir. Arka planda yürüttüğün sessiz hazırlıklar, gün içinde karar alırken net durmanı sağlıyor. Acele etmeden, kendi temponda ilerleyerek elindeki imkanları en verimli şekilde değerlendirebilirsin.",
+   "motivation": "Sessiz emek değerini kendiliğinden bulur.",
+   "basis": "12. evdeki Güneş ile 2. evdeki Ay arasındaki altmışlık açı bugün tam dereceye ulaşıyor.",
+   "sky_events": [
+    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 22°22'",
+    "Ay Kova'da 20°11'",
+    "Merkür Yay'da 12°15'",
+    "Venüs Akrep'te 7°19'",
+    "Mars Başak'ta 6°18'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°55' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°51'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

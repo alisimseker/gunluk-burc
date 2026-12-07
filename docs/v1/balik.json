@@ -1,35 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-06T20:50:59+03:00",
+ "updated": "2026-12-07T05:44:18+03:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "focus": "Anlayış Geliştirmek",
-   "short": "Bakış açını esnetmek ilişkilerindeki uyumu tazeler.",
-   "text": "Farklı düşüncelere kulak vermek ve karşındaki insanlarla yapıcı diyaloglar geliştirmek sana kazandıracaktır. Ortaklıklarda ya da ikili ilişkilerde pratik detayları çözerken gösterdiğin sabır güven bağını pekiştirir. İçsel kaygıların zihnini bulandırmasına izin vermeden olayları olduğu gibi kabullenmeyi dene. Seni zihnen tazeleyecek eğitici bir makale okumak gününe hoş bir derinlik katabilir.",
-   "motivation": "Anlayış kapıları sevgiyle aralar.",
-   "basis": "Dokuzuncu evindeki Ay, yedinci evindeki Mars ile altmışlık açıda.",
-   "sky_events": [
-    "Ay bugün Akrep'e geçiyor.",
-    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 13°13'",
-    "Ay Akrep'te 2°17'",
-    "Merkür Akrep'te 28°31'",
-    "Venüs Akrep'te 0°40'",
-    "Mars Başak'ta 3°29'",
-    "Jüpiter Aslan'da 26°55'",
-    "Satürn Koç'ta 7°57' ℞",
-    "Uranüs İkizler'de 3°16' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°39'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-06",
    "focus": "Mesleki Konuşmalar",
@@ -240,6 +213,30 @@
     "Uranüs İkizler'de 2°57' ℞",
     "Neptün Koç'ta 1°36'",
     "Plüton Kova'da 3°50'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-14",
+   "focus": "Perde Arkası",
+   "short": "İç dünyandaki dinginliği kariyerindeki hedeflerle dengeleyebilirsin.",
+   "text": "On ikinci evinde bulunan Ay ile onuncu evindeki Güneş arasındaki sekstil açı, mesleki duruşunu sezgisel kavrayışınla zenginleştiriyor. Kalabalıklardan biraz geri çekilip yapacağın değerlendirmeler, üstlendiğin görevlerde daha rahat yol almanı sağlayabilir. Yedinci evindeki Mars ile dokuzuncu evindeki Venüs arasındaki sekstil açı ise ikili ilişkilerde somut ve zarif adımlar atmanı kolaylaştırıyor. Önemli bir kararı vermeden önce yalnız kalarak kafanı dinle.",
+   "motivation": "İçsel dinginlik doğru rotayı gösterir.",
+   "basis": "Onuncu evindeki Güneş ile on ikinci evindeki Ay arasındaki sekstil açı bugün kesinleşiyor.",
+   "sky_events": [
+    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 22°22'",
+    "Ay Kova'da 20°11'",
+    "Merkür Yay'da 12°15'",
+    "Venüs Akrep'te 7°19'",
+    "Mars Başak'ta 6°18'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°55' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°51'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

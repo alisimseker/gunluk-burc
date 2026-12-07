@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-07T05:44:18+03:00",
+ "model": "gemini-3.6-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 22°22'",
+   "Ay Kova'da 20°11'",
+   "Merkür Yay'da 12°15'",
+   "Venüs Akrep'te 7°19'",
+   "Mars Başak'ta 6°18'",
+   "Jüpiter Aslan'da 27°01' ℞",
+   "Satürn Koç'ta 7°56'",
+   "Uranüs İkizler'de 2°55' ℞",
+   "Neptün Koç'ta 1°37'",
+   "Plüton Kova'da 3°51'"
+  ],
+  "events": [
+   "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Büyüyen Hilal"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Grup Dinamikleri",
+   "short": "Geleceğe yönelik planlarını dostlarının görüşleriyle geliştirebilirsin.",
+   "text": "Yay burcundaki Güneş ile Kova burcundaki Ay arasındaki altmışlık açı, geniş ufuklu düşüncelerini arkadaş çevrenle paylaşman için verimli bir ortam sunuyor. Birlikte çalıştığın insanlarla konuşurken olaylara daha tarafsız bakabilir, hedeflerini somutlaştıracak öneriler alabilirsin. Akrep burcundaki Venüs ile Başak burcundaki Mars arasındaki uyum da gündelik düzenini toparlamana yardım ediyor. Kafandaki bir taslağı bugün güvendiğin birine danışarak gözden geçir.",
+   "motivation": "Birlikte paylaşılan fikir cesaret verir.",
+   "basis": "Dokuzuncu evindeki Güneş ile on birinci evindeki Ay arasındaki sekstil açı bugün kesinleşiyor."
+  },
+  "boga": {
+   "focus": "Mesleki Rota",
+   "short": "Hedeflerini ortaklaşa yürütülen bütçelerle dengeli biçimde eşleştirebilirsin.",
+   "text": "Kova burcunda yer alan Ay onuncu evini aydınlatırken, sekizinci evindeki Güneş ile kurduğu altmışlık açı iş hayatında kritik bir denge kurmanı sağlıyor. Üzerinde çalıştığın sorumlulukları kaynak yönetimini gözeterek ele alabilirsin. Karşıt burcun Akrep'teki Venüs ile Başak burcundaki Mars arasındaki olumlu açı, ikili diyaloglarda pratik çözümler üretmeni kolaylaştırıyor. Üstlerinle veya ortaklarınla görüşürken net rakamlar üzerinden konuşmak işini rahatlatır.",
+   "motivation": "Hedefe odaklanan plan netlik getirir.",
+   "basis": "Sekizinci evindeki Güneş ile onuncu evindeki Ay arasındaki sekstil açı bugün kesinleşiyor."
+  },
+  "ikizler": {
+   "focus": "Fikir Köprüleri",
+   "short": "Uzak hedeflerini ikili diyalogların desteğiyle somutlaştırabilirsin.",
+   "text": "Dokuzuncu evindeki Ay ile yedinci evindeki Güneş arasındaki sekstil açı, karşı tarafla kurduğun iletişime taze bir soluk getiriyor. Farklı görüşlere açık olmak, ortak bir zeminde buluşmanızı ve yeni planlar yapmanızı kolaylaştırıyor. Günlük işlerindeki detayları toparlamak adına ev ortamındaki pürüzleri çözüme kavuşturabilirsin. Biriyle önemli bir konuyu tartışırken teorik bilgiler yerine uygulanabilir adımlara öncelik ver.",
+   "motivation": "Öğrenmeye açık zihin bağları güçlendirir.",
+   "basis": "Yedinci evindeki Güneş ile dokuzuncu evindeki Ay arasındaki sekstil açı bugün kesinleşiyor."
+  },
+  "yengec": {
+   "focus": "Kaynak Paylaşımı",
+   "short": "Günlük işlerini düzenlerken ortak harcamaları da kontrol altına alabilirsin.",
+   "text": "Kova burcunda ilerleyen Ay sekizinci evini etkilerken, altıncı evindeki Güneş ile kurduğu altmışlık açı mesai saatlerini ve ortak bütçeni organize etmene alan açıyor. Bekleyen ödemeleri ya da ertelenen işleri sıraya koyarak zihnini rahatlatabilirsin. Venüs ile Mars arasındaki yapıcı temas ise hobilerine ve iletişimine ince bir özen katıyor. Bugün hesap defterini açıp gereksiz harcamaları ayıklamak iyi bir başlangıç olur.",
+   "motivation": "Ayrıntılarda sağlanan düzen huzur üretir.",
+   "basis": "Altıncı evindeki Güneş ile sekizinci evindeki Ay arasındaki sekstil açı bugün kesinleşiyor."
+  },
+  "aslan": {
+   "focus": "Karşılıklı İlham",
+   "short": "Ortaklıklarda yaratıcı kıvılcımları eyleme dönüştürmek için uygun bir zemin var.",
+   "text": "Beşinci evindeki Güneş, yedinci evinde bulunan Ay ile tam bir altmışlık açı yapıyor. Bu etki, ilişkilerinde heyecanını ve keyif aldığın konuları rahatça paylaşmana imkan tanıyor. Birlikte vakit geçirdiğin kişiyle ortak bir proje tasarlayabilir, karşılıklı heveslerinizi birleştirebilirsiniz. Hane içinde pratik adımlar atarak konforunu artırman da mümkün. Sevdiğin birine aklındaki heyecan verici fikri bugün açıkça anlatmayı dene.",
+   "motivation": "Birlikte üretilen neşe kalpleri birleştirir.",
+   "basis": "Beşinci evindeki Güneş ile yedinci evindeki Ay arasındaki sekstil açı bugün kesinleşiyor."
+  },
+  "basak": {
+   "focus": "Çalışma Akışı",
+   "short": "Ev ortamındaki dinginliği günlük rutinlerine verim olarak aktarabilirsin.",
+   "text": "Altıncı evindeki Ay ile dördüncü evindeki Güneş arasındaki sekstil açı, yaşam alanın ile görevlerin arasında uyumlu bir denge sağlıyor. Evden halledilecek işleri hızla tamamlayabilir, çalışma ortamını daha işlevsel hale getirebilirsin. Burcundaki Mars ile üçüncü evindeki Venüs arasındaki yapıcı açı, kendini net ve kibar biçimde dile getirmeni kolaylaştırıyor. Masanı derleyip toplayarak güne başlamak odaklanmanı artıracaktır.",
+   "motivation": "Özenli adımlar verimli gün örer.",
+   "basis": "Dördüncü evindeki Güneş ile altıncı evindeki Ay arasındaki sekstil açı bugün kesinleşiyor."
+  },
+  "terazi": {
+   "focus": "İlham Dolu Sohbetler",
+   "short": "Zihnindeki kıvılcımları sevdiklerinle paylaşarak neşeni katla.",
+   "text": "Kafanda dönüp duran neşeli fikirleri yazıya dökebilir ya da yakın bir dostuna heyecanla anlatabilirsin. Güneş ile Ay arasındaki uyum, kendini hem rahatça ortaya koymanı hem de merak duyduğun konulara keyifle odaklanmanı kolaylaştırıyor. Hobilerine küçük ama somut bir zaman ayırmak günün telaşını hafifletecektir. Akrep burcundaki Venüs ve perde arkasındaki Mars, maddi konularda sezgilerine kulak vermenin yararlı olacağını hatırlatıyor.",
+   "motivation": "Paylaşılan heves neşeyle çoğalır.",
+   "basis": "Güneş 3. evinde, Ay 5. evinde altmışlık açı yapıyor."
+  },
+  "akrep": {
+   "focus": "Aile ve Güvence",
+   "short": "Hane içindeki ihtiyaçları bütçeni sarsmadan karşılayabilirsin.",
+   "text": "Dördüncü evindeki Ay, ikinci evinde yer alan Güneş ile sekstil açı kurarak iç dünyanda sağlam bir güvenlik duygusu uyandırıyor. Evin için yapacağın harcamaları makul sınırlar içinde tutabilir, ailenle maddi konularda uzlaşmaya varabilirsin. Burcundaki Venüs ile on birinci evindeki Mars arasındaki uyumlu açı ise arkadaşlarınla ilişkilerinde sana cazip bir pratiklik kazandırıyor. Yaşadığın yerdeki bir eksiği bütçeni aşmadan giderebilirsin.",
+   "motivation": "Sağlam kökler yarınları güvenceye alır.",
+   "basis": "İkinci evindeki Güneş ile dördüncü evindeki Ay arasındaki sekstil açı bugün kesinleşiyor."
+  },
+  "yay": {
+   "focus": "Sözlü Paylaşımlar",
+   "short": "Merak ettiğin konuları öğrenmek ve aktarmak için zihnin oldukça açık.",
+   "text": "Kendi burcundaki Güneş, üçüncü evindeki Ay ile sekstil açı yaparak dikkatini yakın çevrenle olan bilgi akışına çekiyor. Kendini net bir şekilde ortaya koyarken karşı tarafın fikirlerini de tarafsızca değerlendirebilirsin. Onuncu evindeki Mars ile on ikinci evindeki Venüs arasındaki sekstil açı, mesleğinde arka planda emek verdiğin konuları sağlamlaştırıyor. Uzun zamandır ertelediğin bir yazışmayı veya kısa görüşmeyi bugün hallet.",
+   "motivation": "Açık fikirler taze yollar açar.",
+   "basis": "Birinci evindeki Güneş ile üçüncü evindeki Ay arasındaki sekstil açı bugün kesinleşiyor."
+  },
+  "oglak": {
+   "focus": "Gizli Güç ve Kaynaklar",
+   "short": "İç dünyandaki sakinlik, pratik adımlarına huzur ve denge katıyor.",
+   "text": "Kendi kabuğuna çekilip dinlendiğin anlarda zihnine düşen sezgiler, kendi değerini ve pratik imkanlarını yeniden tartmana yardımcı oluyor. Yalnız kaldığında geliştirdiğin fikirleri somut bir zemine oturtmak bugün sana daha kolay gelebilir. Arka planda yürüttüğün sessiz hazırlıklar, gün içinde karar alırken net durmanı sağlıyor. Acele etmeden, kendi temponda ilerleyerek elindeki imkanları en verimli şekilde değerlendirebilirsin.",
+   "motivation": "Sessiz emek değerini kendiliğinden bulur.",
+   "basis": "12. evdeki Güneş ile 2. evdeki Ay arasındaki altmışlık açı bugün tam dereceye ulaşıyor."
+  },
+  "kova": {
+   "focus": "Topluluk Bağı",
+   "short": "Bireysel amaçlarını dostlarının hedefleriyle aynı çizgide buluşturabilirsin.",
+   "text": "Kendi burcunda ilerleyen Ay, on birinci evindeki Güneş ile bugün tam sekstil açı kuruyor. Kendini dış dünyaya net biçimde yansıtabilir, içinde bulunduğun topluluklarla ortak amaçlar etrafında birleşebilirsin. Kariyer evindeki Venüs ile sekizinci evindeki Mars arasındaki destekleyici açı da sorumluluklarını titizlikle yönetmene yardım ediyor. Bir ekip çalışmasında kendi duruşunu netleştirerek inisiyatif alabilirsin.",
+   "motivation": "Birlikten doğan bilinç adımı netleştirir.",
+   "basis": "On birinci evindeki Güneş ile birinci evindeki Ay arasındaki sekstil açı bugün kesinleşiyor."
+  },
+  "balik": {
+   "focus": "Perde Arkası",
+   "short": "İç dünyandaki dinginliği kariyerindeki hedeflerle dengeleyebilirsin.",
+   "text": "On ikinci evinde bulunan Ay ile onuncu evindeki Güneş arasındaki sekstil açı, mesleki duruşunu sezgisel kavrayışınla zenginleştiriyor. Kalabalıklardan biraz geri çekilip yapacağın değerlendirmeler, üstlendiğin görevlerde daha rahat yol almanı sağlayabilir. Yedinci evindeki Mars ile dokuzuncu evindeki Venüs arasındaki sekstil açı ise ikili ilişkilerde somut ve zarif adımlar atmanı kolaylaştırıyor. Önemli bir kararı vermeden önce yalnız kalarak kafanı dinle.",
+   "motivation": "İçsel dinginlik doğru rotayı gösterir.",
+   "basis": "Onuncu evindeki Güneş ile on ikinci evindeki Ay arasındaki sekstil açı bugün kesinleşiyor."
+  }
+ }
+}

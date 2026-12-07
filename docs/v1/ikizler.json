@@ -1,35 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-06T20:50:59+03:00",
+ "updated": "2026-12-07T05:44:18+03:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "focus": "İçsel Düzen",
-   "short": "Çalışma ortamındaki küçük dokunuşlar motivasyonunu yükseltir.",
-   "text": "Rutinlerini toparlamak ve bedenine iyi bakmak isteyeceğin saatlerdesin. Yaşam alanında yapacağın pratik bir düzenleme, gün boyunca işlerini çok daha akıcı şekilde halletmene yardımcı olabilir. Uzak planlar ya da inançlar konusunda zihnini zorlayan saplantılardan uzak durarak elindeki somut işe odaklan. Akşam saatlerine kalmadan çalışma masanı temizleyip gereksiz notları ayıklayabilirsin.",
-   "motivation": "Yalın ortam zihne ferahlıktır.",
-   "basis": "Altıncı evindeki Ay, dördüncü evindeki Mars ile sekstil açı kuruyor.",
-   "sky_events": [
-    "Ay bugün Akrep'e geçiyor.",
-    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 13°13'",
-    "Ay Akrep'te 2°17'",
-    "Merkür Akrep'te 28°31'",
-    "Venüs Akrep'te 0°40'",
-    "Mars Başak'ta 3°29'",
-    "Jüpiter Aslan'da 26°55'",
-    "Satürn Koç'ta 7°57' ℞",
-    "Uranüs İkizler'de 3°16' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°39'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-06",
    "focus": "Açık Diyalog",
@@ -240,6 +213,30 @@
     "Uranüs İkizler'de 2°57' ℞",
     "Neptün Koç'ta 1°36'",
     "Plüton Kova'da 3°50'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-14",
+   "focus": "Fikir Köprüleri",
+   "short": "Uzak hedeflerini ikili diyalogların desteğiyle somutlaştırabilirsin.",
+   "text": "Dokuzuncu evindeki Ay ile yedinci evindeki Güneş arasındaki sekstil açı, karşı tarafla kurduğun iletişime taze bir soluk getiriyor. Farklı görüşlere açık olmak, ortak bir zeminde buluşmanızı ve yeni planlar yapmanızı kolaylaştırıyor. Günlük işlerindeki detayları toparlamak adına ev ortamındaki pürüzleri çözüme kavuşturabilirsin. Biriyle önemli bir konuyu tartışırken teorik bilgiler yerine uygulanabilir adımlara öncelik ver.",
+   "motivation": "Öğrenmeye açık zihin bağları güçlendirir.",
+   "basis": "Yedinci evindeki Güneş ile dokuzuncu evindeki Ay arasındaki sekstil açı bugün kesinleşiyor.",
+   "sky_events": [
+    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 22°22'",
+    "Ay Kova'da 20°11'",
+    "Merkür Yay'da 12°15'",
+    "Venüs Akrep'te 7°19'",
+    "Mars Başak'ta 6°18'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°55' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°51'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

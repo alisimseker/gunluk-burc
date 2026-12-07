@@ -1,35 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-06T20:50:59+03:00",
+ "updated": "2026-12-07T05:44:18+03:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "focus": "Detaylı İnceleme",
-   "short": "İş düzenindeki somut adımlar, paylaşılan yükleri hafifletiyor.",
-   "text": "Bütçe ve ortaklaşa paylaşımlar alanında sezgilerin keskinleşirken, iş listendeki ayrıntıları düzenlemek sana ferahlık sağlayabilir. Günlük rutinlerini toparlamak için kolları sıvadığında karmaşık görünen hesapların hızla çözüldüğünü görebilirsin. Çevrenle finansal konularda konuşurken baskıcı tavırlar yerine somut verilere odaklan. Gün içinde masandaki dağınık evrakları ve bekleyen ödemeleri sıraya koyman zihnini rahatlatacaktır.",
-   "motivation": "Ayrıntılardaki netlik yükünü hafifletir.",
-   "basis": "Sekizinci evindeki Ay, altıncı evindeki Mars ile altmışlık açıda.",
-   "sky_events": [
-    "Ay bugün Akrep'e geçiyor.",
-    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 13°13'",
-    "Ay Akrep'te 2°17'",
-    "Merkür Akrep'te 28°31'",
-    "Venüs Akrep'te 0°40'",
-    "Mars Başak'ta 3°29'",
-    "Jüpiter Aslan'da 26°55'",
-    "Satürn Koç'ta 7°57' ℞",
-    "Uranüs İkizler'de 3°16' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°39'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-06",
    "focus": "Öğrenme Merakı",
@@ -240,6 +213,30 @@
     "Uranüs İkizler'de 2°57' ℞",
     "Neptün Koç'ta 1°36'",
     "Plüton Kova'da 3°50'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-14",
+   "focus": "Grup Dinamikleri",
+   "short": "Geleceğe yönelik planlarını dostlarının görüşleriyle geliştirebilirsin.",
+   "text": "Yay burcundaki Güneş ile Kova burcundaki Ay arasındaki altmışlık açı, geniş ufuklu düşüncelerini arkadaş çevrenle paylaşman için verimli bir ortam sunuyor. Birlikte çalıştığın insanlarla konuşurken olaylara daha tarafsız bakabilir, hedeflerini somutlaştıracak öneriler alabilirsin. Akrep burcundaki Venüs ile Başak burcundaki Mars arasındaki uyum da gündelik düzenini toparlamana yardım ediyor. Kafandaki bir taslağı bugün güvendiğin birine danışarak gözden geçir.",
+   "motivation": "Birlikte paylaşılan fikir cesaret verir.",
+   "basis": "Dokuzuncu evindeki Güneş ile on birinci evindeki Ay arasındaki sekstil açı bugün kesinleşiyor.",
+   "sky_events": [
+    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 22°22'",
+    "Ay Kova'da 20°11'",
+    "Merkür Yay'da 12°15'",
+    "Venüs Akrep'te 7°19'",
+    "Mars Başak'ta 6°18'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°55' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°51'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }

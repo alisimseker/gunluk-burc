@@ -1,35 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-06T20:50:59+03:00",
+ "updated": "2026-12-07T05:44:18+03:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "focus": "Geri Plandaki Güç",
-   "short": "Gürültüden uzaklaşmak zihnine berraklık kazandırır.",
-   "text": "Kendi başına çalışmak ve mesleki sorumluluklarını perde arkasından toparlamak bugün çok daha iyi sonuç verebilir. Kariyerinde titizlikle yürüttüğün hazırlıklar, sessiz sedasız sağlam temellere oturuyor. Yakın çevrenden gelebilecek eleştirilere takılmadan kendi doğrularınla ilerlemeyi seç. Yoğun temponun arasında derin bir nefes alıp zihnini dinlendirecek beş dakika ayır.",
-   "motivation": "Sükunette büyüyen planlar güçlenir.",
-   "basis": "On ikinci evindeki Ay, onuncu evindeki Mars ile sekstil açıda.",
-   "sky_events": [
-    "Ay bugün Akrep'e geçiyor.",
-    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 13°13'",
-    "Ay Akrep'te 2°17'",
-    "Merkür Akrep'te 28°31'",
-    "Venüs Akrep'te 0°40'",
-    "Mars Başak'ta 3°29'",
-    "Jüpiter Aslan'da 26°55'",
-    "Satürn Koç'ta 7°57' ℞",
-    "Uranüs İkizler'de 3°16' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°39'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-06",
    "focus": "Zihinsel Canlanma",
@@ -240,6 +213,30 @@
     "Uranüs İkizler'de 2°57' ℞",
     "Neptün Koç'ta 1°36'",
     "Plüton Kova'da 3°50'"
+   ],
+   "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-14",
+   "focus": "Sözlü Paylaşımlar",
+   "short": "Merak ettiğin konuları öğrenmek ve aktarmak için zihnin oldukça açık.",
+   "text": "Kendi burcundaki Güneş, üçüncü evindeki Ay ile sekstil açı yaparak dikkatini yakın çevrenle olan bilgi akışına çekiyor. Kendini net bir şekilde ortaya koyarken karşı tarafın fikirlerini de tarafsızca değerlendirebilirsin. Onuncu evindeki Mars ile on ikinci evindeki Venüs arasındaki sekstil açı, mesleğinde arka planda emek verdiğin konuları sağlamlaştırıyor. Uzun zamandır ertelediğin bir yazışmayı veya kısa görüşmeyi bugün hallet.",
+   "motivation": "Açık fikirler taze yollar açar.",
+   "basis": "Birinci evindeki Güneş ile üçüncü evindeki Ay arasındaki sekstil açı bugün kesinleşiyor.",
+   "sky_events": [
+    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 22°22'",
+    "Ay Kova'da 20°11'",
+    "Merkür Yay'da 12°15'",
+    "Venüs Akrep'te 7°19'",
+    "Mars Başak'ta 6°18'",
+    "Jüpiter Aslan'da 27°01' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°55' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°51'"
    ],
    "moon_phase": "Büyüyen Hilal"
   }
