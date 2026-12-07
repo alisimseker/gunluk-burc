@@ -1,32 +1,8 @@
 {
  "sign": "akrep",
  "name": "Akrep",
- "updated": "2026-12-07T05:44:18+03:00",
+ "updated": "2026-12-08T01:54:57+03:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "focus": "Kazanç Planlaması",
-   "short": "Maddi yeteneklerine odaklanıp bütçeni sağlama al.",
-   "text": "Burcundaki Ay hislerini keskinleştirirken, Merkür'ün para alanına geçişi kazançlarını akılcı yönetme isteğini artırıyor. Sahip olduğun bilgi ve yetenekleri gelire dönüştürme konusunda taze fikirler üretebilirsin. Sosyal çevrende oluşabilecek ani gerginliklere kapılmadan kendi kaynaklarına odaklan. Önümüzdeki günlerin harcama dengesini netleştirecek pratik bir plan hazırlayabilirsin.",
-   "motivation": "Akılcı plan güvence sağlar.",
-   "basis": "Merkür'ün para ve maddi kazanımları temsil eden 2. evine geçişi.",
-   "sky_events": [
-    "Merkür bugün Yay'a geçiyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 14°14'",
-    "Ay Akrep'te 14°40'",
-    "Merkür Yay'da 0°01'",
-    "Venüs Akrep'te 1°20'",
-    "Mars Başak'ta 3°50'",
-    "Jüpiter Aslan'da 26°57'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°14' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°40'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-07",
    "focus": "Öz Değer Sınırı",
@@ -239,6 +215,31 @@
     "Plüton Kova'da 3°51'"
    ],
    "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-15",
+   "focus": "Kişisel Hevesler",
+   "short": "Yaratıcı projelerde anlık heveslerle aşırı masraftan kaçın.",
+   "text": "İçindeki ilham dolu taraf bugün canlanıyor fakat heyecanla atılacak adımlarda temkinli olmalısın. Balık burcundaki Ay ile finansal alanındaki Uranüs'ün oluşturduğu sert açı, keyfi harcamalarda ya da riskli girişimlerde sürpriz maliyetler doğurabilir. Yaratıcılığını üretken bir projeye kanalize etmek sana çok iyi gelecektir. Kendini ifade ederken abartıdan uzak kalıp duygularını ölçülü biçimde aktar.",
+   "motivation": "İlhamını sağduyuyla birleştir.",
+   "basis": "Ay'ın 5. evden Uranüs ile kare açı yapması.",
+   "sky_events": [
+    "Ay bugün Balık'a geçiyor.",
+    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 23°23'",
+    "Ay Balık'ta 2°13'",
+    "Merkür Yay'da 13°48'",
+    "Venüs Akrep'te 8°09'",
+    "Mars Başak'ta 6°35'",
+    "Jüpiter Aslan'da 27°00' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°52' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°53'"
+   ],
+   "moon_phase": "İlk Dördün"
   }
  ]
 }

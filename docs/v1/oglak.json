@@ -1,32 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-07T05:44:18+03:00",
+ "updated": "2026-12-08T01:54:57+03:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "focus": "Stratejik Tefekkür",
-   "short": "Stratejilerini sessizlikte olgunlaştırıp sakin kal.",
-   "text": "Düşüncelerini bir süreliğine dış dünyadan çekip içsel muhasebe yapma ihtiyacı duyabilirsin. Merkür'ün 12. evine geçişi, stratejilerini perde arkasında olgunlaştırmak için elverişli bir zemin sunuyor. Uzak hedeflerinle ilgili acele kararlar almadan önce gözlemci kalmayı tercih etmelisin. Günün yorgunluğunu atmak için sessiz bir ortamda zihnini dinlendirecek notlar alabilirsin.",
-   "motivation": "Sessiz tefekkür stratejiyi güçlendirir.",
-   "basis": "Merkür'ün iç dünyayı temsil eden 12. evine geçmesi.",
-   "sky_events": [
-    "Merkür bugün Yay'a geçiyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 14°14'",
-    "Ay Akrep'te 14°40'",
-    "Merkür Yay'da 0°01'",
-    "Venüs Akrep'te 1°20'",
-    "Mars Başak'ta 3°50'",
-    "Jüpiter Aslan'da 26°57'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°14' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°40'"
-   ],
-   "moon_phase": "Küçülen Hilal"
-  },
   {
    "date": "2026-12-07",
    "focus": "Ruhsal Kabulleniş",
@@ -239,6 +215,31 @@
     "Plüton Kova'da 3°51'"
    ],
    "moon_phase": "Büyüyen Hilal"
+  },
+  {
+   "date": "2026-12-15",
+   "focus": "İletişim Trafiği",
+   "short": "Beklenmedik telefon ve mesaj trafiğinde sakinliğini koru.",
+   "text": "Zihinsel trafiğinin çok hızlandığı, mesaj ve görüşmelerin yoğunlaştığı bir gündesin. Balık burcundaki Ay'ın günlük işler alanındaki Uranüs ile teması, çalışma ortamında aksayan teknik detayları ya da ertelenen randevuları tetikleyebilir. Konuştuğun veya yazdığın şeylerde yanlış anlaşılmalara meydan vermemek adına açık cümleler kurmalısın. Aceleyle karar vermek yerine önemli yazışmaları iki kez kontrol etmek fayda sağlar.",
+   "motivation": "Sözlerinde net ve tedbirli kal.",
+   "basis": "3. evdeki Ay'ın Uranüs ile kare açı yapması.",
+   "sky_events": [
+    "Ay bugün Balık'a geçiyor.",
+    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 23°23'",
+    "Ay Balık'ta 2°13'",
+    "Merkür Yay'da 13°48'",
+    "Venüs Akrep'te 8°09'",
+    "Mars Başak'ta 6°35'",
+    "Jüpiter Aslan'da 27°00' ℞",
+    "Satürn Koç'ta 7°56'",
+    "Uranüs İkizler'de 2°52' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°53'"
+   ],
+   "moon_phase": "İlk Dördün"
   }
  ]
 }
