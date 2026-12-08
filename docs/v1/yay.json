@@ -1,35 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-08T10:07:19+03:00",
+ "updated": "2026-12-09T00:22:14+03:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "focus": "Sanatsal Sezgi",
-   "short": "İlham dolu fikirlerin kendini özgürce ifade etmene imkan tanıyor.",
-   "text": "Zihninden geçen yaratıcı düşünceler bugün hayal gücünle birleşerek harika bir akış yakalıyor. Kendini anlatırken kullandığın yumuşak dil çevrendekilerde derin bir etki bırakacaktır. Büyük riskler almadan önce adımlarını gerçekçi temellere dayandırdığından emin olmalısın. İlgi duyduğun bir hobinle ilgilenmek sana muazzam bir tazelik katacaktır.",
-   "motivation": "İlhamını hayatın merkezine yerleştir.",
-   "basis": "1. evindeki Merkür ile 5. evindeki Neptün bugün üçgen açı yapıyor.",
-   "sky_events": [
-    "Ay bugün Yay'a geçiyor.",
-    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Neptün arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 15°15'",
-    "Ay Akrep'te 26°54'",
-    "Merkür Yay'da 1°32'",
-    "Venüs Akrep'te 2°01'",
-    "Mars Başak'ta 4°10'",
-    "Jüpiter Aslan'da 26°58'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°11' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°41'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-08",
    "focus": "Yeni başlangıçlar",
@@ -238,6 +211,31 @@
     "Uranüs İkizler'de 2°52' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°53'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-16",
+   "focus": "İç Sığınak",
+   "short": "Kendi içine çekilip dinlenmek telaşlı zihnini rahatlatır.",
+   "text": "Ailene, yuvana ve dinlenmeye duyduğun ihtiyaç bugün kendini daha çok hissettiriyor. On ikinci evindeki Venüs'ün dingin etkisiyle, yalnız kalıp kendi sesini dinlemek sana şifa gibi gelecektir. Burcundaki Merkür aklından binbir türlü fikir geçirse de bugün her şeyi konuşmak zorunda değilsin. Evinde sessizce geçireceğin bir saat, yarınki adımlarına ferahlık katar.",
+   "motivation": "Sakinlikte gizlenen gücü fark et.",
+   "basis": "4. evindeki Ay'ın 12. evdeki Venüs ile üçgeni ve 1. evdeki Merkür ile karesi.",
+   "sky_events": [
+    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 24°24'",
+    "Ay Balık'ta 14°28'",
+    "Merkür Yay'da 15°21'",
+    "Venüs Akrep'te 8°59'",
+    "Mars Başak'ta 6°51'",
+    "Jüpiter Aslan'da 27°00' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°50' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°55'"
    ],
    "moon_phase": "İlk Dördün"
   }

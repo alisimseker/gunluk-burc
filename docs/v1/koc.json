@@ -1,35 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-08T10:07:19+03:00",
+ "updated": "2026-12-09T00:22:14+03:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "focus": "Zihinsel Vizyon",
-   "short": "Zihnindeki sezgisel fikirler gelecek planlarına ışık tutuyor.",
-   "text": "Zihninde aniden beliren sezgisel çözümler, uzun zamandır üzerinde düşündüğün planlara farklı bir pencere açıyor. Hayallerinle mantığın arasında kurduğun bu köprü sayesinde kalıplaşmış düşünceleri esnetebilirsin. Gün içinde hedeflerine dair ilham dolu notlar almak sana yön gösterecektir. Abartılı beklentilerden uzak durup elindeki somut verilere odaklanmak dengede kalmanı sağlar.",
-   "motivation": "Sezgini mantığınla birleştirerek ilerle.",
-   "basis": "9. evindeki Merkür ile 1. evindeki Neptün arasındaki üçgen açı kesinleşiyor.",
-   "sky_events": [
-    "Ay bugün Yay'a geçiyor.",
-    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Neptün arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 15°15'",
-    "Ay Akrep'te 26°54'",
-    "Merkür Yay'da 1°32'",
-    "Venüs Akrep'te 2°01'",
-    "Mars Başak'ta 4°10'",
-    "Jüpiter Aslan'da 26°58'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°11' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°41'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-08",
    "focus": "Gelecek vizyonu",
@@ -238,6 +211,31 @@
     "Uranüs İkizler'de 2°52' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°53'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-16",
+   "focus": "İçsel Arınma",
+   "short": "Kafandaki büyük düşünceleri dinlenerek toparlayabilirsin.",
+   "text": "Bugün kendi içine dönüp biraz soluklanmak sana çok daha berrak bir bakış kazandırabilir. Uzak hedeflerin veya eğitimle ilgili fikirlerin zihninde uçuşurken, duyguların biraz dinlenmeye ihtiyaç duyuyor. Sekizinci evindeki Venüs'ün sağladığı anlayışla, güvendiğin biriyle derin bir meseleyi çözüme kavuşturabilirsin. Zihnindeki fikir telaşını sakin bir müzik ya da yürüyüşle yatıştırmayı dene.",
+   "motivation": "Sessizlik dağınık fikirleri toplar.",
+   "basis": "12. evindeki Ay'ın 9. evdeki Merkür ile karesi ve 8. evdeki Venüs ile üçgeni.",
+   "sky_events": [
+    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 24°24'",
+    "Ay Balık'ta 14°28'",
+    "Merkür Yay'da 15°21'",
+    "Venüs Akrep'te 8°59'",
+    "Mars Başak'ta 6°51'",
+    "Jüpiter Aslan'da 27°00' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°50' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°55'"
    ],
    "moon_phase": "İlk Dördün"
   }

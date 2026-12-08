@@ -1,35 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-08T10:07:19+03:00",
+ "updated": "2026-12-09T00:22:14+03:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "focus": "Ruhsal Kabulleniş",
-   "short": "İç dünyandaki sessizlik, geçmiş deneyimleri kabullenmeni kolaylaştırıyor.",
-   "text": "Zihninin geri planında kalan düşünceleri bugün daha şefkatli bir gözle değerlendirebilirsin. Ailevi bağlardan gelen duygusal yükleri sakince serbest bırakmak zihninde ferahlık yaratıyor. Ortaklaşa konularda abartılı heveslerden kaçınıp temkinli duruşunu korumalısın. Sakin bir ortamda iç sesini dinlemek sana ihtiyacın olan yanıtları getirecektir.",
-   "motivation": "Kabulleniş zihne en büyük hafifliktir.",
-   "basis": "12. evindeki Merkür ile 4. evindeki Neptün bugün üçgen açı yapıyor.",
-   "sky_events": [
-    "Ay bugün Yay'a geçiyor.",
-    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Neptün arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 15°15'",
-    "Ay Akrep'te 26°54'",
-    "Merkür Yay'da 1°32'",
-    "Venüs Akrep'te 2°01'",
-    "Mars Başak'ta 4°10'",
-    "Jüpiter Aslan'da 26°58'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°11' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°41'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-08",
    "focus": "Zihinsel Düzen",
@@ -238,6 +211,31 @@
     "Uranüs İkizler'de 2°52' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°53'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-16",
+   "focus": "Sosyal Diyaloglar",
+   "short": "Güven duyduğun bir dostla yapacağın sohbet, zihnindeki soru işaretlerini dağıtır.",
+   "text": "Kafanı meşgul eden belirsizlikleri tek başına tartmak yerine, yakın çevrenden bir dostunun bakış açısına kulak verebilirsin. Arka planda seni düşündüren bazı konular sözcüklere dökülürken anlık karışıklıklar yaşansa da içten bir yaklaşım ortamı hızla yumuşatıyor. Geleceğe dair umutlarını paylaşabileceğin insanlarla bir araya gelmek sana moral katacaktır. Aklındaki projeyi güvenilir bir süzgeçten geçirmek için bugün bir adım at.",
+   "motivation": "Gönülden paylaşım zihni ferahlatır.",
+   "basis": "3. evindeki Ay'ın 11. evdeki Venüs ile üçgen ve 12. evdeki Merkür ile kare açısı.",
+   "sky_events": [
+    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 24°24'",
+    "Ay Balık'ta 14°28'",
+    "Merkür Yay'da 15°21'",
+    "Venüs Akrep'te 8°59'",
+    "Mars Başak'ta 6°51'",
+    "Jüpiter Aslan'da 27°00' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°50' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°55'"
    ],
    "moon_phase": "İlk Dördün"
   }

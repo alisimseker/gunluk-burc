@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-09T00:22:14+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 24°24'",
+   "Ay Balık'ta 14°28'",
+   "Merkür Yay'da 15°21'",
+   "Venüs Akrep'te 8°59'",
+   "Mars Başak'ta 6°51'",
+   "Jüpiter Aslan'da 27°00' ℞",
+   "Satürn Koç'ta 7°57'",
+   "Uranüs İkizler'de 2°50' ℞",
+   "Neptün Koç'ta 1°37'",
+   "Plüton Kova'da 3°55'"
+  ],
+  "events": [
+   "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+   "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+  ],
+  "moon_phase": "İlk Dördün"
+ },
+ "signs": {
+  "koc": {
+   "focus": "İçsel Arınma",
+   "short": "Kafandaki büyük düşünceleri dinlenerek toparlayabilirsin.",
+   "text": "Bugün kendi içine dönüp biraz soluklanmak sana çok daha berrak bir bakış kazandırabilir. Uzak hedeflerin veya eğitimle ilgili fikirlerin zihninde uçuşurken, duyguların biraz dinlenmeye ihtiyaç duyuyor. Sekizinci evindeki Venüs'ün sağladığı anlayışla, güvendiğin biriyle derin bir meseleyi çözüme kavuşturabilirsin. Zihnindeki fikir telaşını sakin bir müzik ya da yürüyüşle yatıştırmayı dene.",
+   "motivation": "Sessizlik dağınık fikirleri toplar.",
+   "basis": "12. evindeki Ay'ın 9. evdeki Merkür ile karesi ve 8. evdeki Venüs ile üçgeni."
+  },
+  "boga": {
+   "focus": "Dostluk ve Güven",
+   "short": "Arkadaşlarınla paylaşacağın bir sohbet kalbini rahatlatır.",
+   "text": "Sosyal çevrendeki paylaşımlar gününe anlam ve yumuşaklık katıyor. Yedinci evinde bulunan Venüs ile kurulan sıcak bağ, ikili ilişkilerindeki buzları eritmek için güzel fırsatlar getiriyor. Ortak bir harcama veya maddi bir konu zihninde soru işareti yaratırsa acele hüküm vermekten kaçın. Sevdiklerinle samimi bir çay molası vermek sana fazlasıyla yetecektir.",
+   "motivation": "Yumuşak bağlar güvenle yeşerir.",
+   "basis": "11. evindeki Ay'ın 7. evdeki Venüs ile üçgeni ve 8. evdeki Merkür ile karesi."
+  },
+  "ikizler": {
+   "focus": "Sorumluluk ve Düzen",
+   "short": "Toplumsal duruşun ile ilişkilerin arasında sakin bir denge kur.",
+   "text": "Kariyerinde ya da üstlendiğin görevlerde görünürlüğün artarken, karşındaki kişilerin beklentileri seni biraz yorabilir. Ortaklıklarda sözcükleri seçerken temkinli olmak, yanlış anlaşılmaların önüne geçer. Altıncı evindeki Venüs'ün getirdiği destekle günlük rutinlerini güzelleştirebilir, çalışma masanı toparlayarak zihnini ferahlatabilirsin. Pratik işlere odaklanmak gününü hafifletir.",
+   "motivation": "Küçük düzenler büyük kolaylıktır.",
+   "basis": "10. evindeki Ay'ın 7. evdeki Merkür ile karesi ve 6. evdeki Venüs ile üçgeni."
+  },
+  "yengec": {
+   "focus": "Yaratıcı Bakış",
+   "short": "Geniş ufuklara bakarken gündelik işlerin seni boğmasına izin verme.",
+   "text": "Hayata dair inançlarını ve heveslerini tazelemek için elverişli bir gündesin. Beşinci evindeki Venüs'ten gelen yumuşak etki, sanatsal bir uğraşla ya da sevdiğin bir hobinle ilgilenmen için sana ilham veriyor. Günlük koşturmalar ve biriken detaylar zihnini dağıtmaya çalışabilir; işleri sıraya koyarak ilerle. Sevdiğin bir konuda bir şeyler okumak moralini anında yükseltir.",
+   "motivation": "Hevesini keyifle besle.",
+   "basis": "9. evindeki Ay'ın 5. evdeki Venüs ile üçgeni ve 6. evdeki Merkür ile karesi."
+  },
+  "aslan": {
+   "focus": "Duygusal Paylaşım",
+   "short": "İç dünyandaki hassasiyeti evinin sıcaklığında dinlendirebilirsin.",
+   "text": "Hissiyatının derinleştiği, sezgilerinin keskinleştiği bir gün geçiriyorsun. Dördüncü evinde yer alan Venüs, aile ortamında ya da evinde huzur bulmanı kolaylaştırıyor. Eğlenceli planlar veya yaratıcı projeler zihninde bazı çelişkiler doğursa da hislerine güvenerek sakin kalabilirsin. Evinde kendine ait köşeni güzelleştirmek içindeki yükleri hafifletir.",
+   "motivation": "Kendi yuvanda huzur yeşert.",
+   "basis": "8. evindeki Ay'ın 4. evdeki Venüs ile üçgeni ve 5. evdeki Merkür ile karesi."
+  },
+  "basak": {
+   "focus": "Samimi Diyalog",
+   "short": "İkili ilişkilerinde anlayışlı bir dil en karmaşık durumu çözer.",
+   "text": "Birlikte hareket ettiğin insanlarla kurduğun bağlar günün merkezinde yer alıyor. Üçüncü evindeki Venüs'ün desteğiyle, düşüncelerini incitmeden, yapıcı ve zarif bir dille aktarma şansın var. Ev veya aile ortamındaki fikir ayrılıklarına hemen tepki vermek yerine karşındakini sonuna kadar dinle. Sıcak bir telefon görüşmesiyle aradaki mesafeleri kapatabilirsin.",
+   "motivation": "Tatlı dil güveni büyütür.",
+   "basis": "7. evindeki Ay'ın 3. evdeki Venüs ile üçgeni ve 4. evdeki Merkür ile karesi."
+  },
+  "terazi": {
+   "focus": "Bedensel Özen",
+   "short": "Gündelik işlerini toparlarken bedenine kulak vermeyi unutma.",
+   "text": "Günlük tempoda aksayan küçük detaylar bugün biraz sabır isteyebilir. İkinci evindeki Venüs'ün getirdiği öz değer duygusuyla, kendi emeğini küçümsemeden ilerlemelisin. Yakın çevrenden gelen aceleci haberler veya konuşmalar kafanı karıştırabilir; hemen cevap vermek zorunda hissetme. Çalışma alanına sıcak bir dokunuş katmak veya beslenmene özen göstermek dengeni korur.",
+   "motivation": "Kendine verdiğin değer ritmini korur.",
+   "basis": "6. evindeki Ay'ın 2. evdeki Venüs ile üçgeni ve 3. evdeki Merkür ile karesi."
+  },
+  "akrep": {
+   "focus": "Yaratıcı Coşku",
+   "short": "Burcundaki Venüs ile kalbinden geçenleri rahatça ortaya koy.",
+   "text": "Aşk, keyif ve yaratıcı uğraşlar bakımından oldukça besleyici bir akıştasın. Kendi burcunda parlayan Venüs, kişisel çekimini artırırken girdiğin ortamlarda sıcak bir iz bırakmanı sağlıyor. Harcamalar veya maddi konular kafanı kurcalasa bile enerjini sevdiklerinle güzel vakit geçirmeye yönlendirebilirsin. İçindeki neşeli tarafı ortaya çıkaracak bir uğraşa zaman ayır.",
+   "motivation": "İçindeki ışıltıyı dünyaya yansıt.",
+   "basis": "5. evindeki Ay'ın 1. evdeki Venüs ile üçgeni ve 2. evdeki Merkür ile karesi."
+  },
+  "yay": {
+   "focus": "İç Sığınak",
+   "short": "Kendi içine çekilip dinlenmek telaşlı zihnini rahatlatır.",
+   "text": "Ailene, yuvana ve dinlenmeye duyduğun ihtiyaç bugün kendini daha çok hissettiriyor. On ikinci evindeki Venüs'ün dingin etkisiyle, yalnız kalıp kendi sesini dinlemek sana şifa gibi gelecektir. Burcundaki Merkür aklından binbir türlü fikir geçirse de bugün her şeyi konuşmak zorunda değilsin. Evinde sessizce geçireceğin bir saat, yarınki adımlarına ferahlık katar.",
+   "motivation": "Sakinlikte gizlenen gücü fark et.",
+   "basis": "4. evindeki Ay'ın 12. evdeki Venüs ile üçgeni ve 1. evdeki Merkür ile karesi."
+  },
+  "oglak": {
+   "focus": "Sosyal Diyaloglar",
+   "short": "Güven duyduğun bir dostla yapacağın sohbet, zihnindeki soru işaretlerini dağıtır.",
+   "text": "Kafanı meşgul eden belirsizlikleri tek başına tartmak yerine, yakın çevrenden bir dostunun bakış açısına kulak verebilirsin. Arka planda seni düşündüren bazı konular sözcüklere dökülürken anlık karışıklıklar yaşansa da içten bir yaklaşım ortamı hızla yumuşatıyor. Geleceğe dair umutlarını paylaşabileceğin insanlarla bir araya gelmek sana moral katacaktır. Aklındaki projeyi güvenilir bir süzgeçten geçirmek için bugün bir adım at.",
+   "motivation": "Gönülden paylaşım zihni ferahlatır.",
+   "basis": "3. evindeki Ay'ın 11. evdeki Venüs ile üçgen ve 12. evdeki Merkür ile kare açısı."
+  },
+  "kova": {
+   "focus": "Emek ve Takdir",
+   "short": "Kendi değerini bilerek işine sahip çık, karşılığını alırsın.",
+   "text": "Maddi kazanımların ve sahip olduklarınla ilgili hislerin bugün daha duyarlı olabilir. Onuncu evindeki Venüs'ün varlığı, mesleki duruşuna saygın ve estetik bir hava katıyor. Sosyal çevrende hararetli tartışmalar yaşansa da sen kendi ilkelerine sadık kalarak soğukkanlılığını koru. Emeğine saygı duy ve bütçeni küçük keyiflerle dengede tutmayı ihmal etme.",
+   "motivation": "Emeğine gösterdiğin özen karşılık bulur.",
+   "basis": "2. evindeki Ay'ın 10. evdeki Venüs ile üçgeni ve 11. evdeki Merkür ile karesi."
+  },
+  "balik": {
+   "focus": "Duygusal Netlik",
+   "short": "Hislerin bugün sana en güzel kılavuz, kendi sesine kulak ver.",
+   "text": "Burcunda ilerleyen Ay sana güçlü bir duyarlık ve sezgi zenginliği kazandırıyor. Dokuzuncu evindeki Venüs ile oluşan tatlı uyum, yeni bilgiler edinme ve manevi olarak tazelenme isteğini canlandırıyor. Kariyer alanında üstlerinle veya iş ortamında konuşurken net ifadeler seçmeye çalış, yanlış anlamalara alan bırakma. Kendi isteklerine şefkatle sahip çıkarak adım at.",
+   "motivation": "Sezgilerinle barışık adımlar at.",
+   "basis": "1. evindeki Ay'ın 9. evdeki Venüs ile üçgeni ve 10. evdeki Merkür ile karesi."
+  }
+ }
+}

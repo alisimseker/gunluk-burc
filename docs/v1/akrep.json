@@ -1,35 +1,8 @@
 {
  "sign": "akrep",
  "name": "Akrep",
- "updated": "2026-12-08T10:07:19+03:00",
+ "updated": "2026-12-09T00:22:14+03:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "focus": "Öz Değer Sınırı",
-   "short": "Kendi gücüne odaklanarak mesleki beklentileri dengede tutabilirsin.",
-   "text": "Kariyer hedeflerin ile kendi yeteneklerin arasında gerçekçi bir denge kurman gereken bir gündesin. Başkalarının takdirine aşırı odaklanmak yerine kendi öz değerini içsel olarak onaylamalısın. Maddi konularla ilgili sezgilerin sana doğru adımları fısıldayabilir. Gün içinde kendi önceliklerini listelemek karmaşayı engelleyecektir.",
-   "motivation": "İçsel gücüne dayanarak adımlarını at.",
-   "basis": "1. evindeki Ay ile 10. evindeki Jüpiter arasında kare açı oluşuyor.",
-   "sky_events": [
-    "Ay bugün Yay'a geçiyor.",
-    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Neptün arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 15°15'",
-    "Ay Akrep'te 26°54'",
-    "Merkür Yay'da 1°32'",
-    "Venüs Akrep'te 2°01'",
-    "Mars Başak'ta 4°10'",
-    "Jüpiter Aslan'da 26°58'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°11' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°41'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-08",
    "focus": "Bütçe ve Ev",
@@ -238,6 +211,31 @@
     "Uranüs İkizler'de 2°52' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°53'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-16",
+   "focus": "Yaratıcı Coşku",
+   "short": "Burcundaki Venüs ile kalbinden geçenleri rahatça ortaya koy.",
+   "text": "Aşk, keyif ve yaratıcı uğraşlar bakımından oldukça besleyici bir akıştasın. Kendi burcunda parlayan Venüs, kişisel çekimini artırırken girdiğin ortamlarda sıcak bir iz bırakmanı sağlıyor. Harcamalar veya maddi konular kafanı kurcalasa bile enerjini sevdiklerinle güzel vakit geçirmeye yönlendirebilirsin. İçindeki neşeli tarafı ortaya çıkaracak bir uğraşa zaman ayır.",
+   "motivation": "İçindeki ışıltıyı dünyaya yansıt.",
+   "basis": "5. evindeki Ay'ın 1. evdeki Venüs ile üçgeni ve 2. evdeki Merkür ile karesi.",
+   "sky_events": [
+    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 24°24'",
+    "Ay Balık'ta 14°28'",
+    "Merkür Yay'da 15°21'",
+    "Venüs Akrep'te 8°59'",
+    "Mars Başak'ta 6°51'",
+    "Jüpiter Aslan'da 27°00' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°50' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°55'"
    ],
    "moon_phase": "İlk Dördün"
   }

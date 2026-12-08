@@ -1,35 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-08T10:07:19+03:00",
+ "updated": "2026-12-09T00:22:14+03:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "focus": "Grup İçi Anlayış",
-   "short": "Geleceğe dair tasarılarında dostlarınla ortak bir dil yakalayabilirsin.",
-   "text": "Arkadaşlarınla paylaşacağın yaratıcı fikirler ve ortak hayaller bugün ilişkilerini güçlendiriyor. İletişim kurarken gösterdiğin empati, çevrendekilerin sana olan güvenini artıracaktır. Birebir ilişkilerinde abartılı beklentilere girmemeye özen göstermelisin. Ortak bir projede yapıcı fikirlerini paylaşmak hedeflerini berraklaştıracaktır.",
-   "motivation": "Birlikte kurulan hayaller yolları aydınlatır.",
-   "basis": "11. evindeki Merkür ile 3. evindeki Neptün üçgen açıda.",
-   "sky_events": [
-    "Ay bugün Yay'a geçiyor.",
-    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Neptün arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 15°15'",
-    "Ay Akrep'te 26°54'",
-    "Merkür Yay'da 1°32'",
-    "Venüs Akrep'te 2°01'",
-    "Mars Başak'ta 4°10'",
-    "Jüpiter Aslan'da 26°58'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°11' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°41'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-08",
    "focus": "Sosyal vizyon",
@@ -238,6 +211,31 @@
     "Uranüs İkizler'de 2°52' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°53'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-16",
+   "focus": "Emek ve Takdir",
+   "short": "Kendi değerini bilerek işine sahip çık, karşılığını alırsın.",
+   "text": "Maddi kazanımların ve sahip olduklarınla ilgili hislerin bugün daha duyarlı olabilir. Onuncu evindeki Venüs'ün varlığı, mesleki duruşuna saygın ve estetik bir hava katıyor. Sosyal çevrende hararetli tartışmalar yaşansa da sen kendi ilkelerine sadık kalarak soğukkanlılığını koru. Emeğine saygı duy ve bütçeni küçük keyiflerle dengede tutmayı ihmal etme.",
+   "motivation": "Emeğine gösterdiğin özen karşılık bulur.",
+   "basis": "2. evindeki Ay'ın 10. evdeki Venüs ile üçgeni ve 11. evdeki Merkür ile karesi.",
+   "sky_events": [
+    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 24°24'",
+    "Ay Balık'ta 14°28'",
+    "Merkür Yay'da 15°21'",
+    "Venüs Akrep'te 8°59'",
+    "Mars Başak'ta 6°51'",
+    "Jüpiter Aslan'da 27°00' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°50' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°55'"
    ],
    "moon_phase": "İlk Dördün"
   }

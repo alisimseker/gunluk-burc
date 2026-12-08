@@ -1,35 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-08T10:07:19+03:00",
+ "updated": "2026-12-09T00:22:14+03:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "focus": "İçsel Kavrayış",
-   "short": "Gizli kalmış duygusal süreçler zihninde net bir berraklığa kavuşuyor.",
-   "text": "Zihninin derinliklerindeki karmaşık konuları bugün daha yumuşak bir kabullenişle ele alabilirsin. İç dünyanda biriktirdiğin hisler, doğru bir farkındalıkla çözülmeye başlıyor. Çevrenin finansal beklentilerini abartmadan kendi sınırlarını korumaya gayret etmelisin. Gün içinde bir süre yalnız kalıp zihnini dinlendirmek zindelik verecektir.",
-   "motivation": "Zihnini içsel dinginliğin ritmine bırak.",
-   "basis": "8. evindeki Merkür ile 12. evindeki Neptün üçgen açı yapıyor.",
-   "sky_events": [
-    "Ay bugün Yay'a geçiyor.",
-    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Neptün arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 15°15'",
-    "Ay Akrep'te 26°54'",
-    "Merkür Yay'da 1°32'",
-    "Venüs Akrep'te 2°01'",
-    "Mars Başak'ta 4°10'",
-    "Jüpiter Aslan'da 26°58'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°11' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°41'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-08",
    "focus": "Ortak kazançlar",
@@ -238,6 +211,31 @@
     "Uranüs İkizler'de 2°52' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°53'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-16",
+   "focus": "Dostluk ve Güven",
+   "short": "Arkadaşlarınla paylaşacağın bir sohbet kalbini rahatlatır.",
+   "text": "Sosyal çevrendeki paylaşımlar gününe anlam ve yumuşaklık katıyor. Yedinci evinde bulunan Venüs ile kurulan sıcak bağ, ikili ilişkilerindeki buzları eritmek için güzel fırsatlar getiriyor. Ortak bir harcama veya maddi bir konu zihninde soru işareti yaratırsa acele hüküm vermekten kaçın. Sevdiklerinle samimi bir çay molası vermek sana fazlasıyla yetecektir.",
+   "motivation": "Yumuşak bağlar güvenle yeşerir.",
+   "basis": "11. evindeki Ay'ın 7. evdeki Venüs ile üçgeni ve 8. evdeki Merkür ile karesi.",
+   "sky_events": [
+    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 24°24'",
+    "Ay Balık'ta 14°28'",
+    "Merkür Yay'da 15°21'",
+    "Venüs Akrep'te 8°59'",
+    "Mars Başak'ta 6°51'",
+    "Jüpiter Aslan'da 27°00' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°50' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°55'"
    ],
    "moon_phase": "İlk Dördün"
   }

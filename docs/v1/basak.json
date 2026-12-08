@@ -1,35 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-08T10:07:19+03:00",
+ "updated": "2026-12-09T00:22:14+03:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "focus": "Geçmişin Şifası",
-   "short": "Ev ve aileyle ilgili konularda yapıcı düşünceler zihnini ferahlatıyor.",
-   "text": "Köklerinize veya geçmişten gelen duygusal bir meseleye bakışın bugün son derece anlayışlı bir hal alıyor. Zihninde uzun süredir biriken belirsizlikler yerini dingin bir kavrayışa bırakıyor. Kendi iç kabuğunda ani çıkışlar yapmaktan kaçınıp adımlarını sakince atmalısın. Yaşam alanında ufak bir düzenleme yapmak zihinsel yükünü hafifletecektir.",
-   "motivation": "Anlayışla bakan zihin huzuru yakalar.",
-   "basis": "4. evindeki Merkür ile 8. evindeki Neptün bugün üçgen açı kuruyor.",
-   "sky_events": [
-    "Ay bugün Yay'a geçiyor.",
-    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Neptün arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 15°15'",
-    "Ay Akrep'te 26°54'",
-    "Merkür Yay'da 1°32'",
-    "Venüs Akrep'te 2°01'",
-    "Mars Başak'ta 4°10'",
-    "Jüpiter Aslan'da 26°58'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°11' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°41'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-08",
    "focus": "Yuva huzuru",
@@ -238,6 +211,31 @@
     "Uranüs İkizler'de 2°52' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°53'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-16",
+   "focus": "Samimi Diyalog",
+   "short": "İkili ilişkilerinde anlayışlı bir dil en karmaşık durumu çözer.",
+   "text": "Birlikte hareket ettiğin insanlarla kurduğun bağlar günün merkezinde yer alıyor. Üçüncü evindeki Venüs'ün desteğiyle, düşüncelerini incitmeden, yapıcı ve zarif bir dille aktarma şansın var. Ev veya aile ortamındaki fikir ayrılıklarına hemen tepki vermek yerine karşındakini sonuna kadar dinle. Sıcak bir telefon görüşmesiyle aradaki mesafeleri kapatabilirsin.",
+   "motivation": "Tatlı dil güveni büyütür.",
+   "basis": "7. evindeki Ay'ın 3. evdeki Venüs ile üçgeni ve 4. evdeki Merkür ile karesi.",
+   "sky_events": [
+    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 24°24'",
+    "Ay Balık'ta 14°28'",
+    "Merkür Yay'da 15°21'",
+    "Venüs Akrep'te 8°59'",
+    "Mars Başak'ta 6°51'",
+    "Jüpiter Aslan'da 27°00' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°50' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°55'"
    ],
    "moon_phase": "İlk Dördün"
   }
