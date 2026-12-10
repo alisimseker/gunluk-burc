@@ -1,35 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-09T08:48:38+03:00",
+ "updated": "2026-12-10T03:04:33+03:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "focus": "Yeni başlangıçlar",
-   "short": "Kendine güveninle hedeflerine yürürken çevrenle olan uyumunu koru.",
-   "text": "Kişisel hedeflerin ve attığın adımlar bugün ön plana çıkıyor. İletişiminde Plüton'un derinlik katması, fikirlerinin daha ciddiye alınmasını sağlayabilir. Satürn'ün desteğiyle yaratıcılığını pratik alanlarda da kullanabilirsin. Kariyerindeki yoğunluk ve kişisel isteklerin arasında esnek olmaya çalış.",
-   "motivation": "Potansiyelini cesurca sergile.",
-   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni.",
-   "sky_events": [
-    "Merkür ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 16°16'",
-    "Ay Yay'da 9°00'",
-    "Merkür Yay'da 3°03'",
-    "Venüs Akrep'te 2°43'",
-    "Mars Başak'ta 4°30'",
-    "Jüpiter Aslan'da 26°59'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°09' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°43'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-09",
    "focus": "Yeni başlangıçlar",
@@ -236,6 +209,33 @@
     "Uranüs İkizler'de 2°50' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°55'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-17",
+   "focus": "Canlı Hevesler",
+   "short": "Hane içindeki durağanlığı kırıp neşeli anlara alan aç.",
+   "text": "Evin getirdiği sakinliği geride bırakıp içindeki hareketli ve neşeli kıvılcımı uyandırmaya hazırsın. Burcundaki Güneş ile hane alanındaki İlk Dördün karesi, kendi isteklerinle ailenin beklentileri arasında net bir rota çizmeni istiyor. İkilemlerde savrulmak yerine içindeki heyecanı hobilerine ya da sevdiğin bir projeye aktar. Kendine eğlenceli bir uğraş seçerek günün enerjisini hafiflet.",
+   "motivation": "Neşeli yürek cesaretle parlar.",
+   "basis": "1. evindeki Güneş ile 4. evdeki Ay'ın İlk Dördün karesi.",
+   "sky_events": [
+    "Bugün İlk Dördün (Balık burcunda) gerçekleşiyor.",
+    "Ay bugün Koç'a geçiyor.",
+    "Güneş ile Ay arasında kare açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 25°25'",
+    "Ay Balık'ta 27°01'",
+    "Merkür Yay'da 16°54'",
+    "Venüs Akrep'te 9°50'",
+    "Mars Başak'ta 7°07'",
+    "Jüpiter Aslan'da 26°59' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°48' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°56'"
    ],
    "moon_phase": "İlk Dördün"
   }

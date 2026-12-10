@@ -1,35 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-09T08:48:38+03:00",
+ "updated": "2026-12-10T03:04:33+03:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "focus": "Sosyal vizyon",
-   "short": "Arkadaşlarınla paylaştığın projeler geleceğe dair vizyonunu güçlendiriyor.",
-   "text": "Sosyal çevren ve grup çalışmaları, zihnini aktif tutan unsurlar arasında. Plüton'un kişisel kararlarındaki dönüştürücü etkisi, hedeflerinde netleşmeni sağlıyor. İletişimsel konularda Satürn'ün disipliniyle kalıcı kararlar alabilirsin. Ortak hedefler üzerindeki baskı, daha kararlı ilerlemeni sağlayabilir.",
-   "motivation": "Gelecek vizyonunu netlikle inşa et.",
-   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni.",
-   "sky_events": [
-    "Merkür ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 16°16'",
-    "Ay Yay'da 9°00'",
-    "Merkür Yay'da 3°03'",
-    "Venüs Akrep'te 2°43'",
-    "Mars Başak'ta 4°30'",
-    "Jüpiter Aslan'da 26°59'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°09' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°43'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-09",
    "focus": "Gelecek vizyonu",
@@ -236,6 +209,33 @@
     "Uranüs İkizler'de 2°50' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°55'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-17",
+   "focus": "Fikir Paylaşımı",
+   "short": "Bütçe planlarını tamamlayıp yeni fikirleri seslendirmeye başla.",
+   "text": "Maddi hesapları bir kenara bırakıp aklındaki yeni fikirleri yakın çevrene aktarmak isteyebilirsin. Sosyal çevrenle ilgili harcamalar ile kişisel birikimin arasında doğan gerilimi akılcı bir bütçeyle aşabilirsin. Uranüs ile kurulan destekleyici temas sayesinde yaratıcı projelerini ifade ederken alışılmışın dışında çözümler üretebilirsin. Zihnindeki taslakları yazıya dökerek somutlaştır.",
+   "motivation": "Diri zihin yeni yollar keşfeder.",
+   "basis": "Ay'ın 2. evden 3. eve geçmesi ve 5. evdeki Uranüs ile sekstili.",
+   "sky_events": [
+    "Bugün İlk Dördün (Balık burcunda) gerçekleşiyor.",
+    "Ay bugün Koç'a geçiyor.",
+    "Güneş ile Ay arasında kare açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 25°25'",
+    "Ay Balık'ta 27°01'",
+    "Merkür Yay'da 16°54'",
+    "Venüs Akrep'te 9°50'",
+    "Mars Başak'ta 7°07'",
+    "Jüpiter Aslan'da 26°59' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°48' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°56'"
    ],
    "moon_phase": "İlk Dördün"
   }

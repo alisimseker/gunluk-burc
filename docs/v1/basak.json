@@ -1,35 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-09T08:48:38+03:00",
+ "updated": "2026-12-10T03:04:33+03:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "focus": "Yuva huzuru",
-   "short": "Aile içi konularda netleşmek, içsel dengeni yeniden kurmanı sağlar.",
-   "text": "Yaşam alanını düzenlemek veya aile büyükleriyle iletişim kurmak önceliğin olabilir. İş ortamındaki gözlemlerini ailenle paylaşmak, zihnini berraklaştırıyor. Plüton'un yardımıyla günlük rutinindeki eksikleri fark edebilirsin. Kendini yormadan ve acele etmeden, sağlam adımlarla ilerlemeyi seç.",
-   "motivation": "Yuvanı güvenle merkezde tut.",
-   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Mars ile yaptığı kare açı.",
-   "sky_events": [
-    "Merkür ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 16°16'",
-    "Ay Yay'da 9°00'",
-    "Merkür Yay'da 3°03'",
-    "Venüs Akrep'te 2°43'",
-    "Mars Başak'ta 4°30'",
-    "Jüpiter Aslan'da 26°59'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°09' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°43'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-09",
    "focus": "Yuva huzuru",
@@ -236,6 +209,33 @@
     "Uranüs İkizler'de 2°50' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°55'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-17",
+   "focus": "Duygusal Derinlik",
+   "short": "İlişkilerdeki belirsizlikleri netleştirip güvene odaklan.",
+   "text": "İkili ilişkilerde karşılıklı beklentileri konuştuktan sonra meselelerin özüne inmek isteyebilirsin. Ev ortamındaki sorumluluklar ile partnerine ayırdığın vakit arasında kalıyorsan sınırlarını nazikçe çizmelisin. İlk Dördün'ün getirdiği farkındalıkla konuşulmayan detayları sakince masaya yatırmak bağı güçlendirir. Karşındaki insanı suçlamadan dinlemeyi seçerek ortak bir paydada buluşabilirsin.",
+   "motivation": "Sadeleşen hisler berraklık getirir.",
+   "basis": "7. evdeki Ay'ın Güneş ile karesi ve 8. eve ilerlemesi.",
+   "sky_events": [
+    "Bugün İlk Dördün (Balık burcunda) gerçekleşiyor.",
+    "Ay bugün Koç'a geçiyor.",
+    "Güneş ile Ay arasında kare açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 25°25'",
+    "Ay Balık'ta 27°01'",
+    "Merkür Yay'da 16°54'",
+    "Venüs Akrep'te 9°50'",
+    "Mars Başak'ta 7°07'",
+    "Jüpiter Aslan'da 26°59' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°48' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°56'"
    ],
    "moon_phase": "İlk Dördün"
   }

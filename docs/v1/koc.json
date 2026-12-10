@@ -1,35 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-09T08:48:38+03:00",
+ "updated": "2026-12-10T03:04:33+03:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "focus": "Gelecek vizyonu",
-   "short": "Ufuk çizgini genişleten yeni fikirler ve öğrenme isteğin artıyor.",
-   "text": "Zihinsel süreçlerin ve öğrenme iştahın oldukça aktif. Plüton ile gerçekleşen etkileşim, stratejik düşünceleri destekliyor. Satürn'ün desteğiyle sorumluluklarını daha kolay yapılandırabilirsin. Gün içindeki ani hareketlilik ve iş tempon arasında denge kurmaya özen göster.",
-   "motivation": "Vizyonunu genişleterek ileriye odaklan.",
-   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni.",
-   "sky_events": [
-    "Merkür ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 16°16'",
-    "Ay Yay'da 9°00'",
-    "Merkür Yay'da 3°03'",
-    "Venüs Akrep'te 2°43'",
-    "Mars Başak'ta 4°30'",
-    "Jüpiter Aslan'da 26°59'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°09' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°43'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-09",
    "focus": "Gelecek vizyonu",
@@ -236,6 +209,33 @@
     "Uranüs İkizler'de 2°50' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°55'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-17",
+   "focus": "Kişisel Uyanış",
+   "short": "İçindeki durgunluk yerini taptaze bir atılım hevesine bırakıyor.",
+   "text": "Uzun zamandır ertelediğin veya arka plana ittiğin düşünceler gün ortasında netleşmeye başlıyor. İnançlarınla sezgilerin arasında hissettiğin gerilim, seni hareketsiz bırakmak yerine neyi gerçekten istediğini görmeni sağlayacak. Kabuğundan sıyrılıp kendi isteklerine odaklanmak için iyi bir eşiktesin; bedensel canlılığını artıracak kısa bir yürüyüşle kafanı toparla ve ilk hamleni planla.",
+   "motivation": "Tereddüdü bırak, canlılıkla adım at.",
+   "basis": "İlk Dördün 12. evinde tamamlanırken Ay gün içinde senin burcuna geçiyor.",
+   "sky_events": [
+    "Bugün İlk Dördün (Balık burcunda) gerçekleşiyor.",
+    "Ay bugün Koç'a geçiyor.",
+    "Güneş ile Ay arasında kare açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 25°25'",
+    "Ay Balık'ta 27°01'",
+    "Merkür Yay'da 16°54'",
+    "Venüs Akrep'te 9°50'",
+    "Mars Başak'ta 7°07'",
+    "Jüpiter Aslan'da 26°59' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°48' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°56'"
    ],
    "moon_phase": "İlk Dördün"
   }

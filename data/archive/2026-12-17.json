@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-10T03:04:33+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 25°25'",
+   "Ay Balık'ta 27°01'",
+   "Merkür Yay'da 16°54'",
+   "Venüs Akrep'te 9°50'",
+   "Mars Başak'ta 7°07'",
+   "Jüpiter Aslan'da 26°59' ℞",
+   "Satürn Koç'ta 7°57'",
+   "Uranüs İkizler'de 2°48' ℞",
+   "Neptün Koç'ta 1°37'",
+   "Plüton Kova'da 3°56'"
+  ],
+  "events": [
+   "Bugün İlk Dördün (Balık burcunda) gerçekleşiyor.",
+   "Ay bugün Koç'a geçiyor.",
+   "Güneş ile Ay arasında kare açısı bugün tam oluyor.",
+   "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
+  ],
+  "moon_phase": "İlk Dördün"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Kişisel Uyanış",
+   "short": "İçindeki durgunluk yerini taptaze bir atılım hevesine bırakıyor.",
+   "text": "Uzun zamandır ertelediğin veya arka plana ittiğin düşünceler gün ortasında netleşmeye başlıyor. İnançlarınla sezgilerin arasında hissettiğin gerilim, seni hareketsiz bırakmak yerine neyi gerçekten istediğini görmeni sağlayacak. Kabuğundan sıyrılıp kendi isteklerine odaklanmak için iyi bir eşiktesin; bedensel canlılığını artıracak kısa bir yürüyüşle kafanı toparla ve ilk hamleni planla.",
+   "motivation": "Tereddüdü bırak, canlılıkla adım at.",
+   "basis": "İlk Dördün 12. evinde tamamlanırken Ay gün içinde senin burcuna geçiyor."
+  },
+  "boga": {
+   "focus": "Kişisel Alan",
+   "short": "Sosyal tempoyu geride bırakıp kendi köşende soluklanma vakti.",
+   "text": "Kalabalıkların getirdiği hareketlilik yavaş yavaş yerini dingin bir dinlenme ihtiyacına bırakıyor. Arkadaş çevrenle yürüttüğün planlarda aldığın kararları sindirmek için yalnız kalmaya ihtiyaç duyabilirsin. Uranüs ile kurulan uyumlu akış, zihninde aniden beliren pratik çözümleri fark etmeni kolaylaştırıyor. Akşamı gereksiz bildirimleri kapatıp sakin kalarak değerlendir.",
+   "motivation": "Dinginlikte yenilenen güç filizlenir.",
+   "basis": "11. evdeki İlk Dördün sonrası Ay'ın 12. eve girişi."
+  },
+  "ikizler": {
+   "focus": "Sosyal Hedefler",
+   "short": "Kariyer baskısını geride bırakıp dost meclislerine kulak ver.",
+   "text": "İş hayatındaki görünür çabaların ardından dikkatini ekip dayanışmasına ve taze umutlara çeviriyorsun. Güneş ile Ay arasındaki gergin açı hedeflerinle ilişkilerin arasında bir denge kurmanı öğütlüyor. Burcundaki Uranüs'ün desteğiyle özgün fikirlerini paylaşmaktan çekinme; çevren sıra dışı bakışına değer verecektir. Geleceğe dair niyetlerini güvendiğin bir dostunla konuşabilirsin.",
+   "motivation": "Dayanışmayla beslenen umutlar parıldar.",
+   "basis": "Ay'ın 10. evden 11. eve geçişi ve 1. evdeki Uranüs sekstili."
+  },
+  "yengec": {
+   "focus": "Hedef Odaklılık",
+   "short": "Zihinsel arayışlarını profesyonel adımlarla gerçeğe dönüştür.",
+   "text": "Ufkunu genişleten düşünceler, günün temposunda somut iş sorumluluklarına dönüşmeye hazır. Balık burcundaki İlk Dördün ideallerini sorgulatırken, hemen ardından gelen hareketlilik seni hedeflerine doğru yönlendiriyor. Günlük koşturmalar ile geleceğe yönelik planların çatışmasını organize bir yaklaşımla çözebilirsin. Masanın üzerindeki dağınıklığı toparlayıp iş listeni güncellemek zihnini ferahlatır.",
+   "motivation": "Eyleme dökülen vizyon yükselir.",
+   "basis": "9. evdeki İlk Dördün ve Ay'ın 10. eve geçişi."
+  },
+  "aslan": {
+   "focus": "Yeni Perspektifler",
+   "short": "Bunalatan iç muhasebeleri bırakıp yeni deneyimlere kanat aç.",
+   "text": "Derin sorgulamaların yükünü geride bırakıp daha geniş pencerelerden hayata bakma zamanı geldi. Maddi ve duygusal paylaşımlardaki pürüzleri çözmek için sakin ve dürüst kalmak sana avantaj sağlar. Gün ilerledikçe zihnindeki kısıtlayıcı kaygılar dağılıyor, yeni şeyler öğrenme hevesin canlanıyor. İlgi duyduğun bir konuda araştırma yapmak veya yeni bir rota planlamak modunu hızla yükseltecektir.",
+   "motivation": "Cesur bakış ufukları tazeler.",
+   "basis": "Ay'ın 8. evdeki İlk Dördün ardından 9. eve geçmesi."
+  },
+  "basak": {
+   "focus": "Duygusal Derinlik",
+   "short": "İlişkilerdeki belirsizlikleri netleştirip güvene odaklan.",
+   "text": "İkili ilişkilerde karşılıklı beklentileri konuştuktan sonra meselelerin özüne inmek isteyebilirsin. Ev ortamındaki sorumluluklar ile partnerine ayırdığın vakit arasında kalıyorsan sınırlarını nazikçe çizmelisin. İlk Dördün'ün getirdiği farkındalıkla konuşulmayan detayları sakince masaya yatırmak bağı güçlendirir. Karşındaki insanı suçlamadan dinlemeyi seçerek ortak bir paydada buluşabilirsin.",
+   "motivation": "Sadeleşen hisler berraklık getirir.",
+   "basis": "7. evdeki Ay'ın Güneş ile karesi ve 8. eve ilerlemesi."
+  },
+  "terazi": {
+   "focus": "İkili Dengeler",
+   "short": "Gündelik telaşları bitirip partnerinle uyum yakalama zamanı.",
+   "text": "Masandaki işleri toparlayıp rutinlerini hafiflettikçe yüzünü partnerine veya yakın dostlarına dönüyorsun. Gün boyu süren zihinsel hareketlilik ile yapılması gereken işler arasındaki çatışmayı liste yaparak çözebilirsin. Akşama doğru ikili ilişkilerde daha sıcak ve girişken bir iletişim tarzı benimsemek aradaki bağı canlandırır. Birlikte bir şeyler paylaşmak için zaman yarat, karşılıklı destek günün yükünü hafifletsin.",
+   "motivation": "Paylaşılan samimiyet ortaklığı parlatır.",
+   "basis": "6. evdeki İlk Dördün sonrası Ay'ın 7. eve geçişi."
+  },
+  "akrep": {
+   "focus": "Gündelik Düzen",
+   "short": "Yaratıcı heveslerini günlük çalışma düzeninle birleştir.",
+   "text": "Keyif aldığın uğraşlardan aldığın ilhamı şimdi çalışma masana ve pratik alışkanlıklarına taşıyabilirsin. Bütçeni planlarken eğlenceye ayrılan pay ile zorunlu harcamalar arasında bir denge tutturman gerekebilir. Burcundaki Venüs sana albeni ve ikna kabiliyeti verirken, iş arkadaşlarınla yardımlaşmak verimini ikiye katlayacaktır. Sağlığına özen göstermek adına beslenme düzeninde ufak bir iyileştirme yapabilirsin.",
+   "motivation": "Düzenli gayret verimi taçlandırır.",
+   "basis": "Ay'ın 5. evden 6. eve geçmesi ve Uranüs ile sekstili."
+  },
+  "yay": {
+   "focus": "Canlı Hevesler",
+   "short": "Hane içindeki durağanlığı kırıp neşeli anlara alan aç.",
+   "text": "Evin getirdiği sakinliği geride bırakıp içindeki hareketli ve neşeli kıvılcımı uyandırmaya hazırsın. Burcundaki Güneş ile hane alanındaki İlk Dördün karesi, kendi isteklerinle ailenin beklentileri arasında net bir rota çizmeni istiyor. İkilemlerde savrulmak yerine içindeki heyecanı hobilerine ya da sevdiğin bir projeye aktar. Kendine eğlenceli bir uğraş seçerek günün enerjisini hafiflet.",
+   "motivation": "Neşeli yürek cesaretle parlar.",
+   "basis": "1. evindeki Güneş ile 4. evdeki Ay'ın İlk Dördün karesi."
+  },
+  "oglak": {
+   "focus": "Ev Dinlencesi",
+   "short": "Yoğun iletişim trafiğinden sıyrılıp yuvanın huzuruna sığın.",
+   "text": "Kısa mesajların ve hızlı konuşmaların ardından kendi yaşam alanına çekilme vakti geldi. İç dünyanda biriktirdiğin düşünceler ile dışarıya yansıttıkların arasındaki çelişkileri fark edip zihnini toparlamalısın. Akşama doğru evinde yapacağın küçük bir düzenleme ya da aile bireyleriyle kurulacak sıcak temas ruhunu dinlendirecektir. Bir fincan çay eşliğinde sessizce dinlenmeyi kendine çok görme.",
+   "motivation": "Güvenli kökler sükunet sunar.",
+   "basis": "3. evdeki İlk Dördün ardından Ay'ın 4. eve geçişi."
+  },
+  "kova": {
+   "focus": "Fikir Paylaşımı",
+   "short": "Bütçe planlarını tamamlayıp yeni fikirleri seslendirmeye başla.",
+   "text": "Maddi hesapları bir kenara bırakıp aklındaki yeni fikirleri yakın çevrene aktarmak isteyebilirsin. Sosyal çevrenle ilgili harcamalar ile kişisel birikimin arasında doğan gerilimi akılcı bir bütçeyle aşabilirsin. Uranüs ile kurulan destekleyici temas sayesinde yaratıcı projelerini ifade ederken alışılmışın dışında çözümler üretebilirsin. Zihnindeki taslakları yazıya dökerek somutlaştır.",
+   "motivation": "Diri zihin yeni yollar keşfeder.",
+   "basis": "Ay'ın 2. evden 3. eve geçmesi ve 5. evdeki Uranüs ile sekstili."
+  },
+  "balik": {
+   "focus": "Maddi Özgüven",
+   "short": "Duygusal dalgaları geride bırakıp somut güvencelere odaklan.",
+   "text": "Burcundaki yoğun duygusal dalgalanmalar yerini somut güvencelere ve kazanç planlarına bırakıyor. Kariyer hedeflerinle kişisel duruşun arasında gerilim yaratan İlk Dördün, artık kararsız kalmaman gerektiğini hatırlatıyor. Maddi konularda aceleci davranmak yerine sahip olduğun kaynakları sağlamlaştırmayı seçmelisin. Cüzdanını ya da masandaki evrakları düzenlemek iç huzurunu artıracaktır.",
+   "motivation": "Kendi değerine kararlılıkla sarıl.",
+   "basis": "Balık burcundaki İlk Dördün ve Ay'ın Koç'a geçişi."
+  }
+ }
+}

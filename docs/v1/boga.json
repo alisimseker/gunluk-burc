@@ -1,35 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-09T08:48:38+03:00",
+ "updated": "2026-12-10T03:04:33+03:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "focus": "Ortak kazançlar",
-   "short": "Finansal konularda derinleşmek ve bütçe planlarını gözden geçirmek elinde.",
-   "text": "Ortaklaşa yürütülen işlerde veya paylaşılan bütçelerde önemli bir netlik kazanabilirsin. Plüton, kariyer hedeflerin ile finansal kararların arasında köprü kurmanı sağlıyor. İş temponun yarattığı yoğunlukla kişisel hedeflerini birbirine karıştırmadan, sakin bir yaklaşımla ilerlemeyi dene.",
-   "motivation": "Kaynağını akılcı yöntemlerle yönet.",
-   "basis": "Ay'ın Plüton ile altmışlık açısı ve Mars ile yaptığı kare açı.",
-   "sky_events": [
-    "Merkür ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 16°16'",
-    "Ay Yay'da 9°00'",
-    "Merkür Yay'da 3°03'",
-    "Venüs Akrep'te 2°43'",
-    "Mars Başak'ta 4°30'",
-    "Jüpiter Aslan'da 26°59'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°09' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°43'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-09",
    "focus": "Ortak kazançlar",
@@ -236,6 +209,33 @@
     "Uranüs İkizler'de 2°50' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°55'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-17",
+   "focus": "Kişisel Alan",
+   "short": "Sosyal tempoyu geride bırakıp kendi köşende soluklanma vakti.",
+   "text": "Kalabalıkların getirdiği hareketlilik yavaş yavaş yerini dingin bir dinlenme ihtiyacına bırakıyor. Arkadaş çevrenle yürüttüğün planlarda aldığın kararları sindirmek için yalnız kalmaya ihtiyaç duyabilirsin. Uranüs ile kurulan uyumlu akış, zihninde aniden beliren pratik çözümleri fark etmeni kolaylaştırıyor. Akşamı gereksiz bildirimleri kapatıp sakin kalarak değerlendir.",
+   "motivation": "Dinginlikte yenilenen güç filizlenir.",
+   "basis": "11. evdeki İlk Dördün sonrası Ay'ın 12. eve girişi.",
+   "sky_events": [
+    "Bugün İlk Dördün (Balık burcunda) gerçekleşiyor.",
+    "Ay bugün Koç'a geçiyor.",
+    "Güneş ile Ay arasında kare açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 25°25'",
+    "Ay Balık'ta 27°01'",
+    "Merkür Yay'da 16°54'",
+    "Venüs Akrep'te 9°50'",
+    "Mars Başak'ta 7°07'",
+    "Jüpiter Aslan'da 26°59' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°48' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°56'"
    ],
    "moon_phase": "İlk Dördün"
   }

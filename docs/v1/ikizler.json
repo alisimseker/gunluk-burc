@@ -1,35 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-09T08:48:38+03:00",
+ "updated": "2026-12-10T03:04:33+03:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "focus": "İkili ilişkiler",
-   "short": "Kurduğun diyaloglarda açık sözlülük, uzlaşmayı kolaylaştırabilir.",
-   "text": "İş veya özel hayatındaki ortaklıklar, gündeminin merkezinde yer alıyor. Plüton, bakış açını derinleştirerek daha etkili iletişim kurmana yardımcı oluyor. Arkadaş ortamındaki sorumluluklarını hatırla. Bugün, karşındaki kişilerle olan temasta netleşen ifadeler aradığın dengeyi getirebilir.",
-   "motivation": "Samimiyetle kurulan bağlar güçlenir.",
-   "basis": "Merkür'ün Plüton ile altmışlık açısı ve Ay'ın Satürn ile üçgeni.",
-   "sky_events": [
-    "Merkür ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 16°16'",
-    "Ay Yay'da 9°00'",
-    "Merkür Yay'da 3°03'",
-    "Venüs Akrep'te 2°43'",
-    "Mars Başak'ta 4°30'",
-    "Jüpiter Aslan'da 26°59'",
-    "Satürn Koç'ta 7°56' ℞",
-    "Uranüs İkizler'de 3°09' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°43'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-09",
    "focus": "Yeni Anlaşmalar",
@@ -236,6 +209,33 @@
     "Uranüs İkizler'de 2°50' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°55'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-17",
+   "focus": "Sosyal Hedefler",
+   "short": "Kariyer baskısını geride bırakıp dost meclislerine kulak ver.",
+   "text": "İş hayatındaki görünür çabaların ardından dikkatini ekip dayanışmasına ve taze umutlara çeviriyorsun. Güneş ile Ay arasındaki gergin açı hedeflerinle ilişkilerin arasında bir denge kurmanı öğütlüyor. Burcundaki Uranüs'ün desteğiyle özgün fikirlerini paylaşmaktan çekinme; çevren sıra dışı bakışına değer verecektir. Geleceğe dair niyetlerini güvendiğin bir dostunla konuşabilirsin.",
+   "motivation": "Dayanışmayla beslenen umutlar parıldar.",
+   "basis": "Ay'ın 10. evden 11. eve geçişi ve 1. evdeki Uranüs sekstili.",
+   "sky_events": [
+    "Bugün İlk Dördün (Balık burcunda) gerçekleşiyor.",
+    "Ay bugün Koç'a geçiyor.",
+    "Güneş ile Ay arasında kare açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 25°25'",
+    "Ay Balık'ta 27°01'",
+    "Merkür Yay'da 16°54'",
+    "Venüs Akrep'te 9°50'",
+    "Mars Başak'ta 7°07'",
+    "Jüpiter Aslan'da 26°59' ℞",
+    "Satürn Koç'ta 7°57'",
+    "Uranüs İkizler'de 2°48' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°56'"
    ],
    "moon_phase": "İlk Dördün"
   }
