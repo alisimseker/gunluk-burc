@@ -1,34 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-10T12:40:42+03:00",
+ "updated": "2026-12-11T05:35:29+03:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "focus": "Gelecek vizyonu",
-   "short": "Sosyal çevrende yepyeni bir dönem başlıyor.",
-   "text": "On birinci evindeki Yay Yeniayı, umutlarını ve topluluk içindeki hedeflerini yeniden şekillendiriyor. Arkadaş gruplarınla birlikte ortak projelere adım atmak veya geleceğe yönelik planlar yapmak için destekleyici etkiler altındasın. Sosyal hayatına taze bir soluk getirirken ideallerini gözden geçirebilirsin. Paylaşımcı bir duruşla etrafındaki insanlara ilham verebilirsin.",
-   "motivation": "Gelecek hayallerine taze bir yön ver.",
-   "basis": "Ay Yay burcunda, 11. evinde Yeniay fazında.",
-   "sky_events": [
-    "Bugün Yeniay (Yay burcunda) gerçekleşiyor.",
-    "Merkür ile Mars arasında kare açısı bugün tam oluyor.",
-    "Venüs ile Plüton arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 17°17'",
-    "Ay Yay'da 20°59'",
-    "Merkür Yay'da 4°35'",
-    "Venüs Akrep'te 3°27'",
-    "Mars Başak'ta 4°49'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°07' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°44'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-10",
    "focus": "İçsel Alan",
@@ -236,6 +210,28 @@
     "Uranüs İkizler'de 2°48' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°56'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-18",
+   "focus": "Sözlü Netlik",
+   "short": "Düşüncelerini toparlayıp açık ve net şekilde aktarıyorsun.",
+   "text": "Üçüncü evindeki Ay ve Satürn kavuşumu, konuşmalarında ve yazışmalarında lafı dolandırmadan net olmayı teşvik ediyor. Yakın çevrenle veya kardeşlerinle olan ilişkilerinde gerçekçi ve yapıcı sınırlar belirleyebilirsin. Sosyal çevrende dostlarınla yürüttüğün işbirlikleri sana şanslı fırsatlar sunuyor. Bugün zihnini dağıtan gereksiz bilgi akışını kesip önemli bir konuya odaklanabilirsin.",
+   "motivation": "Ölçülü söz tesir yaratır.",
+   "basis": "Ay 3. evinde Satürn ile kavuşuyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Yay'da 26°26'",
+    "Ay Koç'ta 9°59'",
+    "Merkür Yay'da 18°27'",
+    "Venüs Akrep'te 10°41'",
+    "Mars Başak'ta 7°22'",
+    "Jüpiter Aslan'da 26°58' ℞",
+    "Satürn Koç'ta 7°58'",
+    "Uranüs İkizler'de 2°46' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
   }

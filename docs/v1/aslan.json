@@ -1,34 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-10T12:40:42+03:00",
+ "updated": "2026-12-11T05:35:29+03:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "focus": "Yaratıcı adımlar",
-   "short": "İçindeki tutkuyu üretime dönüştür.",
-   "text": "Beşinci evinde parlayan Yay Yeniayı, yaratıcı projelerini ve tutkularını canlandırmak için sahneyi sana bırakıyor. Hobilerine ve kalpten bağlı olduğun konulara daha fazla zaman ayırarak neşeyle dolabilirsin. Günlük koşturmacalar arasında kendini ifade etmenin özgürleştirici yolunu bulabilirsin. Sahip olduğun ilhamı somutlaştırarak projelerini ileriye taşıyabilirsin.",
-   "motivation": "İlhamını cesur adımlarla somutlaştır.",
-   "basis": "Ay Yay burcunda ve 5. evinde seyahat ediyor.",
-   "sky_events": [
-    "Bugün Yeniay (Yay burcunda) gerçekleşiyor.",
-    "Merkür ile Mars arasında kare açısı bugün tam oluyor.",
-    "Venüs ile Plüton arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 17°17'",
-    "Ay Yay'da 20°59'",
-    "Merkür Yay'da 4°35'",
-    "Venüs Akrep'te 3°27'",
-    "Mars Başak'ta 4°49'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°07' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°44'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-10",
    "focus": "Günlük Düzen",
@@ -236,6 +210,28 @@
     "Uranüs İkizler'de 2°48' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°56'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-18",
+   "focus": "Fikir Disiplini",
+   "short": "Ufkunu genişletecek planları ciddiyetle ele alıyorsun.",
+   "text": "Dokuzuncu evinde Ay ile Satürn'ün kavuşması, hayata bakış açını olgunlaştıran ve seni öğrenmeye yönelten bir etki yaratıyor. Eğitimin, hukuki veya resmi süreçlerin varsa bunları sağlam adımlarla ilerletebilirsin. Burcundaki Jüpiter ile Güneş'in kurduğu uyumlu açı, yaşama duyduğun inancı ve coşkunu güçlü kılıyor. Kendine uzun vadeli bir öğrenme rotası çizip ilk adımı atabilirsin.",
+   "motivation": "Derinleşen bilgi güven verir.",
+   "basis": "Ay 9. evinde Satürn ile birleşiyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Yay'da 26°26'",
+    "Ay Koç'ta 9°59'",
+    "Merkür Yay'da 18°27'",
+    "Venüs Akrep'te 10°41'",
+    "Mars Başak'ta 7°22'",
+    "Jüpiter Aslan'da 26°58' ℞",
+    "Satürn Koç'ta 7°58'",
+    "Uranüs İkizler'de 2°46' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
   }

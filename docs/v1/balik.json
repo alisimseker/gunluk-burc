@@ -1,34 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-10T12:40:42+03:00",
+ "updated": "2026-12-11T05:35:29+03:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "focus": "Kariyer hedefleri",
-   "short": "İş hayatında ve toplumsal statünde taze bir sayfa açılıyor.",
-   "text": "Mesleki hayatında ve sorumluluklarında taze bir yönelim dikkat çekiyor. Yay burcundaki Yeniay, kariyerinde yeni bir vizyon belirlemen için güçlü bir başlangıç sunuyor. Ikili ilişkilerindeki dengeyi koruyarak profesyonel adımlarını atabilirsin. Hedeflerine odaklanmak için kararlı ol.",
-   "motivation": "Mesleki yolunu kararlılıkla şekillendir.",
-   "basis": "Ay 10. evinde Yay burcunda Yeniay yapıyor.",
-   "sky_events": [
-    "Bugün Yeniay (Yay burcunda) gerçekleşiyor.",
-    "Merkür ile Mars arasında kare açısı bugün tam oluyor.",
-    "Venüs ile Plüton arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 17°17'",
-    "Ay Yay'da 20°59'",
-    "Merkür Yay'da 4°35'",
-    "Venüs Akrep'te 3°27'",
-    "Mars Başak'ta 4°49'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°07' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°44'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-10",
    "focus": "Sosyal projeler",
@@ -236,6 +210,28 @@
     "Uranüs İkizler'de 2°48' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°56'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-18",
+   "focus": "Maddi İntizam",
+   "short": "Kazançlarını korumak ve sağlamlaştırmak için plan yapıyorsun.",
+   "text": "İkinci evinde yan yana gelen Ay ve Satürn, parasal konularda temkinli ve gerçekçi adımlar atmanı gerektiriyor. Öz değerini başkalarının onayına bağlamak yerine kendi ürettiğin emeğin kıymetini fark edebilirsin. Kariyerinde yakaladığın ivme ve üstlerinin desteği, işlerini büyütmene alan açıyor. Bugün harcamalarını denetimden geçirip gereksiz masrafları elemeyi deneyebilirsin.",
+   "motivation": "Tutumlu bilinç huzuru çoğaltır.",
+   "basis": "Ay 2. evinde Satürn ile kavuşumda.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Yay'da 26°26'",
+    "Ay Koç'ta 9°59'",
+    "Merkür Yay'da 18°27'",
+    "Venüs Akrep'te 10°41'",
+    "Mars Başak'ta 7°22'",
+    "Jüpiter Aslan'da 26°58' ℞",
+    "Satürn Koç'ta 7°58'",
+    "Uranüs İkizler'de 2°46' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
   }

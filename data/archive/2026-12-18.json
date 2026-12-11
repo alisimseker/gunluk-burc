@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-11T05:35:29+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 26°26'",
+   "Ay Koç'ta 9°59'",
+   "Merkür Yay'da 18°27'",
+   "Venüs Akrep'te 10°41'",
+   "Mars Başak'ta 7°22'",
+   "Jüpiter Aslan'da 26°58' ℞",
+   "Satürn Koç'ta 7°58'",
+   "Uranüs İkizler'de 2°46' ℞",
+   "Neptün Koç'ta 1°37'",
+   "Plüton Kova'da 3°58'"
+  ],
+  "events": [],
+  "moon_phase": "İlk Dördün"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Bireysel Sorumluluk",
+   "short": "Hedeflerine sahip çıkarken adımlarını ciddiyetle belirliyorsun.",
+   "text": "Ay'ın birinci evinde Satürn ile bir araya gelişi, kişisel duruşunda olgun ve net bir tavır sergilemeni sağlıyor. Ani heveslerle savrulmak yerine ne istediğini bilerek hareket ediyorsun. Güneş'in Jüpiter ile uyumlu açısı ise genişleyen vizyonunu yaratıcı fikirlerle besliyor. Bugün dış görünüşünde ya da kişisel planlarında gereksiz fazlalıkları ayıklayıp sadeliğe odaklanabilirsin.",
+   "motivation": "Olgun adımlar yolu sağlamlaştırır.",
+   "basis": "Ay 1. evinde Satürn ile kavuşum yapıyor."
+  },
+  "boga": {
+   "focus": "İçsel Muhasebe",
+   "short": "Sessizlikte dinlenmek kafandaki düğümleri tek tek çözebilir.",
+   "text": "On ikinci evinde yan yana gelen Ay ve Satürn, gürültülü ortamlardan biraz uzaklaşıp kendi kabuğuna çekilme ihtiyacını hatırlatıyor. Geçmişten kalan endişeleri zihninde taşımak yerine serbest bırakmayı deneyebilirsin. Ailevi bağların ve içsel güven duygunun sana sunduğu manevi desteği hissetmek kolaylaşıyor. Gün içinde kendine sakin bir mola verip nefes almayı ihmal etme.",
+   "motivation": "Duruldukça iç sesin netleşir.",
+   "basis": "Ay 12. evinde Satürn ile kavuşuyor."
+  },
+  "ikizler": {
+   "focus": "Uzun Vadeli Umutlar",
+   "short": "Geleceğe dair beklentilerini somut temellere dayandırma zamanı.",
+   "text": "On birinci evindeki Ay ve Satürn buluşması, arkadaş çevrenle yürüttüğün işlerde ve gelecek tasarılarında sorumluluk almanı gerektiriyor. Hayallerini havada bırakmak yerine planlı bir taslağa dönüştürmek isteyebilirsin. İkili ilişkilerinde kurduğun açık diyaloglar sana ummadığın kapılar aralayabilir. Bir dostunla ortak bir proje üzerine ciddiyetle konuşup fikirlerini netleştirebilirsin.",
+   "motivation": "Planlı hedefler geleceği kurar.",
+   "basis": "Ay 11. evinde Satürn ile kavuşumda."
+  },
+  "yengec": {
+   "focus": "Kariyer Adımları",
+   "short": "İş hayatında üstlendiğin sorumlulukları ustalıkla yönetiyorsun.",
+   "text": "Onuncu evinde Ay'ın Satürn ile kavuşması, mesleki duruşunda ciddiyeti ve disiplini öne çıkarıyor. Üzerine aldığın görevleri soğukkanlılıkla tamamlarken yetkinliğini çevrene hissettirebilirsin. Günlük iş akışında yakaladığın bereketli ritim, çabalarının somut kazançlara dönüşmesini kolaylaştırıyor. Bugün iş planlarını gözden geçirip öncelik sırasını net bir şekilde belirleyebilirsin.",
+   "motivation": "Sadakatle çalışmak başarıyı olgunlaştırır.",
+   "basis": "Ay 10. evinde Satürn ile kavuşum yapıyor."
+  },
+  "aslan": {
+   "focus": "Fikir Disiplini",
+   "short": "Ufkunu genişletecek planları ciddiyetle ele alıyorsun.",
+   "text": "Dokuzuncu evinde Ay ile Satürn'ün kavuşması, hayata bakış açını olgunlaştıran ve seni öğrenmeye yönelten bir etki yaratıyor. Eğitimin, hukuki veya resmi süreçlerin varsa bunları sağlam adımlarla ilerletebilirsin. Burcundaki Jüpiter ile Güneş'in kurduğu uyumlu açı, yaşama duyduğun inancı ve coşkunu güçlü kılıyor. Kendine uzun vadeli bir öğrenme rotası çizip ilk adımı atabilirsin.",
+   "motivation": "Derinleşen bilgi güven verir.",
+   "basis": "Ay 9. evinde Satürn ile birleşiyor."
+  },
+  "basak": {
+   "focus": "Finansal Ciddiyet",
+   "short": "Paylaşılan kaynakları ve borçları düzenleme vakti.",
+   "text": "Sekizinci evindeki Ay ve Satürn kavuşumu, ortak bütçeler veya mali sorumluluklar konusunda gerçekçi davranmanı öğütlüyor. Gözden kaçmış bir ödemeyi yapılandırmak ya da ortak paylaşımları netleştirmek kafanı rahatlatır. Kendi iç dünyanda bulduğun huzur, ailevi meselelerde güvenli bir zemin oluşturuyor. Gereksiz harcamaları kısıp kaynaklarını sağlama alacak bir plan hazırlayabilirsin.",
+   "motivation": "Tedbirli tutum güvenliği besler.",
+   "basis": "Ay 8. evinde Satürn ile kavuşuyor."
+  },
+  "terazi": {
+   "focus": "Karşılıklı Taahhütler",
+   "short": "Birlikteliklerinde net kurallar ve dürüstlük arıyorsun.",
+   "text": "Yedinci evinde kavuşan Ay ve Satürn, ikili ilişkilerde sınırları ve verilen sözleri gündeme getiriyor. Karşındaki kişiyle açık ve mesafeli bir dürüstlük içinde konuşmak bağları daha sağlam hale getirebilir. İletişim trafiğindeki akıcılık sayesinde sosyal çevrenle ortak projeleri rahatça konuşabilirsin. Bir ortaklığın ya da ilişkinin temellerini sağlamlaştırmak için somut kararlar alabilirsin.",
+   "motivation": "Net sınırlar bağı korur.",
+   "basis": "Ay 7. evinde Satürn ile kavuşum halinde."
+  },
+  "akrep": {
+   "focus": "Çalışma Disiplini",
+   "short": "Günlük işlerini aksatmadan rayına oturtuyorsun.",
+   "text": "Altıncı evinde gerçekleşen Ay ve Satürn kavuşumu, günlük rutinlerinde ve çalışma ortamında titiz bir intizam kurmanı sağlıyor. Bedeninin ihtiyaçlarına kulak verip beslenme veya uyku alışkanlıklarına özen gösterebilirsin. Kariyerinde maddi kazanımlarını destekleyen güçlü fırsatlar kendini belli ediyor. Masandaki işleri listeleyip adım adım tamamlayarak günün yükünü hafifletebilirsin.",
+   "motivation": "İntizamlı emek huzur getirir.",
+   "basis": "Ay 6. evinde Satürn ile kavuşuyor."
+  },
+  "yay": {
+   "focus": "Odaklı İlham",
+   "short": "Yaratıcılığını somut bir projeye dönüştürüyorsun.",
+   "text": "Beşinci evinde bir araya gelen Ay ve Satürn, keyif aldığın hobilerini ve sanatsal fikirlerini ciddiyetle ele almanı sağlıyor. Heveslerini dağınık bırakmak yerine somut bir esere veya kalıcı bir uğraşa dönüştürebilirsin. Burcundaki Güneş'in Jüpiter ile yaptığı üçgen açı, kendine olan inancını ve vizyonunu doruğa çıkarıyor. Sevdiğin bir üretim alanına bugün belirli bir çalışma takvimi çıkarabilirsin.",
+   "motivation": "Sabırlı heves başarı üretir.",
+   "basis": "Ay 5. evinde Satürn ile kavuşumda."
+  },
+  "oglak": {
+   "focus": "Hane Düzenlemesi",
+   "short": "Yaşam alanını ve ailevi sorumlulukları ciddiyetle ele alıyorsun.",
+   "text": "Dördüncü evinde Ay ile Satürn'ün kavuşması, ev ve aile konularında sağlam adımlar atma ihtiyacını belirginleştiriyor. Yaşam alanında yapılması gereken tadilat veya düzenlemeleri ertelemeden çözüme kavuşturabilirsin. İç dünyanda biriktirdiğin sezgisel güç, ortak kaynakları doğru yönetmende sana rehberlik ediyor. Ailenle birlikte geleceğe yönelik kuralları belirleyip evinde huzurlu bir düzen kurabilirsin.",
+   "motivation": "Sağlam yuva ruha kalkandır.",
+   "basis": "Ay 4. evinde Satürn ile kavuşum yapıyor."
+  },
+  "kova": {
+   "focus": "Sözlü Netlik",
+   "short": "Düşüncelerini toparlayıp açık ve net şekilde aktarıyorsun.",
+   "text": "Üçüncü evindeki Ay ve Satürn kavuşumu, konuşmalarında ve yazışmalarında lafı dolandırmadan net olmayı teşvik ediyor. Yakın çevrenle veya kardeşlerinle olan ilişkilerinde gerçekçi ve yapıcı sınırlar belirleyebilirsin. Sosyal çevrende dostlarınla yürüttüğün işbirlikleri sana şanslı fırsatlar sunuyor. Bugün zihnini dağıtan gereksiz bilgi akışını kesip önemli bir konuya odaklanabilirsin.",
+   "motivation": "Ölçülü söz tesir yaratır.",
+   "basis": "Ay 3. evinde Satürn ile kavuşuyor."
+  },
+  "balik": {
+   "focus": "Maddi İntizam",
+   "short": "Kazançlarını korumak ve sağlamlaştırmak için plan yapıyorsun.",
+   "text": "İkinci evinde yan yana gelen Ay ve Satürn, parasal konularda temkinli ve gerçekçi adımlar atmanı gerektiriyor. Öz değerini başkalarının onayına bağlamak yerine kendi ürettiğin emeğin kıymetini fark edebilirsin. Kariyerinde yakaladığın ivme ve üstlerinin desteği, işlerini büyütmene alan açıyor. Bugün harcamalarını denetimden geçirip gereksiz masrafları elemeyi deneyebilirsin.",
+   "motivation": "Tutumlu bilinç huzuru çoğaltır.",
+   "basis": "Ay 2. evinde Satürn ile kavuşumda."
+  }
+ }
+}

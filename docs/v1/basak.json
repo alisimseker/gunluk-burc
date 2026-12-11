@@ -1,34 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-10T12:40:42+03:00",
+ "updated": "2026-12-11T05:35:29+03:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "focus": "Yuva huzuru",
-   "short": "Ev ve aile hayatında taze bir düzen kurma zamanı.",
-   "text": "Yaşam alanını ve ailevi ilişkilerini yeniden yapılandırmak adına güzel bir fırsat yakalıyorsun. Yay burcundaki Yeniay, iç huzurunu tazeleyecek kararlar almana öncülük ediyor. Kendi isteklerinle ev içindeki sorumlulukları dengede tutmak önemli olacak. Sakin ve kararlı adımlarla ilerle.",
-   "motivation": "Köklerini sevgiyle ve dengeyle besle.",
-   "basis": "Ay Yay burcunda, 4. evinde Yeniay var.",
-   "sky_events": [
-    "Bugün Yeniay (Yay burcunda) gerçekleşiyor.",
-    "Merkür ile Mars arasında kare açısı bugün tam oluyor.",
-    "Venüs ile Plüton arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 17°17'",
-    "Ay Yay'da 20°59'",
-    "Merkür Yay'da 4°35'",
-    "Venüs Akrep'te 3°27'",
-    "Mars Başak'ta 4°49'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°07' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°44'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-10",
    "focus": "Yaratıcı Alanlar",
@@ -236,6 +210,28 @@
     "Uranüs İkizler'de 2°48' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°56'"
+   ],
+   "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-18",
+   "focus": "Finansal Ciddiyet",
+   "short": "Paylaşılan kaynakları ve borçları düzenleme vakti.",
+   "text": "Sekizinci evindeki Ay ve Satürn kavuşumu, ortak bütçeler veya mali sorumluluklar konusunda gerçekçi davranmanı öğütlüyor. Gözden kaçmış bir ödemeyi yapılandırmak ya da ortak paylaşımları netleştirmek kafanı rahatlatır. Kendi iç dünyanda bulduğun huzur, ailevi meselelerde güvenli bir zemin oluşturuyor. Gereksiz harcamaları kısıp kaynaklarını sağlama alacak bir plan hazırlayabilirsin.",
+   "motivation": "Tedbirli tutum güvenliği besler.",
+   "basis": "Ay 8. evinde Satürn ile kavuşuyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Yay'da 26°26'",
+    "Ay Koç'ta 9°59'",
+    "Merkür Yay'da 18°27'",
+    "Venüs Akrep'te 10°41'",
+    "Mars Başak'ta 7°22'",
+    "Jüpiter Aslan'da 26°58' ℞",
+    "Satürn Koç'ta 7°58'",
+    "Uranüs İkizler'de 2°46' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
   }
