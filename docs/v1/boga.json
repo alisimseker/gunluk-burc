@@ -1,37 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-11T13:55:04+03:00",
+ "updated": "2026-12-12T05:27:45+03:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "focus": "Ufuk Çizgisi",
-   "short": "Ay'ın Oğlak burcuna geçişiyle yeni ufuklara bakıyorsun.",
-   "text": "Zihinsel olarak genişleme arzusu duyduğun bir döneme giriyorsun. Ay'ın Oğlak burcuna ilerlemesi, uzak hedeflerini daha gerçekçi bir süzgeçten geçirmeni sağlıyor. Başak burcundaki Mars'ın destekleyici enerjisi, yaratıcı uğraşlarında verimliliğini artırırken seni motive ediyor. Venüs'ün kurduğu sekstil açı sayesinde sosyal ilişkilerinde tatlı ve huzurlu bir akış yakalayabilirsin. Uzun vadeli planlarını kağıda dökerek somutlaştır.",
-   "motivation": "Uzak hedeflere sağlam adımlarla yaklaş.",
-   "basis": "Ay Oğlak burcunda ilerliyor ve Mars ile üçgen açı oluşturuyor.",
-   "sky_events": [
-    "Ay bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 18°18'",
-    "Ay Oğlak'ta 2°53'",
-    "Merkür Yay'da 6°06'",
-    "Venüs Akrep'te 4°11'",
-    "Mars Başak'ta 5°08'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°04' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°46'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-11",
    "focus": "Ortak Denge",
@@ -234,6 +205,34 @@
     "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-19",
+   "focus": "Beden ve Canlanma",
+   "short": "Burcuna adım atan Ay, yorgunlukları silip enerjini tazeliyor.",
+   "text": "Günün ilk saatlerinde hissettiğin ağırlık, Ay'ın kendi burcuna ayak basmasıyla yerini ferah bir canlılığa bırakıyor. Fiziksel ihtiyaçlarına kulak verip bedenini dinlendirirken, kişisel hedeflerine dair hevesin uyanıyor. Sekizinci evdeki Güneş ile dördüncü evdeki Jüpiter arasındaki üçgen bağlantı, ailevi meselelerde çözülmez sanılan maddi ayrıntıları rahatlatabilir. Kendine zaman ayırıp ritmini bulduğun anda işler kendiliğinden rayına oturacaktır.",
+   "motivation": "Taze adımlarla benliğini ödüllendir.",
+   "basis": "Ay'ın gün içinde Koç'tan burcuna geçiş yapması.",
+   "sky_events": [
+    "Ay bugün Boğa'ya geçiyor.",
+    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 27°27'",
+    "Ay Koç'ta 23°23'",
+    "Merkür Yay'da 20°00'",
+    "Venüs Akrep'te 11°34'",
+    "Mars Başak'ta 7°36'",
+    "Jüpiter Aslan'da 26°57' ℞",
+    "Satürn Koç'ta 7°59'",
+    "Uranüs İkizler'de 2°43' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
   }
  ]
 }

@@ -1,37 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-11T13:55:04+03:00",
+ "updated": "2026-12-12T05:27:45+03:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "focus": "Günlük Düzen",
-   "short": "Oğlak burcuna geçen Ay tempoluları artırıyor.",
-   "text": "Çalışma hayatın ve günlük rutininle ilgili konular bugün odak noktanı oluşturuyor. Ay'ın Oğlak burcuna geçişi, işleri yoluna koymak ve düzen sağlamak adına sana disiplin veriyor. Mars'ın kazanç alanındaki üçgen açısı, maddi konularda atacağın adımlara pratik bir ivme kazandırıyor. Venüs'ün hane içi uyumu destekleyen açısı ise iç huzurunu tazelemene yardımcı oluyor. Günlük iş listeni yaparak zihnini sadeleştir.",
-   "motivation": "Üretken enerjini pratik çözümlerle buluştur.",
-   "basis": "Ay Oğlak burcuna geçiyor; Mars ile üçgen, Venüs ile sekstil açıda.",
-   "sky_events": [
-    "Ay bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 18°18'",
-    "Ay Oğlak'ta 2°53'",
-    "Merkür Yay'da 6°06'",
-    "Venüs Akrep'te 4°11'",
-    "Mars Başak'ta 5°08'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°04' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°46'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-11",
    "focus": "Yaratıcı Disiplin",
@@ -234,6 +205,34 @@
     "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-19",
+   "focus": "Yaratıcı Girişimler",
+   "short": "Kişisel projelerinde özgün fikirlerini öne çıkarıp takdir toplayabilirsin.",
+   "text": "Burcunda geri hareketteki Jüpiter ile beşinci evindeki Güneş arasındaki uyumlu açı, kişisel yeteneklerini cesurca sahneye koyman için harika bir zemin hazırlıyor. Uzun süredir üzerinde düşündüğün sanatsal bir uğraşı ya da yaratıcı bir fikri bugün somutlaştırmaya başlayabilirsin. İçindeki heyecanı saklamak yerine projelerine yansıtman, etrafındakilerin de dikkatini çekecektir. Kendi tarzına sadık kalıp adımlarını içtenlikle at.",
+   "motivation": "İçindeki coşku rotanı aydınlatsın.",
+   "basis": "Güneş ile burcundaki Jüpiter arasındaki üçgen açı kesinleşiyor.",
+   "sky_events": [
+    "Ay bugün Boğa'ya geçiyor.",
+    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 27°27'",
+    "Ay Koç'ta 23°23'",
+    "Merkür Yay'da 20°00'",
+    "Venüs Akrep'te 11°34'",
+    "Mars Başak'ta 7°36'",
+    "Jüpiter Aslan'da 26°57' ℞",
+    "Satürn Koç'ta 7°59'",
+    "Uranüs İkizler'de 2°43' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
   }
  ]
 }

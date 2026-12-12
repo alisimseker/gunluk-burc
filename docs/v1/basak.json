@@ -1,37 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-11T13:55:04+03:00",
+ "updated": "2026-12-12T05:27:45+03:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "focus": "Yaratıcı Alanlar",
-   "short": "Ay'ın Oğlak burcuna geçişiyle keyiflere zaman ayırıyorsun.",
-   "text": "Kendi burcundaki Mars'ın enerjisiyle dolup taşarken, Ay'ın Oğlak burcuna geçişi yaratıcı projelerine odaklanmanı sağlıyor. Kendini ortaya koymak ve yeteneklerini sergilemek adına oldukça verimli bir zaman dilimindesin. Venüs'ün iletişim alanındaki olumlu açısı, yakın çevrenle olan diyaloglarında tatlı bir ton yakalamanı destekliyor. Üzerinde çalıştığın hobilerini veya kişisel projelerini ilerletmek için bu enerjiyi kullan.",
-   "motivation": "Yaratıcı tutkularını cesaretle hayata geçir.",
-   "basis": "Ay Oğlak burcuna geçiyor; burcundaki Mars ile üçgen açı yapıyor.",
-   "sky_events": [
-    "Ay bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 18°18'",
-    "Ay Oğlak'ta 2°53'",
-    "Merkür Yay'da 6°06'",
-    "Venüs Akrep'te 4°11'",
-    "Mars Başak'ta 5°08'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°04' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°46'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-11",
    "focus": "Kişisel Eylem",
@@ -234,6 +205,34 @@
     "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-19",
+   "focus": "Huzurlu Temeller",
+   "short": "Yaşam alanındaki sıcaklık zihnini dinlendirmene yardım ediyor.",
+   "text": "Ev ortamında aradığın dinginliği bulabileceğin, içsel olarak toparlanmaya elverişli bir gündesin. Dördüncü evindeki Güneş'in getirdiği aydınlık, geçmişten gelen kaygıları geride bırakmanı kolaylaştırıyor. Burcundaki Mars sana eyleme geçme gücü verirken, sakin bir ortamda plan yapmak verimini katlar. Kendi özel sığınağında küçük düzenlemeler yapmak iyi gelecektir.",
+   "motivation": "Sakin kökler sağlam kararlar doğurur.",
+   "basis": "Dördüncü evindeki Güneş ile on ikinci evindeki Jüpiter arasında üçgen açı oluşuyor.",
+   "sky_events": [
+    "Ay bugün Boğa'ya geçiyor.",
+    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 27°27'",
+    "Ay Koç'ta 23°23'",
+    "Merkür Yay'da 20°00'",
+    "Venüs Akrep'te 11°34'",
+    "Mars Başak'ta 7°36'",
+    "Jüpiter Aslan'da 26°57' ℞",
+    "Satürn Koç'ta 7°59'",
+    "Uranüs İkizler'de 2°43' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
   }
  ]
 }

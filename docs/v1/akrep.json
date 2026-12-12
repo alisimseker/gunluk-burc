@@ -1,37 +1,8 @@
 {
  "sign": "akrep",
  "name": "Akrep",
- "updated": "2026-12-11T13:55:04+03:00",
+ "updated": "2026-12-12T05:27:45+03:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "focus": "İletişim ve Akış",
-   "short": "Ay'ın Oğlak burcuna geçişi zihnini netleştiriyor.",
-   "text": "Yakın çevrenle olan diyalogların ve bilgi alışverişin bugün hız kazanıyor. Ay'ın Oğlak burcuna ilerlemesi, fikirlerini ifade ederken daha somut ve mantıklı argümanlar sunmanı sağlıyor. Kendi burcunda parlayan Venüs, kişisel cazibeni artırırken sosyal çevrende de hoş bir rüzgar estiriyor. Mars'ın grup aktivitelerindeki destekleyici konumu, ortak hedefler için başlattığın projelere ivme kazandırıyor. Planlarını net bir dille çevrendekilere aktar.",
-   "motivation": "Düşüncelerini net adımlarla somutlaştır.",
-   "basis": "Ay Oğlak burcuna geçiyor; burcundaki Venüs ile altmışlık açı yapıyor.",
-   "sky_events": [
-    "Ay bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 18°18'",
-    "Ay Oğlak'ta 2°53'",
-    "Merkür Yay'da 6°06'",
-    "Venüs Akrep'te 4°11'",
-    "Mars Başak'ta 5°08'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°04' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°46'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-11",
    "focus": "Bireysel İfade",
@@ -234,6 +205,34 @@
     "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-19",
+   "focus": "Maddi Beceriler",
+   "short": "Emeğinin değerini bilerek geleceğe yönelik sağlam adımlar at.",
+   "text": "İkinci evindeki Güneş ile kariyer evindeki Jüpiter arasındaki üçgen açı, mesleki duruşunu ve kazançlarını destekliyor. Burcunda konaklayan Venüs sana çekici bir duruş verirken, üstlendiğin görevlerdeki başarın takdir toplayabilir. Bütçeni gözden geçirmek ve yeteneklerini değerlendirmek adına bereketli bir gündesin. Sakinliğini koruyarak hedeflerine sadık kal.",
+   "motivation": "Öz değerine sahip çıkmak kazandırır.",
+   "basis": "İkinci evindeki Güneş ile onuncu evindeki Jüpiter üçgen açı yapıyor.",
+   "sky_events": [
+    "Ay bugün Boğa'ya geçiyor.",
+    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 27°27'",
+    "Ay Koç'ta 23°23'",
+    "Merkür Yay'da 20°00'",
+    "Venüs Akrep'te 11°34'",
+    "Mars Başak'ta 7°36'",
+    "Jüpiter Aslan'da 26°57' ℞",
+    "Satürn Koç'ta 7°59'",
+    "Uranüs İkizler'de 2°43' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
   }
  ]
 }

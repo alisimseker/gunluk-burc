@@ -1,37 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-11T13:55:04+03:00",
+ "updated": "2026-12-12T05:27:45+03:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "focus": "Ortak Kaynaklar",
-   "short": "Oğlak burcuna geçen Ay ile bütçe konuları öne çıkıyor.",
-   "text": "Finansal paylaşımlar ve ortaklaşa yürütülen işler bugün gündeminin üst sıralarında yer alıyor. Ay'ın Oğlak burcundaki seyahati, maddiyata dair daha ciddi ve planlı bir tutum takınmanı istiyor. Mars'ın ev alanındaki konumuyla desteklenen üçgen açı, hane içinde yapılması gereken düzenlemeleri hızlandırıyor. Venüs'ün kurduğu uyumlu köprü, çalışma ortamında dengeli bir iletişim kurmanı kolaylaştırıyor. Hesap cetvelini gözden geçirip gereksiz harcamaları ayıkla.",
-   "motivation": "Maddi dengeni akılcı yöntemlerle koru.",
-   "basis": "Ay Oğlak burcuna geçiyor; Mars ile üçgen, Venüs ile sekstil açı kuruyor.",
-   "sky_events": [
-    "Ay bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 18°18'",
-    "Ay Oğlak'ta 2°53'",
-    "Merkür Yay'da 6°06'",
-    "Venüs Akrep'te 4°11'",
-    "Mars Başak'ta 5°08'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°04' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°46'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-11",
    "focus": "Yapıcı Sözleşmeler",
@@ -234,6 +205,34 @@
     "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-19",
+   "focus": "Uyumlu Birliktelik",
+   "short": "Karşılıklı konuşmalar ilişkilerinde taze kapılar aralayabilir.",
+   "text": "İkili ilişkilerinde anlayışın ve neşenin hakim olduğu bir hava var. Yedinci evindeki Güneş ile üçüncü evindeki Jüpiter arasındaki uyum, ortaklaşa yürütülen işlerde uzlaşmayı çok daha zahmetsiz kılıyor. Partnerinle veya yakın bir dostunla uzun vadeli planlar üzerine konuşabilirsin. Dinlemeye ve fikir alışverişine açık kalmak bağlarını kuvvetlendirir.",
+   "motivation": "Paylaştıkça büyüyen anlayış güç kazandırır.",
+   "basis": "Yedinci evindeki Güneş ile üçüncü evindeki Jüpiter arasındaki üçgen açı kesinleşiyor.",
+   "sky_events": [
+    "Ay bugün Boğa'ya geçiyor.",
+    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 27°27'",
+    "Ay Koç'ta 23°23'",
+    "Merkür Yay'da 20°00'",
+    "Venüs Akrep'te 11°34'",
+    "Mars Başak'ta 7°36'",
+    "Jüpiter Aslan'da 26°57' ℞",
+    "Satürn Koç'ta 7°59'",
+    "Uranüs İkizler'de 2°43' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
   }
  ]
 }

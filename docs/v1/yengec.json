@@ -1,37 +1,8 @@
 {
  "sign": "yengec",
  "name": "Yengeç",
- "updated": "2026-12-11T13:55:04+03:00",
+ "updated": "2026-12-12T05:27:45+03:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "focus": "İkili İlişkiler",
-   "short": "Ay'ın Oğlak burcuna geçişi ortaklıkları aydınlatıyor.",
-   "text": "Karşılıklı ilişkilerde sorumlulukların ve ortak kararların önem kazandığı bir sürece adım atıyorsun. Ay'ın Oğlak burcuna geçişi, bağ kurduğun kişilerle olan dinamiklerini daha rasyonel ele almanı sağlıyor. Başak burcundaki Mars'ın iletişim evinden verdiği destek, sözlü ifadelerinde net ve ikna edici olmanı destekliyor. Venüs ile gerçekleşen altmışlık açı, keyifli paylaşımlar için hoş bir alan yaratıyor. İlişkilerindeki beklentileri açıkça masaya yatır.",
-   "motivation": "Bağlarını sağduyu ve şefkatle besle.",
-   "basis": "Ay Oğlak burcunda, Venüs ile altmışlık ve Mars ile üçgen açı yapmaktadır.",
-   "sky_events": [
-    "Ay bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 18°18'",
-    "Ay Oğlak'ta 2°53'",
-    "Merkür Yay'da 6°06'",
-    "Venüs Akrep'te 4°11'",
-    "Mars Başak'ta 5°08'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°04' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°46'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-11",
    "focus": "Görev Ve Sorumluluk",
@@ -234,6 +205,34 @@
     "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-19",
+   "focus": "Günlük Canlılık",
+   "short": "Rutin işlerini hallederken üretkenliğin getirdiği hafifliği tat.",
+   "text": "Günlük çalışma temponda karşına çıkan küçük kolaylıklar işlerini toparlamanı sağlıyor. Altıncı evindeki Güneş'in ikinci evdeki Jüpiter ile oluşturduğu temas, emeklerinin maddi veya manevi karşılığını hissettirebilir. Masandaki pürüzleri temizlemek için zihnini odaklaman yeterli. Sağlığına ve bedeninin ihtiyaçlarına kulak vererek dinlenme aralıkları yarat.",
+   "motivation": "Verimli emek iç huzurunu büyütür.",
+   "basis": "Altıncı evindeki Güneş ile ikinci evindeki Jüpiter arasındaki üçgen açı etkin.",
+   "sky_events": [
+    "Ay bugün Boğa'ya geçiyor.",
+    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 27°27'",
+    "Ay Koç'ta 23°23'",
+    "Merkür Yay'da 20°00'",
+    "Venüs Akrep'te 11°34'",
+    "Mars Başak'ta 7°36'",
+    "Jüpiter Aslan'da 26°57' ℞",
+    "Satürn Koç'ta 7°59'",
+    "Uranüs İkizler'de 2°43' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
   }
  ]
 }

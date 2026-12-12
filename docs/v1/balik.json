@@ -1,37 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-11T13:55:04+03:00",
+ "updated": "2026-12-12T05:27:45+03:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "focus": "Sosyal projeler",
-   "short": "Grup çalışmalarıyla ortak hedeflere odaklan.",
-   "text": "Ay'ın Oğlak burcuna geçişiyle birlikte sosyal çevren ve ortak hedeflerin ön plana çıkıyor. Venüs'ün kurduğu altmışlık açı uzaklardan gelecek güzel haberleri müjdelerken, Mars ile yapılan üçgen ikili ilişkilerde iş birliğini güçlendiriyor. Neptün ve Satürn'ün maddi konulardaki kare açıları bütçeni gözden geçirmeni gerektirebilir. Arkadaş gruplarınla ortak projeler geliştirerek verimli bir gün geçirebilirsin.",
-   "motivation": "Grup gücüyle yeni ufuklara açıl",
-   "basis": "Ay 11. evine geçerken Venüs ile altmışlık, Satürn ile kare açı yapıyor.",
-   "sky_events": [
-    "Ay bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 18°18'",
-    "Ay Oğlak'ta 2°53'",
-    "Merkür Yay'da 6°06'",
-    "Venüs Akrep'te 4°11'",
-    "Mars Başak'ta 5°08'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°04' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°46'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-11",
    "focus": "Kariyer Planı",
@@ -234,6 +205,34 @@
     "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-19",
+   "focus": "Görünür Başarı",
+   "short": "Mesleki gayretlerinin karşılık bulduğu verimli bir akıştasın.",
+   "text": "Onuncu evindeki Güneş ile günlük emeklerini simgeleyen Jüpiter arasındaki uyum, kariyerinde saygınlık kazanmanı kolaylaştırıyor. Üstlendiğin sorumlulukları neşeyle yerine getirebilir, amirlerinden veya iş çevrenden destek görebilirsin. Detaylara gösterdiğin özen görünür hale geliyor. İsteklerini somutlaştıracak küçük ama etkili bir adım atmaktan çekinme.",
+   "motivation": "Kararlı emek itibarını sağlamlaştırır.",
+   "basis": "Onuncu evindeki Güneş ile altıncı evindeki Jüpiter arasında üçgen açı gerçekleşiyor.",
+   "sky_events": [
+    "Ay bugün Boğa'ya geçiyor.",
+    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 27°27'",
+    "Ay Koç'ta 23°23'",
+    "Merkür Yay'da 20°00'",
+    "Venüs Akrep'te 11°34'",
+    "Mars Başak'ta 7°36'",
+    "Jüpiter Aslan'da 26°57' ℞",
+    "Satürn Koç'ta 7°59'",
+    "Uranüs İkizler'de 2°43' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
   }
  ]
 }

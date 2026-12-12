@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-12T05:27:45+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 27°27'",
+   "Ay Koç'ta 23°23'",
+   "Merkür Yay'da 20°00'",
+   "Venüs Akrep'te 11°34'",
+   "Mars Başak'ta 7°36'",
+   "Jüpiter Aslan'da 26°57' ℞",
+   "Satürn Koç'ta 7°59'",
+   "Uranüs İkizler'de 2°43' ℞",
+   "Neptün Koç'ta 1°37'",
+   "Plüton Kova'da 3°59'"
+  ],
+  "events": [
+   "Ay bugün Boğa'ya geçiyor.",
+   "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+   "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Büyüyen Ay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Coşkulu Ufuklar",
+   "short": "Zihnindeki parlak düşünceleri cesur bir tavırla paylaşabilirsin.",
+   "text": "Kişisel heveslerinle dünya görüşünün birbirini beslediği akıcı bir gündesin. Dokuzuncu evdeki Güneş ve Merkür ile kurduğun uyum, yeni bilgiler edinme ve seyahat planları yapma isteğini artırıyor. Yaratıcı projelerine zaman ayırmak ruhuna canlılık katabilir. İçinden taşan hevesi somut bir tasarıya dönüştürmek için bugünün rahat akışından faydalan.",
+   "motivation": "İçindeki hevesi cesaretle dışarı yansıt.",
+   "basis": "Ay birinci evinde ilerlerken dokuzuncu evdeki Güneş ve Merkür ile üçgen açı kuruyor."
+  },
+  "boga": {
+   "focus": "Beden ve Canlanma",
+   "short": "Burcuna adım atan Ay, yorgunlukları silip enerjini tazeliyor.",
+   "text": "Günün ilk saatlerinde hissettiğin ağırlık, Ay'ın kendi burcuna ayak basmasıyla yerini ferah bir canlılığa bırakıyor. Fiziksel ihtiyaçlarına kulak verip bedenini dinlendirirken, kişisel hedeflerine dair hevesin uyanıyor. Sekizinci evdeki Güneş ile dördüncü evdeki Jüpiter arasındaki üçgen bağlantı, ailevi meselelerde çözülmez sanılan maddi ayrıntıları rahatlatabilir. Kendine zaman ayırıp ritmini bulduğun anda işler kendiliğinden rayına oturacaktır.",
+   "motivation": "Taze adımlarla benliğini ödüllendir.",
+   "basis": "Ay'ın gün içinde Koç'tan burcuna geçiş yapması."
+  },
+  "ikizler": {
+   "focus": "Uyumlu Birliktelik",
+   "short": "Karşılıklı konuşmalar ilişkilerinde taze kapılar aralayabilir.",
+   "text": "İkili ilişkilerinde anlayışın ve neşenin hakim olduğu bir hava var. Yedinci evindeki Güneş ile üçüncü evindeki Jüpiter arasındaki uyum, ortaklaşa yürütülen işlerde uzlaşmayı çok daha zahmetsiz kılıyor. Partnerinle veya yakın bir dostunla uzun vadeli planlar üzerine konuşabilirsin. Dinlemeye ve fikir alışverişine açık kalmak bağlarını kuvvetlendirir.",
+   "motivation": "Paylaştıkça büyüyen anlayış güç kazandırır.",
+   "basis": "Yedinci evindeki Güneş ile üçüncü evindeki Jüpiter arasındaki üçgen açı kesinleşiyor."
+  },
+  "yengec": {
+   "focus": "Günlük Canlılık",
+   "short": "Rutin işlerini hallederken üretkenliğin getirdiği hafifliği tat.",
+   "text": "Günlük çalışma temponda karşına çıkan küçük kolaylıklar işlerini toparlamanı sağlıyor. Altıncı evindeki Güneş'in ikinci evdeki Jüpiter ile oluşturduğu temas, emeklerinin maddi veya manevi karşılığını hissettirebilir. Masandaki pürüzleri temizlemek için zihnini odaklaman yeterli. Sağlığına ve bedeninin ihtiyaçlarına kulak vererek dinlenme aralıkları yarat.",
+   "motivation": "Verimli emek iç huzurunu büyütür.",
+   "basis": "Altıncı evindeki Güneş ile ikinci evindeki Jüpiter arasındaki üçgen açı etkin."
+  },
+  "aslan": {
+   "focus": "Yaratıcı Girişimler",
+   "short": "Kişisel projelerinde özgün fikirlerini öne çıkarıp takdir toplayabilirsin.",
+   "text": "Burcunda geri hareketteki Jüpiter ile beşinci evindeki Güneş arasındaki uyumlu açı, kişisel yeteneklerini cesurca sahneye koyman için harika bir zemin hazırlıyor. Uzun süredir üzerinde düşündüğün sanatsal bir uğraşı ya da yaratıcı bir fikri bugün somutlaştırmaya başlayabilirsin. İçindeki heyecanı saklamak yerine projelerine yansıtman, etrafındakilerin de dikkatini çekecektir. Kendi tarzına sadık kalıp adımlarını içtenlikle at.",
+   "motivation": "İçindeki coşku rotanı aydınlatsın.",
+   "basis": "Güneş ile burcundaki Jüpiter arasındaki üçgen açı kesinleşiyor."
+  },
+  "basak": {
+   "focus": "Huzurlu Temeller",
+   "short": "Yaşam alanındaki sıcaklık zihnini dinlendirmene yardım ediyor.",
+   "text": "Ev ortamında aradığın dinginliği bulabileceğin, içsel olarak toparlanmaya elverişli bir gündesin. Dördüncü evindeki Güneş'in getirdiği aydınlık, geçmişten gelen kaygıları geride bırakmanı kolaylaştırıyor. Burcundaki Mars sana eyleme geçme gücü verirken, sakin bir ortamda plan yapmak verimini katlar. Kendi özel sığınağında küçük düzenlemeler yapmak iyi gelecektir.",
+   "motivation": "Sakin kökler sağlam kararlar doğurur.",
+   "basis": "Dördüncü evindeki Güneş ile on ikinci evindeki Jüpiter arasında üçgen açı oluşuyor."
+  },
+  "terazi": {
+   "focus": "Akıcı İletişim",
+   "short": "Yakın çevrenle kuracağın sıcak diyaloglar gününü neşelendirir.",
+   "text": "Fikirlerini paylaşırken bulduğun doğal samimiyet, çevrendeki insanlarla bağlarını güçlendiriyor. Üçüncü evindeki Güneş'in sosyal alandaki Jüpiter ile üçgeni, dost meclislerinde seni neşeli bir odak haline getirebilir. Kısa bir yolculuk yapmak veya merak ettiğin bir konuyu araştırmak sana iyi gelecektir. Merakını canlı tutarak yeni haberlere kulak kabart.",
+   "motivation": "Paylaşılan zarafet dostlukları pekiştirir.",
+   "basis": "Üçüncü evindeki Güneş ile on birinci evindeki Jüpiter arasındaki üçgen açı devrede."
+  },
+  "akrep": {
+   "focus": "Maddi Beceriler",
+   "short": "Emeğinin değerini bilerek geleceğe yönelik sağlam adımlar at.",
+   "text": "İkinci evindeki Güneş ile kariyer evindeki Jüpiter arasındaki üçgen açı, mesleki duruşunu ve kazançlarını destekliyor. Burcunda konaklayan Venüs sana çekici bir duruş verirken, üstlendiğin görevlerdeki başarın takdir toplayabilir. Bütçeni gözden geçirmek ve yeteneklerini değerlendirmek adına bereketli bir gündesin. Sakinliğini koruyarak hedeflerine sadık kal.",
+   "motivation": "Öz değerine sahip çıkmak kazandırır.",
+   "basis": "İkinci evindeki Güneş ile onuncu evindeki Jüpiter üçgen açı yapıyor."
+  },
+  "yay": {
+   "focus": "Bireysel Işıltı",
+   "short": "Hayat felsefeni büyütecek taze gelişmelerle güne uyanıyorsun.",
+   "text": "Burcunda parlayan Güneş ve Merkür, dokuzuncu evindeki Jüpiter ile kusursuz bir uyum yakalıyor. Ufkunu genişletecek fırsatlarla karşılaşabilir, öğrenme ve keşfetme arzunu doyuracak adımlar atabilirsin. Zihnindeki fikirleri cesurca dile getirmek sana yeni kapılar açacaktır. İçindeki iyimser bakışı koruyarak uzun vadeli bir hedefini canlandır.",
+   "motivation": "Geniş vizyonla geleceğe güvenle bak.",
+   "basis": "Birinci evindeki Güneş ile dokuzuncu evindeki Jüpiter arasında üçgen açı kesinleşiyor."
+  },
+  "oglak": {
+   "focus": "Görünmeyen Destek",
+   "short": "İç dünyandaki sessizlik en büyük manevi dayanağın haline geliyor.",
+   "text": "Gözlerden uzak kalarak yürüttüğün işlerde beklenmedik kolaylıklar deneyimleyebilirsin. On ikinci evindeki Güneş ile ortak kaynaklar alanındaki Jüpiter üçgeni, manevi bir koruma ve içsel ferahlık getiriyor. Zihnini yoran kuruntuları bir kenara bırakıp dinginliğin tadını çıkarabilirsin. Biraz yalnız kalıp sezgilerine kulak vermek karmaşık durumları aydınlatacaktır.",
+   "motivation": "İçsel sükunetin gücüne teslim ol.",
+   "basis": "On ikinci evindeki Güneş ile sekizinci evindeki Jüpiter üçgen açı kuruyor."
+  },
+  "kova": {
+   "focus": "Dostluk Ağı",
+   "short": "Sosyal ortamlarda paylaştığın hedefler sana umut aşılayabilir.",
+   "text": "Arkadaş çevrenle bir araya gelmek ve ortak bir gaye etrafında toplanmak ruhunu besliyor. On birinci evindeki Güneş ile ilişkiler alanındaki Jüpiter arasındaki üçgen, yeni tanışıklıklardan doğacak fırsatlara işaret ediyor. Ekip çalışmalarında yapıcı tavrınla fark yaratabilirsin. Seni anlayan insanlarla vakit geçirerek gelecek tasarılarını zenginleştir.",
+   "motivation": "Gönülden kurulan bağlar geleceği aydınlatır.",
+   "basis": "On birinci evindeki Güneş ile yedinci evindeki Jüpiter üçgen açı oluşturuyor."
+  },
+  "balik": {
+   "focus": "Görünür Başarı",
+   "short": "Mesleki gayretlerinin karşılık bulduğu verimli bir akıştasın.",
+   "text": "Onuncu evindeki Güneş ile günlük emeklerini simgeleyen Jüpiter arasındaki uyum, kariyerinde saygınlık kazanmanı kolaylaştırıyor. Üstlendiğin sorumlulukları neşeyle yerine getirebilir, amirlerinden veya iş çevrenden destek görebilirsin. Detaylara gösterdiğin özen görünür hale geliyor. İsteklerini somutlaştıracak küçük ama etkili bir adım atmaktan çekinme.",
+   "motivation": "Kararlı emek itibarını sağlamlaştırır.",
+   "basis": "Onuncu evindeki Güneş ile altıncı evindeki Jüpiter arasında üçgen açı gerçekleşiyor."
+  }
+ }
+}

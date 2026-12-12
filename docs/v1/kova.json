@@ -1,37 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-11T13:55:04+03:00",
+ "updated": "2026-12-12T05:27:45+03:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "focus": "İçsel Alan",
-   "short": "Oğlak burcuna geçen Ay seni dinlenmeye davet ediyor.",
-   "text": "Sosyal koşturmacalardan biraz uzaklaşıp kendi kabuğuna çekilmek isteyebileceğin bir döneme giriyorsun. Ay'ın Oğlak burcuna geçişi, iç dünyanı dinlemen ve zihnini dinlendirmen için sana fırsat tanıyor. Kariyer evindeki Venüs'ün kurduğu olumlu açı, mesleki ilişkilerinde zarif ve uzlaşmacı bir tavır takınmanı kolaylaştırıyor. Ortaklaşa finansal konularda Mars'ın destekleyici enerjisinden faydalanabilirsin. Günün geri kalanında kendine sessiz bir zaman ayır.",
-   "motivation": "Sessizliğin getirdiği durulukla tazelen.",
-   "basis": "Ay Oğlak burcuna geçiyor; Venüs ile sekstil açı yapıyor.",
-   "sky_events": [
-    "Ay bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 18°18'",
-    "Ay Oğlak'ta 2°53'",
-    "Merkür Yay'da 6°06'",
-    "Venüs Akrep'te 4°11'",
-    "Mars Başak'ta 5°08'",
-    "Jüpiter Aslan'da 27°00'",
-    "Satürn Koç'ta 7°55' ℞",
-    "Uranüs İkizler'de 3°04' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°46'"
-   ],
-   "moon_phase": "Yeniay"
-  },
   {
    "date": "2026-12-11",
    "focus": "Zihinsel netlik",
@@ -234,6 +205,34 @@
     "Plüton Kova'da 3°58'"
    ],
    "moon_phase": "İlk Dördün"
+  },
+  {
+   "date": "2026-12-19",
+   "focus": "Dostluk Ağı",
+   "short": "Sosyal ortamlarda paylaştığın hedefler sana umut aşılayabilir.",
+   "text": "Arkadaş çevrenle bir araya gelmek ve ortak bir gaye etrafında toplanmak ruhunu besliyor. On birinci evindeki Güneş ile ilişkiler alanındaki Jüpiter arasındaki üçgen, yeni tanışıklıklardan doğacak fırsatlara işaret ediyor. Ekip çalışmalarında yapıcı tavrınla fark yaratabilirsin. Seni anlayan insanlarla vakit geçirerek gelecek tasarılarını zenginleştir.",
+   "motivation": "Gönülden kurulan bağlar geleceği aydınlatır.",
+   "basis": "On birinci evindeki Güneş ile yedinci evindeki Jüpiter üçgen açı oluşturuyor.",
+   "sky_events": [
+    "Ay bugün Boğa'ya geçiyor.",
+    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 27°27'",
+    "Ay Koç'ta 23°23'",
+    "Merkür Yay'da 20°00'",
+    "Venüs Akrep'te 11°34'",
+    "Mars Başak'ta 7°36'",
+    "Jüpiter Aslan'da 26°57' ℞",
+    "Satürn Koç'ta 7°59'",
+    "Uranüs İkizler'de 2°43' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
   }
  ]
 }
