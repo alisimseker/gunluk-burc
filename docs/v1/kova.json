@@ -1,33 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-12T14:08:26+03:00",
+ "updated": "2026-12-13T04:10:02+03:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "focus": "Zihinsel netlik",
-   "short": "Aylardır askıda kalan yazışmalar ve projeler bugün akıcı bir netlik kazanıyor.",
-   "text": "Aylardır kafanı kurcalayan veya geciken projelerde sözcüklerin nihayet yerli yerine oturduğunu görebilirsin. Satürn'ün düz hareketiyle birlikte öğrenme süreçlerinde ve resmi yazışmalarda çok daha akıcı ilerleyeceksin. Arkadaş gruplarınla yapacağın istişareler, aklındaki soyut projeleri gerçekçi taslaklara dönüştürebilir. Bugün yarım bıraktığın bir metni tamamlamak ya da bekleyen bir başvuruyu netleştirmek zihnini fazlasıyla rahatlatacaktır.",
-   "motivation": "Düşüncelerini somut kılavuzlara dönüştür.",
-   "basis": "3. evindeki Satürn'ün düz harekete geçmesi ve Merkür ile üçgen açı yapması.",
-   "sky_events": [
-    "Satürn bugün düz harekete geçiyor.",
-    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 19°19'",
-    "Ay Oğlak'ta 14°43'",
-    "Merkür Yay'da 7°38'",
-    "Venüs Akrep'te 4°57'",
-    "Mars Başak'ta 5°26'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 3°02' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°47'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-12",
    "focus": "Kariyerde Dönüşüm",
@@ -231,6 +206,31 @@
     "Uranüs İkizler'de 2°43' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-20",
+   "focus": "İç Güvence",
+   "short": "Yuvanı düzenlemek içsel huzurunu sağlam temellere oturtur.",
+   "text": "Ev ortamındaki eksikleri tamamlamak ve yaşam alanını ferahlatmak iç dünyandaki karmaşayı hafifletecektir. Ortaklaşa yürütülen bir kaynağı veya bütçeyi toparlamak için ailenle pratik çözümler geliştirebilirsin. Kendi içindeki sert kontrol eğilimini yumuşatarak etrafındakilere karşı esnek kalmaya çalışmalısın. Köklerine ve kendi özel alanına sığınarak günün yorgunluğunu üzerinden at.",
+   "motivation": "Huzurlu yuva içe şifadır.",
+   "basis": "4. evindeki Ay'ın burcundaki Plüton ile kare ve 8. evdeki Mars ile üçgen açısı.",
+   "sky_events": [
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 28°28'",
+    "Ay Boğa'da 7°18'",
+    "Merkür Yay'da 21°33'",
+    "Venüs Akrep'te 12°27'",
+    "Mars Başak'ta 7°50'",
+    "Jüpiter Aslan'da 26°56' ℞",
+    "Satürn Koç'ta 8°00'",
+    "Uranüs İkizler'de 2°41' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 4°01'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

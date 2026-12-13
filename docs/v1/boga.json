@@ -1,33 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-12T14:08:26+03:00",
+ "updated": "2026-12-13T04:10:02+03:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "focus": "Ortak Denge",
-   "short": "Yakın ilişkilerinde kurduğun pratik iletişim çözüm yollarını aralıyor.",
-   "text": "Yedinci evindeki Venüs ile beşinci evindeki Mars arasındaki uyum, birebir ilişkilerinde yapıcı bir akış yakalamanı sağlıyor. Sevdiklerinle ortak projelere yönelmek veya bekleyen meseleleri konuşmak kolaylaşıyor. Zihninin derinliklerindeki kaygılar, Satürn'ün on ikinci evinde ileri gitmesiyle yavaş yavaş dağılıyor. Karşılıklı jestlerle gününü güzelleştirebilirsin.",
-   "motivation": "Sevgini samimi eylemlerle görünür kıl.",
-   "basis": "7. evindeki Venüs, 5. evindeki Mars ile altmışlık açı yapıyor.",
-   "sky_events": [
-    "Satürn bugün düz harekete geçiyor.",
-    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 19°19'",
-    "Ay Oğlak'ta 14°43'",
-    "Merkür Yay'da 7°38'",
-    "Venüs Akrep'te 4°57'",
-    "Mars Başak'ta 5°26'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 3°02' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°47'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-12",
    "focus": "İlişkilerde Uyum",
@@ -231,6 +206,31 @@
     "Uranüs İkizler'de 2°43' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-20",
+   "focus": "Kendini Ortaya Koyma",
+   "short": "Yaratıcı uğraşlara vakit ayırarak kendi isteklerini doğrudan eyleme dökebilirsin.",
+   "text": "Hissettiğin canlılığı somut bir projeye aktarmak için güçlü bir itici güce sahipsin. Kariyer hedeflerindeki belirsizliklerin veya otorite figürlerinin beklentilerinin içindeki hevesi gölgelemesine izin vermemelisin. Seni gerçekten motive eden sanatsal veya keyifli bir uğraşla ilgilenmek, günün ağırlığını hafifletir. Kendi kararlarını alırken başkalarının dayatmalarına mesafe koymalı, doğrudan kendi adımlarına güvenmelisin.",
+   "motivation": "Kendi gücüne güvenle yaslan.",
+   "basis": "Burcundaki Ay'ın 5. evindeki Mars ile üçgen açısı.",
+   "sky_events": [
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 28°28'",
+    "Ay Boğa'da 7°18'",
+    "Merkür Yay'da 21°33'",
+    "Venüs Akrep'te 12°27'",
+    "Mars Başak'ta 7°50'",
+    "Jüpiter Aslan'da 26°56' ℞",
+    "Satürn Koç'ta 8°00'",
+    "Uranüs İkizler'de 2°41' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 4°01'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

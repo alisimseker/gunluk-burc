@@ -1,33 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-12T14:08:26+03:00",
+ "updated": "2026-12-13T04:10:02+03:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "focus": "Kararlı Adımlar",
-   "short": "Zihnindeki özgün fikirleri ciddiyetle ele alıp somut projelere dönüştür.",
-   "text": "Burcunda ilerleyen Merkür, beşinci evindeki Satürn ile harika bir üçgen oluşturuyor. Zihninden geçen projeleri veya yaratıcı tasarıları disipline edip uygulamaya koyabilirsin. Beşinci evindeki Satürn’ün düz harekete geçmesiyle yeteneklerini sergilerken kendinden daha emin hissetmen mümkün. Sözlerinle etkileme gücün bugün oldukça yüksek.",
-   "motivation": "Düşüncelerine kararlılık katarak ilerle.",
-   "basis": "1. evindeki Merkür, 5. evindeki Satürn ile üçgen açı yapıyor.",
-   "sky_events": [
-    "Satürn bugün düz harekete geçiyor.",
-    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 19°19'",
-    "Ay Oğlak'ta 14°43'",
-    "Merkür Yay'da 7°38'",
-    "Venüs Akrep'te 4°57'",
-    "Mars Başak'ta 5°26'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 3°02' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°47'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-12",
    "focus": "Mesleki Strateji",
@@ -231,6 +206,31 @@
     "Uranüs İkizler'de 2°43' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-20",
+   "focus": "İş İntizamı",
+   "short": "Gündelik işlerine kattığın titizlik mesleki hedeflerini besler.",
+   "text": "Masandaki görevleri sıraya koyup çalışma rutinini düzenlemek, mesleki duruşunu daha görünür ve sağlam kılabilir. Detaylara gösterdiğin özen sayesinde işlerini zamanında yetiştirip rahatlayabilirsin. Yakın çevrenle yapacağın konuşmalarda kırıcı veya baskıcı ifadelerden uzak kalarak sadece işine konsantre olman faydalı olur. Günlük programına sadık kalıp bedenine de dinlenme molaları tanı.",
+   "motivation": "Düzenli emek başarının temelidir.",
+   "basis": "Boğa'daki Ay'ın 10. evdeki Mars ile üçgen ve Plüton ile kare açısı.",
+   "sky_events": [
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 28°28'",
+    "Ay Boğa'da 7°18'",
+    "Merkür Yay'da 21°33'",
+    "Venüs Akrep'te 12°27'",
+    "Mars Başak'ta 7°50'",
+    "Jüpiter Aslan'da 26°56' ℞",
+    "Satürn Koç'ta 8°00'",
+    "Uranüs İkizler'de 2°41' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 4°01'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

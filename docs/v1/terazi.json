@@ -1,33 +1,8 @@
 {
  "sign": "terazi",
  "name": "Terazi",
- "updated": "2026-12-12T14:08:26+03:00",
+ "updated": "2026-12-13T04:10:02+03:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "focus": "Sağlam Anlaşmalar",
-   "short": "İletişimde yakaladığın olgun yaklaşım ilişkilerinde güven ortamı yaratıyor.",
-   "text": "Üçüncü evindeki Merkür'ün yedinci evindeki Satürn ile yaptığı üçgen açı, ikili diyaloglarda ve pazarlıklarda yapıcı sonuçlar almanızı sağlıyor. Yedinci evindeki Satürn’ün düz harekete geçmesi, ortaklıklarındaki belirsizlikleri ortadan kaldırmaya yardımcı oluyor. Yakın çevrenle yürüttüğün fikir alışverişlerinde ciddi ve çözüm odaklı bir dil tercih edebilirsin.",
-   "motivation": "Bağlarını dürüstlük ve olgunlukla besle.",
-   "basis": "3. evindeki Merkür, 7. evinde düz harekete geçen Satürn ile üçgen yapıyor.",
-   "sky_events": [
-    "Satürn bugün düz harekete geçiyor.",
-    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 19°19'",
-    "Ay Oğlak'ta 14°43'",
-    "Merkür Yay'da 7°38'",
-    "Venüs Akrep'te 4°57'",
-    "Mars Başak'ta 5°26'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 3°02' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°47'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-12",
    "focus": "Sessiz Üretkenlik",
@@ -231,6 +206,31 @@
     "Uranüs İkizler'de 2°43' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-20",
+   "focus": "Duygusal Arınma",
+   "short": "Sessizce hallettiğin meseleler içsel hafiflik kazandırır.",
+   "text": "Ortaklaşa paylaşımları ve bütçe ayrıntılarını sakince masaya yatırmak zihnindeki ağırlıkları temizleyebilir. Gözlerden uzak yürüttüğün hazırlıklar veya kendi kendine çözdüğün pürüzler sayesinde içsel bir güç toplayabilirsin. Yaratıcı projelerde ya da özel hayatında baskıcı duygulardan sıyrılarak kontrol ihtiyacını törpülemelisin. Sadeleşmeye ve gereksiz endişeleri geride bırakmaya niyetlen.",
+   "motivation": "Yükü bırakan hafif adımlarla ilerler.",
+   "basis": "Boğa'daki Ay'ın 12. evdeki Mars ile üçgen ve Plüton ile kare açısı.",
+   "sky_events": [
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 28°28'",
+    "Ay Boğa'da 7°18'",
+    "Merkür Yay'da 21°33'",
+    "Venüs Akrep'te 12°27'",
+    "Mars Başak'ta 7°50'",
+    "Jüpiter Aslan'da 26°56' ℞",
+    "Satürn Koç'ta 8°00'",
+    "Uranüs İkizler'de 2°41' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 4°01'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

@@ -1,33 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-12T14:08:26+03:00",
+ "updated": "2026-12-13T04:10:02+03:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "focus": "Kariyer Planı",
-   "short": "Mesleki alandaki açık konuşmalar kaynaklarını daha doğru yönetmeni sağlıyor.",
-   "text": "Onuncu evindeki Merkür, ikinci evindeki Satürn ile üçgen açı yapıyor. İş hayatında otorite figürleriyle yapacağın görüşmeler veya mesleki hedeflerin konusunda alacağın kararlar oldukça ayakları yere basan nitelikte. İkinci evinde düz harekete geçen Satürn, kişisel kaynakların ve öz değerin konusundaki tıkanıklıkları aşmana destek veriyor. Planlı hareket etmek seni rahatlatacak.",
-   "motivation": "Mesleki adımlarını kararlılıkla somutlaştır.",
-   "basis": "10. evindeki Merkür, 2. evinde düz harekete geçen Satürn ile üçgen açı kuruyor.",
-   "sky_events": [
-    "Satürn bugün düz harekete geçiyor.",
-    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 19°19'",
-    "Ay Oğlak'ta 14°43'",
-    "Merkür Yay'da 7°38'",
-    "Venüs Akrep'te 4°57'",
-    "Mars Başak'ta 5°26'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 3°02' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°47'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-12",
    "focus": "İlişkilerde Anlayış",
@@ -231,6 +206,31 @@
     "Uranüs İkizler'de 2°43' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-20",
+   "focus": "Fikir Birliği",
+   "short": "Net sözlerinle ikili ilişkilerde pratik çözümler üretebilirsin.",
+   "text": "Düşüncelerini sade ve anlaşılır biçimde paylaşman, partnerinle ya da ortaklarınla uyum içinde çalışmanı kolaylaştırıyor. İkili diyaloglarda açık olmak, gereksiz kuşkuların ve içsel kaygıların önüne set çekecektir. Bilinçaltında biriken şüpheleri büyütmeden sadece elindeki verilere ve somut konuşmalara odaklanmalısın. Notlar alıp önemli görüşmelerini ertelemeden sıraya koy.",
+   "motivation": "Yalın söz engelleri aşar.",
+   "basis": "Boğa'daki Ay'ın 7. evdeki Mars ile üçgen ve Plüton ile kare açısı.",
+   "sky_events": [
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 28°28'",
+    "Ay Boğa'da 7°18'",
+    "Merkür Yay'da 21°33'",
+    "Venüs Akrep'te 12°27'",
+    "Mars Başak'ta 7°50'",
+    "Jüpiter Aslan'da 26°56' ℞",
+    "Satürn Koç'ta 8°00'",
+    "Uranüs İkizler'de 2°41' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 4°01'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

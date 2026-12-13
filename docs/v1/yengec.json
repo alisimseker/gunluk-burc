@@ -1,33 +1,8 @@
 {
  "sign": "yengec",
  "name": "Yengeç",
- "updated": "2026-12-12T14:08:26+03:00",
+ "updated": "2026-12-13T04:10:02+03:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "focus": "Görev Ve Sorumluluk",
-   "short": "Mesleki hedeflerinde sistemli hareket ederek günlük ritmini kolaylaştır.",
-   "text": "Onuncu evinde düz harekete başlayan Satürn, iş hayatındaki tıkalı alanları açarak hedeflerine odaklanmanı kolaylaştırıyor. Altıncı evindeki Merkür'ün Satürn ile kurduğu yapıcı temas, iş ortamında iletişim ve düzeni pratik adımlarla kurabileceğini gösteriyor. Günlük koşturmacada ayrıntıları atlamadan plan yapmak zihnini rahatlatacaktır.",
-   "motivation": "Sorumluluklarını bilinçli adımlarla hafiflet.",
-   "basis": "6. evindeki Merkür, 10. evinde düz harekete geçen Satürn ile üçgen açı oluşturuyor.",
-   "sky_events": [
-    "Satürn bugün düz harekete geçiyor.",
-    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 19°19'",
-    "Ay Oğlak'ta 14°43'",
-    "Merkür Yay'da 7°38'",
-    "Venüs Akrep'te 4°57'",
-    "Mars Başak'ta 5°26'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 3°02' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°47'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-12",
    "focus": "Keyifli İletişim",
@@ -231,6 +206,31 @@
     "Uranüs İkizler'de 2°43' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-20",
+   "focus": "Sosyal İletişim",
+   "short": "Çevrenle kurduğun pratik iletişim ortak fikirleri gerçeğe dönüştürür.",
+   "text": "Arkadaşlarınla yürüttüğün sohbetlerde akılcı ve net fikirler sunarak topluluk içinde faydalı bir köprü kurabilirsin. Birlikte planlanan projelerde detayları kaçırmadan ilerlemek herkese güven aşılayacaktır. Ortak para veya borç konularında hissedebileceğin tedirginliği sosyal bağlarına yansıtmamaya dikkat etmelisin. Sözlerin yapıcı olduğu sürece geleceğe dair ümitlerini çok daha somut kılabilirsin.",
+   "motivation": "Yapıcı sohbet ortak yolu buldurur.",
+   "basis": "Boğa'daki Ay'ın 3. evdeki Mars ile kurduğu üçgen açı.",
+   "sky_events": [
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 28°28'",
+    "Ay Boğa'da 7°18'",
+    "Merkür Yay'da 21°33'",
+    "Venüs Akrep'te 12°27'",
+    "Mars Başak'ta 7°50'",
+    "Jüpiter Aslan'da 26°56' ℞",
+    "Satürn Koç'ta 8°00'",
+    "Uranüs İkizler'de 2°41' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 4°01'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

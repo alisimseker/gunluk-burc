@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-13T04:10:02+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 28°28'",
+   "Ay Boğa'da 7°18'",
+   "Merkür Yay'da 21°33'",
+   "Venüs Akrep'te 12°27'",
+   "Mars Başak'ta 7°50'",
+   "Jüpiter Aslan'da 26°56' ℞",
+   "Satürn Koç'ta 8°00'",
+   "Uranüs İkizler'de 2°41' ℞",
+   "Neptün Koç'ta 1°37'",
+   "Plüton Kova'da 4°01'"
+  ],
+  "events": [
+   "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Büyüyen Ay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Çalışma ve Bütçe",
+   "short": "Gündelik işlerindeki titizlik maddi kararlarına pratik bir ivme kazandırıyor.",
+   "text": "Maddi konularda atacağın adımlar, çalışma temposunda sergilediğin intizamla doğrudan destekleniyor. Harcamalarını gözden geçirirken arkadaş ortamlarının getirdiği ani baskılara kapılmadan, sadece kendi bütçene odaklanmalısın. Masadaki işleri eksiksiz tamamlamak hem zihnini rahatlatacak hem de kazancını daha sağlam temellere oturtmanı sağlayacaktır. Gereksiz tüketim dürtülerine karşı gerçekçi listeler hazırla.",
+   "motivation": "Somut emek bereket getirir.",
+   "basis": "Ay 2. evinde, 6. evindeki Mars ile üçgen açıda."
+  },
+  "boga": {
+   "focus": "Kendini Ortaya Koyma",
+   "short": "Yaratıcı uğraşlara vakit ayırarak kendi isteklerini doğrudan eyleme dökebilirsin.",
+   "text": "Hissettiğin canlılığı somut bir projeye aktarmak için güçlü bir itici güce sahipsin. Kariyer hedeflerindeki belirsizliklerin veya otorite figürlerinin beklentilerinin içindeki hevesi gölgelemesine izin vermemelisin. Seni gerçekten motive eden sanatsal veya keyifli bir uğraşla ilgilenmek, günün ağırlığını hafifletir. Kendi kararlarını alırken başkalarının dayatmalarına mesafe koymalı, doğrudan kendi adımlarına güvenmelisin.",
+   "motivation": "Kendi gücüne güvenle yaslan.",
+   "basis": "Burcundaki Ay'ın 5. evindeki Mars ile üçgen açısı."
+  },
+  "ikizler": {
+   "focus": "Hane İçi Sükunet",
+   "short": "Evinde sessiz kalarak içsel dengeni yeniden kurabilirsin.",
+   "text": "Arka planda kalmak ve zihnini dinlendirmek günün karmaşasını hafifletmene yardım ediyor. Yaşam alanında yapacağın küçük düzenlemeler veya ailene ayıracağın sakin bir vakit, zihinsel yüklerini azaltacaktır. Uzak fikirler ya da inançlar konusunda başkalarıyla sert münakaşalara girmek yerine kendi huzurlu sınırlarına çekilmelisin. Günün temposunu düşürüp evindeki dinginliği gözet.",
+   "motivation": "Sessiz mekan ruhu besler.",
+   "basis": "Boğa'daki Ay'ın 12. evinden 4. evdeki Mars ile yaptığı üçgen açı."
+  },
+  "yengec": {
+   "focus": "Sosyal İletişim",
+   "short": "Çevrenle kurduğun pratik iletişim ortak fikirleri gerçeğe dönüştürür.",
+   "text": "Arkadaşlarınla yürüttüğün sohbetlerde akılcı ve net fikirler sunarak topluluk içinde faydalı bir köprü kurabilirsin. Birlikte planlanan projelerde detayları kaçırmadan ilerlemek herkese güven aşılayacaktır. Ortak para veya borç konularında hissedebileceğin tedirginliği sosyal bağlarına yansıtmamaya dikkat etmelisin. Sözlerin yapıcı olduğu sürece geleceğe dair ümitlerini çok daha somut kılabilirsin.",
+   "motivation": "Yapıcı sohbet ortak yolu buldurur.",
+   "basis": "Boğa'daki Ay'ın 3. evdeki Mars ile kurduğu üçgen açı."
+  },
+  "aslan": {
+   "focus": "Mesleki Değer",
+   "short": "Kariyerinde sağlam duruşunla maddi karşılığını somutlaştırabilirsin.",
+   "text": "İş hayatında üstlendiğin sorumlulukları pratik ve titiz biçimde tamamlayarak saygınlığını pekiştirebilirsin. Gösterdiğin çabanın bütçene ve yeteneklerine katkısını hissetmek sana güçlü bir motivasyon sağlayacaktır. İkili ilişkilerde veya ortaklıklarda karşı tarafın kontrolcü tavırlarına takılmadan kendi hedefine odaklan. Kararlı bir tutumla sorumluluklarını yerine getirip mesleki güvenini artır.",
+   "motivation": "Sağlam adımlar saygınlığı yükseltir.",
+   "basis": "Boğa'daki Ay'ın 2. evdeki Mars ile üçgen ve Plüton ile kare açısı."
+  },
+  "basak": {
+   "focus": "Ufuk Açıcı Adımlar",
+   "short": "Yeni bilgiler edinmek ve ufkunu genişletmek için harekete geçebilirsin.",
+   "text": "Zihnini geliştirecek araştırmalara ve uzun vadeli planlara odaklanmak adına güçlü bir içsel kararlılık taşıyorsun. Rutin iş ortamında karşına çıkan bazı gerilimler moralini bozmasın; enerjini vizyonunu büyüten çalışmalara yöneltmelisin. Kişisel iradeni somut bir öğrenme sürecine kanalize ettiğinde hem hedeflerine bir adım daha yaklaşacak hem de günün karmaşasından sıyrılacaksın. Kendine yeni hedefler koymaktan çekinme.",
+   "motivation": "Genişleyen bakış yolu aydınlatır.",
+   "basis": "9. evindeki Ay'ın burcundaki Mars ile yaptığı üçgen açı."
+  },
+  "terazi": {
+   "focus": "Duygusal Arınma",
+   "short": "Sessizce hallettiğin meseleler içsel hafiflik kazandırır.",
+   "text": "Ortaklaşa paylaşımları ve bütçe ayrıntılarını sakince masaya yatırmak zihnindeki ağırlıkları temizleyebilir. Gözlerden uzak yürüttüğün hazırlıklar veya kendi kendine çözdüğün pürüzler sayesinde içsel bir güç toplayabilirsin. Yaratıcı projelerde ya da özel hayatında baskıcı duygulardan sıyrılarak kontrol ihtiyacını törpülemelisin. Sadeleşmeye ve gereksiz endişeleri geride bırakmaya niyetlen.",
+   "motivation": "Yükü bırakan hafif adımlarla ilerler.",
+   "basis": "Boğa'daki Ay'ın 12. evdeki Mars ile üçgen ve Plüton ile kare açısı."
+  },
+  "akrep": {
+   "focus": "Ortaklaşa Çabalar",
+   "short": "Birlikte hareket ettiğin insanlarla sağlam ortaklıklar kurabilirsin.",
+   "text": "Karşılıklı anlaşmalarda ve ikili temaslarda somut zemin arayışı ilişkilerini daha dengeli kılabilir. Sosyal çevrendeki dostlarının desteğiyle ortak hedeflere doğru uyum içinde yol alabilirsin. Ev ve aile hayatındaki içsel sürtüşmelerin veya geçmişten gelen duygusal baskıların bugünkü işbirliklerini gölgelemesine izin vermemelisin. Sakin ve açık kalarak karşındaki insanı dikkatle dinle.",
+   "motivation": "Açık diyalog güveni taze tutar.",
+   "basis": "Karşıt burcun Boğa'daki Ay'ın 11. evindeki Mars ile oluşturduğu üçgen açı."
+  },
+  "yay": {
+   "focus": "İş İntizamı",
+   "short": "Gündelik işlerine kattığın titizlik mesleki hedeflerini besler.",
+   "text": "Masandaki görevleri sıraya koyup çalışma rutinini düzenlemek, mesleki duruşunu daha görünür ve sağlam kılabilir. Detaylara gösterdiğin özen sayesinde işlerini zamanında yetiştirip rahatlayabilirsin. Yakın çevrenle yapacağın konuşmalarda kırıcı veya baskıcı ifadelerden uzak kalarak sadece işine konsantre olman faydalı olur. Günlük programına sadık kalıp bedenine de dinlenme molaları tanı.",
+   "motivation": "Düzenli emek başarının temelidir.",
+   "basis": "Boğa'daki Ay'ın 10. evdeki Mars ile üçgen ve Plüton ile kare açısı."
+  },
+  "oglak": {
+   "focus": "Keyifli Üretim",
+   "short": "Hobilerine ayırdığın zaman vizyonunu somut adımlarla büyütür.",
+   "text": "Sevdiğin uğraşlara vakit ayırmak, zihnini canlandırırken yeni bir öğrenme hevesini de beraberinde getiriyor. Uzak planlar veya eğitimle ilgili fikirlerini sanatsal bir titizlikle işleyebilirsin. Maddi konularda hissedebileceğin güvensizlik hissinin üretme coşkunu engellemesine fırsat verme. Kendine değer katan aktivitelere odaklanarak keyif aldığın anları daha verimli değerlendir.",
+   "motivation": "Tutkuyla üretilen iş değerlidir.",
+   "basis": "Boğa'daki Ay'ın 9. evdeki Mars ile kurduğu üçgen açı."
+  },
+  "kova": {
+   "focus": "İç Güvence",
+   "short": "Yuvanı düzenlemek içsel huzurunu sağlam temellere oturtur.",
+   "text": "Ev ortamındaki eksikleri tamamlamak ve yaşam alanını ferahlatmak iç dünyandaki karmaşayı hafifletecektir. Ortaklaşa yürütülen bir kaynağı veya bütçeyi toparlamak için ailenle pratik çözümler geliştirebilirsin. Kendi içindeki sert kontrol eğilimini yumuşatarak etrafındakilere karşı esnek kalmaya çalışmalısın. Köklerine ve kendi özel alanına sığınarak günün yorgunluğunu üzerinden at.",
+   "motivation": "Huzurlu yuva içe şifadır.",
+   "basis": "4. evindeki Ay'ın burcundaki Plüton ile kare ve 8. evdeki Mars ile üçgen açısı."
+  },
+  "balik": {
+   "focus": "Fikir Birliği",
+   "short": "Net sözlerinle ikili ilişkilerde pratik çözümler üretebilirsin.",
+   "text": "Düşüncelerini sade ve anlaşılır biçimde paylaşman, partnerinle ya da ortaklarınla uyum içinde çalışmanı kolaylaştırıyor. İkili diyaloglarda açık olmak, gereksiz kuşkuların ve içsel kaygıların önüne set çekecektir. Bilinçaltında biriken şüpheleri büyütmeden sadece elindeki verilere ve somut konuşmalara odaklanmalısın. Notlar alıp önemli görüşmelerini ertelemeden sıraya koy.",
+   "motivation": "Yalın söz engelleri aşar.",
+   "basis": "Boğa'daki Ay'ın 7. evdeki Mars ile üçgen ve Plüton ile kare açısı."
+  }
+ }
+}

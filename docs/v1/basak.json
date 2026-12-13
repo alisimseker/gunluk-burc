@@ -1,33 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-12T14:08:26+03:00",
+ "updated": "2026-12-13T04:10:02+03:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "focus": "Kişisel Eylem",
-   "short": "Enerjini ve iletişim gücünü birleştirerek zihnindeki tasarıları başlat.",
-   "text": "Birinci evindeki Mars, üçüncü evindeki Venüs ile uyum içinde hareket ederken kişisel girişimlerinde tatlı bir dinamizm yakalıyorsun. Düşüncelerini net ve etkileyici bir şekilde aktarman kolaylaşıyor. Dördüncü evindeki Merkür ile sekizinci evindeki Satürn üçgeni ise ev içi veya ailevi finansal detayları çözüme kavuşturman için sağlam bir temel sunuyor.",
-   "motivation": "Adımlarını özgüven ve netlikle at.",
-   "basis": "1. evindeki Mars, 3. evindeki Venüs ile altmışlık açı kuruyor.",
-   "sky_events": [
-    "Satürn bugün düz harekete geçiyor.",
-    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 19°19'",
-    "Ay Oğlak'ta 14°43'",
-    "Merkür Yay'da 7°38'",
-    "Venüs Akrep'te 4°57'",
-    "Mars Başak'ta 5°26'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 3°02' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°47'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-12",
    "focus": "İkna Gücü",
@@ -231,6 +206,31 @@
     "Uranüs İkizler'de 2°43' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-20",
+   "focus": "Ufuk Açıcı Adımlar",
+   "short": "Yeni bilgiler edinmek ve ufkunu genişletmek için harekete geçebilirsin.",
+   "text": "Zihnini geliştirecek araştırmalara ve uzun vadeli planlara odaklanmak adına güçlü bir içsel kararlılık taşıyorsun. Rutin iş ortamında karşına çıkan bazı gerilimler moralini bozmasın; enerjini vizyonunu büyüten çalışmalara yöneltmelisin. Kişisel iradeni somut bir öğrenme sürecine kanalize ettiğinde hem hedeflerine bir adım daha yaklaşacak hem de günün karmaşasından sıyrılacaksın. Kendine yeni hedefler koymaktan çekinme.",
+   "motivation": "Genişleyen bakış yolu aydınlatır.",
+   "basis": "9. evindeki Ay'ın burcundaki Mars ile yaptığı üçgen açı.",
+   "sky_events": [
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 28°28'",
+    "Ay Boğa'da 7°18'",
+    "Merkür Yay'da 21°33'",
+    "Venüs Akrep'te 12°27'",
+    "Mars Başak'ta 7°50'",
+    "Jüpiter Aslan'da 26°56' ℞",
+    "Satürn Koç'ta 8°00'",
+    "Uranüs İkizler'de 2°41' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 4°01'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

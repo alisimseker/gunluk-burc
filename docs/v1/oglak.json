@@ -1,33 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-12T14:08:26+03:00",
+ "updated": "2026-12-13T04:10:02+03:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "focus": "İçsel Yapılanma",
-   "short": "Kendi iç dünyanda yakaladığın sükunet yaşam alanına düzen kazandırıyor.",
-   "text": "Burcunda ilerleyen Ay sana güçlü bir farkındalık verirken, dördüncü evinde düz harekete geçen Satürn köklerine ve evine dair belirsizlikleri tamamlıyor. On ikinci evindeki Merkür ile dördüncü evindeki Satürn arasındaki üçgen, içsel olarak sakinleşip geçmiş deneyimlerinden pratik dersler çıkarabileceğini gösteriyor. Bugün kendine vakit ayırarak zihnini berraklaştırabilirsin.",
-   "motivation": "İçsel dengeni sağduyuyla koru.",
-   "basis": "12. evindeki Merkür, 4. evinde düz harekete geçen yöneticin Satürn ile üçgen yapıyor.",
-   "sky_events": [
-    "Satürn bugün düz harekete geçiyor.",
-    "Merkür ile Satürn arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 19°19'",
-    "Ay Oğlak'ta 14°43'",
-    "Merkür Yay'da 7°38'",
-    "Venüs Akrep'te 4°57'",
-    "Mars Başak'ta 5°26'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 3°02' ℞",
-    "Neptün Koç'ta 1°37' ℞",
-    "Plüton Kova'da 3°47'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-12",
    "focus": "Ufuk Açıcı Dostluklar",
@@ -231,6 +206,31 @@
     "Uranüs İkizler'de 2°43' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 3°59'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-20",
+   "focus": "Keyifli Üretim",
+   "short": "Hobilerine ayırdığın zaman vizyonunu somut adımlarla büyütür.",
+   "text": "Sevdiğin uğraşlara vakit ayırmak, zihnini canlandırırken yeni bir öğrenme hevesini de beraberinde getiriyor. Uzak planlar veya eğitimle ilgili fikirlerini sanatsal bir titizlikle işleyebilirsin. Maddi konularda hissedebileceğin güvensizlik hissinin üretme coşkunu engellemesine fırsat verme. Kendine değer katan aktivitelere odaklanarak keyif aldığın anları daha verimli değerlendir.",
+   "motivation": "Tutkuyla üretilen iş değerlidir.",
+   "basis": "Boğa'daki Ay'ın 9. evdeki Mars ile kurduğu üçgen açı.",
+   "sky_events": [
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 28°28'",
+    "Ay Boğa'da 7°18'",
+    "Merkür Yay'da 21°33'",
+    "Venüs Akrep'te 12°27'",
+    "Mars Başak'ta 7°50'",
+    "Jüpiter Aslan'da 26°56' ℞",
+    "Satürn Koç'ta 8°00'",
+    "Uranüs İkizler'de 2°41' ℞",
+    "Neptün Koç'ta 1°37'",
+    "Plüton Kova'da 4°01'"
    ],
    "moon_phase": "Büyüyen Ay"
   }
