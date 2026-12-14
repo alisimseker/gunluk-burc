@@ -1,34 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-13T12:07:27+03:00",
+ "updated": "2026-12-14T03:52:20+03:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "focus": "Hane Bütçesi",
-   "short": "Evin için yapacağın akılcı harcamalar güven hissini pekiştiriyor.",
-   "text": "Ailenin ya da yaşam alanının ihtiyaçlarını karşılarken bütçeni titizlikle yönetmek sana içsel bir rahatlık sağlayacak. Eve dair bir tamiratı çözmek veya pratik bir eşya edinmek için bütçeni gözden geçirebilirsin. Maddi konularda atacağın sağlam ve hesaplı adımlar sevdiklerine de huzur veriyor. Günün ilerleyen saatlerinde birebir temasların ve ortak kararların ağırlık kazandığını fark edebilirsin.",
-   "motivation": "Hesaplı adımlar güveni tazeler.",
-   "basis": "4. evindeki Venüs ile 2. evindeki Mars arasındaki altmışlık açı kesinleşiyor.",
-   "sky_events": [
-    "Ay bugün Kova'ya geçiyor.",
-    "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 20°20'",
-    "Ay Oğlak'ta 26°30'",
-    "Merkür Yay'da 9°11'",
-    "Venüs Akrep'te 5°44'",
-    "Mars Başak'ta 5°44'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 2°59' ℞",
-    "Neptün Koç'ta 1°36' ℞",
-    "Plüton Kova'da 3°48'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-13",
    "focus": "İkili bağlar",
@@ -231,6 +205,31 @@
     "Uranüs İkizler'de 2°41' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 4°01'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-21",
+   "focus": "Gündelik Düzen",
+   "short": "Mesleki hedeflerin yükselirken günlük işlerinde abartıdan sakın.",
+   "text": "Günlük sorumluluklarını sıraya koyup çalışma ortamında somut bir intizam kurma vaktindesin; Güneş 6. evine adım atıyor. Tepe noktanı aydınlatan Ay'ın burcundaki Jüpiter ile kurduğu gergin temas, kendine aşırı yüklenme veya gurur yapma eğilimi doğurabilir. Hepsini aynı anda bitirmeye çalışmak yerine işlerini önem sırasına koy. Gün içinde bedenine dinlenme payı bırakmak verimini koruyacaktır.",
+   "motivation": "Alçakgönüllü duruş saygınlığı büyütür.",
+   "basis": "Güneş 6. evine girerken tepe noktandaki Ay, burcundaki Jüpiter ile kare yapıyor.",
+   "sky_events": [
+    "Güneş bugün Oğlak'a geçiyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 29°29'",
+    "Ay Boğa'da 21°43'",
+    "Merkür Yay'da 23°07'",
+    "Venüs Akrep'te 13°21'",
+    "Mars Başak'ta 8°04'",
+    "Jüpiter Aslan'da 26°54' ℞",
+    "Satürn Koç'ta 8°01'",
+    "Uranüs İkizler'de 2°39' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°02'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

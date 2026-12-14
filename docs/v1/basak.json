@@ -1,34 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-13T12:07:27+03:00",
+ "updated": "2026-12-14T03:52:20+03:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "focus": "İkna Gücü",
-   "short": "Düşüncelerini aktarırken sergilediğin netlik ve zarafet kapıları açıyor.",
-   "text": "Kendi isteklerini hayata geçirme arzun, sözlerindeki ikna edici ve samimi tonla birleşiyor. Etrafındaki insanlarla kurduğun temaslarda hem kararlı hem de ılımlı bir duruş sergileyerek pürüzleri kolayca giderebilirsin. Bir projeyi anlatmak, başvuruda bulunmak veya kısa bir seyahat planlamak için harika bir ritim yakalıyorsun. Düşüncelerini eyleme dökerken nezaketi elden bırakma.",
-   "motivation": "Zarafet eyleme güç katar.",
-   "basis": "1. evindeki Mars ile 3. evindeki Venüs arasındaki altmışlık açı kesinleşiyor.",
-   "sky_events": [
-    "Ay bugün Kova'ya geçiyor.",
-    "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 20°20'",
-    "Ay Oğlak'ta 26°30'",
-    "Merkür Yay'da 9°11'",
-    "Venüs Akrep'te 5°44'",
-    "Mars Başak'ta 5°44'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 2°59' ℞",
-    "Neptün Koç'ta 1°36' ℞",
-    "Plüton Kova'da 3°48'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-13",
    "focus": "Günlük verimlilik",
@@ -231,6 +205,31 @@
     "Uranüs İkizler'de 2°41' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 4°01'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-21",
+   "focus": "Yaratıcı Şevk",
+   "short": "İlhamını disiplinle birleştir, gizli kaygılara kapılmadan üret.",
+   "text": "Yaratıcı projelerin ve hobilerin için daha verimli bir dönemin kapısı aralanıyor; Güneş 5. evine geçiş yapıyor. Boğa'daki Ay'ın Jüpiter ile gerilimli açısı, kafanda kurduğun görünmez endişelerin neşeni gölgelemesine sebep olabilir. Mars kendi burcunda ilerlerken elindeki işi mükemmelleştirmek için gereken güce sahipsin. Kendine gereksiz kısıtlamalar koymadan somut bir şeyler üretmeye odaklan.",
+   "motivation": "İçten heves üretime dönüşür.",
+   "basis": "Güneş 5. evine geçerken 9. evindeki Ay ile Jüpiter arasında kare açı gerçekleşiyor.",
+   "sky_events": [
+    "Güneş bugün Oğlak'a geçiyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 29°29'",
+    "Ay Boğa'da 21°43'",
+    "Merkür Yay'da 23°07'",
+    "Venüs Akrep'te 13°21'",
+    "Mars Başak'ta 8°04'",
+    "Jüpiter Aslan'da 26°54' ℞",
+    "Satürn Koç'ta 8°01'",
+    "Uranüs İkizler'de 2°39' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°02'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

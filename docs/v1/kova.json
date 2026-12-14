@@ -1,34 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-13T12:07:27+03:00",
+ "updated": "2026-12-14T03:52:20+03:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "focus": "Kariyerde Dönüşüm",
-   "short": "Mesleki konularda gösterdiğin kararlılık ve özen itibarını güçlendiriyor.",
-   "text": "İş hayatında veya sorumluluklarında üstlendiğin görevleri titizlikle çözmek, saygınlığını ve ikna yeteneğini artırıyor. Ortak yürütülen bir bütçe ya da kaynak paylaşımında stratejik davranarak lehte sonuçlar elde edebilirsin. Ay'ın gün içinde burcuna geçmesiyle birlikte kendi isteklerine odaklanma hevesin belirginleşecek. Yeteneklerine güvenerek atacağın her pratik adım seni hedefine yaklaştırır.",
-   "motivation": "Stratejik emek saygınlık kazandırır.",
-   "basis": "10. evindeki Venüs ile 8. evindeki Mars arasındaki altmışlık açı kesinleşiyor.",
-   "sky_events": [
-    "Ay bugün Kova'ya geçiyor.",
-    "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 20°20'",
-    "Ay Oğlak'ta 26°30'",
-    "Merkür Yay'da 9°11'",
-    "Venüs Akrep'te 5°44'",
-    "Mars Başak'ta 5°44'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 2°59' ℞",
-    "Neptün Koç'ta 1°36' ℞",
-    "Plüton Kova'da 3°48'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-13",
    "focus": "Bireysel kararlar",
@@ -231,6 +205,31 @@
     "Uranüs İkizler'de 2°41' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 4°01'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-21",
+   "focus": "Hane Huzuru",
+   "short": "İç dünyana çekilip dinlenirken evdeki tartışmaları büyütme.",
+   "text": "Biraz geriye çekilip zihnini dinlendirmek ve iç dünyana kulak vermek isteyeceğin bir zaman dilimi başlıyor; Güneş 12. evine giriyor. Ev ve yuva alanındaki Ay'ın ilişkiler alanındaki Jüpiter ile yaptığı kare açı, ortaklıklarda veya evlilikte pireyi deve yapma riskini doğurabilir. Tartışmalarda ısrarcı olmak yerine kendine sessiz bir köşe yaratıp zihnini dinlendir. Sakin kalarak olayların doğal akışında çözülmesine izin ver.",
+   "motivation": "Sakin alan dinginlik aşılar.",
+   "basis": "Güneş 12. evine girerken 4. evindeki Ay, Jüpiter ile kare açı oluşturuyor.",
+   "sky_events": [
+    "Güneş bugün Oğlak'a geçiyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 29°29'",
+    "Ay Boğa'da 21°43'",
+    "Merkür Yay'da 23°07'",
+    "Venüs Akrep'te 13°21'",
+    "Mars Başak'ta 8°04'",
+    "Jüpiter Aslan'da 26°54' ℞",
+    "Satürn Koç'ta 8°01'",
+    "Uranüs İkizler'de 2°39' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°02'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

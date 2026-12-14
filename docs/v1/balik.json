@@ -1,34 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-13T12:07:27+03:00",
+ "updated": "2026-12-14T03:52:20+03:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "focus": "İlişkilerde Anlayış",
-   "short": "Ortaklıklarda gösterdiğin yapıcı özen ortak idealleri canlandırıyor.",
-   "text": "Partnerinle ya da iş birliği yaptığın insanlarla geleceğe dönük planları konuşmak sana ferah bir alan açıyor. Karşı tarafın detaylı ve pratik yaklaşımını kendi geniş vizyonunla dengeleyerek sağlam anlaşmalara varabilirsin. Farklı fikirleri bir çatışma değil, zenginlik olarak görmek aradaki bağı kuvvetlendirir. Akşama doğru Ay'ın 12. evine geçişiyle birlikte biraz kendi kabuğuna çekilip dinlenmek iyi gelecektir.",
-   "motivation": "Hoşgörü ortak bağları derinleştirir.",
-   "basis": "9. evindeki Venüs ile 7. evindeki Mars arasındaki altmışlık açı kesinleşiyor.",
-   "sky_events": [
-    "Ay bugün Kova'ya geçiyor.",
-    "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 20°20'",
-    "Ay Oğlak'ta 26°30'",
-    "Merkür Yay'da 9°11'",
-    "Venüs Akrep'te 5°44'",
-    "Mars Başak'ta 5°44'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 2°59' ℞",
-    "Neptün Koç'ta 1°36' ℞",
-    "Plüton Kova'da 3°48'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-13",
    "focus": "İçsel dinlenme",
@@ -231,6 +205,31 @@
     "Uranüs İkizler'de 2°41' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 4°01'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-21",
+   "focus": "Gelecek Planları",
+   "short": "Dostlarınla hedeflerini konuşurken günlük işlerini aksatma.",
+   "text": "Geleceğe dair umutlarını ve arkadaş gruplarındaki bağlarını güçlendireceğin bir döneme adım atıyorsun; Güneş 11. evine geçiyor. İletişim alanındaki Ay'ın Jüpiter ile kurduğu kare açı, rutin işlerin getirdiği yükler yüzünden fikirlerinde abartılı çıkışlara yol açabilir. Büyük sözler vermeden önce ajandandaki görevleri bitirmeye özen göster. Paylaşımlarında yapıcı ve gerçekçi kalarak dostluklarını sağlam temellere taşıyabilirsin.",
+   "motivation": "Ortak niyet yolları açar.",
+   "basis": "Güneş 11. evine geçerken 3. evindeki Ay, Jüpiter ile kare açı yapıyor.",
+   "sky_events": [
+    "Güneş bugün Oğlak'a geçiyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 29°29'",
+    "Ay Boğa'da 21°43'",
+    "Merkür Yay'da 23°07'",
+    "Venüs Akrep'te 13°21'",
+    "Mars Başak'ta 8°04'",
+    "Jüpiter Aslan'da 26°54' ℞",
+    "Satürn Koç'ta 8°01'",
+    "Uranüs İkizler'de 2°39' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°02'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

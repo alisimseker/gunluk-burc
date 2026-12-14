@@ -1,34 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-13T12:07:27+03:00",
+ "updated": "2026-12-14T03:52:20+03:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "focus": "İş ve Paylaşım",
-   "short": "Çalışma düzenindeki pratik hamleler ortak paylaşımları rahatlatıyor.",
-   "text": "İşlerini düzene koyarken gösterdiğin titizlik, ortak kaynaklar veya bütçe meselelerinde elini güçlendiriyor. Günlük koşturmacanın detaylarını organize etmek, üzerinde baskı yaratan maddi ya da duygusal yükleri hafifletebilir. Ertelediğin bir dosya veya hesap varsa, pratik bir yaklaşımla ele alarak sonuca ulaştırabilirsin. Akşama doğru hedeflerinden arkadaş çevrene kayan odağınla birlikte biraz nefes al.",
-   "motivation": "Titiz emek yükleri hafifletir.",
-   "basis": "8. evindeki Venüs ile 6. evindeki Mars arasındaki altmışlık açı kesinleşiyor.",
-   "sky_events": [
-    "Ay bugün Kova'ya geçiyor.",
-    "Venüs ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 20°20'",
-    "Ay Oğlak'ta 26°30'",
-    "Merkür Yay'da 9°11'",
-    "Venüs Akrep'te 5°44'",
-    "Mars Başak'ta 5°44'",
-    "Jüpiter Aslan'da 27°01'",
-    "Satürn Koç'ta 7°55'",
-    "Uranüs İkizler'de 2°59' ℞",
-    "Neptün Koç'ta 1°36' ℞",
-    "Plüton Kova'da 3°48'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-13",
    "focus": "Sosyal dayanışma",
@@ -231,6 +205,31 @@
     "Uranüs İkizler'de 2°41' ℞",
     "Neptün Koç'ta 1°37'",
     "Plüton Kova'da 4°01'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-21",
+   "focus": "Mesleki Rota",
+   "short": "Kariyer hedeflerinde ciddiyetle ilerlerken harcamalarına dikkat et.",
+   "text": "Hedeflerine odaklanırken kariyer basamaklarındaki ciddiyetin artıyor; Güneş bugün 10. evine geçiş yapıyor. Boğa'daki Ay'ın Jüpiter ile sert teması ise bütçeni ya da heveslerini gereğinden fazla büyütme riskine işaret ediyor. Bugün büyük taahhütlere girmeden önce mevcut kaynaklarını dürüstçe tartmalısın. Somut ve uygulanabilir bir yol haritası çizerek adımlarını sağlamlaştır.",
+   "motivation": "Planlı ilerleyiş güveni pekiştirir.",
+   "basis": "Güneş bugün 10. evine geçiş yapıyor ve Ay ile Jüpiter kare açıda.",
+   "sky_events": [
+    "Güneş bugün Oğlak'a geçiyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Yay'da 29°29'",
+    "Ay Boğa'da 21°43'",
+    "Merkür Yay'da 23°07'",
+    "Venüs Akrep'te 13°21'",
+    "Mars Başak'ta 8°04'",
+    "Jüpiter Aslan'da 26°54' ℞",
+    "Satürn Koç'ta 8°01'",
+    "Uranüs İkizler'de 2°39' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°02'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

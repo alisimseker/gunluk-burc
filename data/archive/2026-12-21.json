@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-14T03:52:20+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Yay'da 29°29'",
+   "Ay Boğa'da 21°43'",
+   "Merkür Yay'da 23°07'",
+   "Venüs Akrep'te 13°21'",
+   "Mars Başak'ta 8°04'",
+   "Jüpiter Aslan'da 26°54' ℞",
+   "Satürn Koç'ta 8°01'",
+   "Uranüs İkizler'de 2°39' ℞",
+   "Neptün Koç'ta 1°38'",
+   "Plüton Kova'da 4°02'"
+  ],
+  "events": [
+   "Güneş bugün Oğlak'a geçiyor.",
+   "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Büyüyen Ay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Mesleki Rota",
+   "short": "Kariyer hedeflerinde ciddiyetle ilerlerken harcamalarına dikkat et.",
+   "text": "Hedeflerine odaklanırken kariyer basamaklarındaki ciddiyetin artıyor; Güneş bugün 10. evine geçiş yapıyor. Boğa'daki Ay'ın Jüpiter ile sert teması ise bütçeni ya da heveslerini gereğinden fazla büyütme riskine işaret ediyor. Bugün büyük taahhütlere girmeden önce mevcut kaynaklarını dürüstçe tartmalısın. Somut ve uygulanabilir bir yol haritası çizerek adımlarını sağlamlaştır.",
+   "motivation": "Planlı ilerleyiş güveni pekiştirir.",
+   "basis": "Güneş bugün 10. evine geçiş yapıyor ve Ay ile Jüpiter kare açıda."
+  },
+  "boga": {
+   "focus": "Ufuk Tazelemek",
+   "short": "Kendi isteklerini savunurken abartılı beklentilerden uzak kal.",
+   "text": "Yeni bilgiler edinmek ve hayata daha geniş bir pencereden bakmak isteyeceğin bir gün; Güneş bugün 9. evine adım atıyor. Burcundaki Ay'ın Jüpiter ile yaptığı kare, ailevi beklentilerle kendi arzuların arasında tepkilerini büyütmene yol açabilir. Haklılığını kanıtlamak yerine olaylara sağduyuyla yaklaşmayı seç. Kısa bir yürüyüşle zihnini toparlamak bakışını rahatlatacaktır.",
+   "motivation": "Ölçülü bakış ufku berraklaştırır.",
+   "basis": "Güneş 9. evine geçerken burcundaki Ay, Jüpiter ile kare açı yapıyor."
+  },
+  "ikizler": {
+   "focus": "Zihni Yatıştırmak",
+   "short": "Kalabalıktan sıyrılıp iç muhasebeni sakince tamamlamaya odaklan.",
+   "text": "Duygusal ve finansal paylaşımlarını derinlemesine masaya yatırman gereken bir eşiktesin; Güneş 8. evine geçiyor. Geri plandaki Ay'ın Jüpiter ile girdiği zorlayıcı temas, zihninde dönüp duran haberleri veya konuşmaları büyütebilir. Her duyduğun söze anında yanıt vermek zorunda değilsin. Bugün biraz geri çekilip sadece kendi önceliklerine odaklanmak iç dengeni korumanı sağlar.",
+   "motivation": "Sessiz zihin gerçeği fısıldar.",
+   "basis": "Ay 12. evinde yer alırken 3. evindeki Jüpiter ile kare açı oluşturuyor."
+  },
+  "yengec": {
+   "focus": "Ortak Paydalar",
+   "short": "İkili ilişkilerinde gerçekçi kal, harcamalarda sınırlarını gözet.",
+   "text": "İkili ilişkilerinde ve ortaklıklarda ciddiyet arayışı belirginleşiyor; Güneş karşıt burcuna geçiş yapıyor. Boğa'daki Ay'ın Jüpiter ile karşı karşıya geldiği bu gün, arkadaş ortamındaki harcamalarda aşırılığa kaçma meyli yaratabilir. Değerini maddi cömertlikle ispatlamaya kalkışmadan samimi bir duruş sergile. Birlikte aldığınız kararları netleştirerek ilerlemek en sağlıklı yol olacaktır.",
+   "motivation": "Dengeli paylaşım bağı sağlamlaştırır.",
+   "basis": "Güneş 7. evine adım atarken 11. evindeki Ay, Jüpiter ile kare açı kuruyor."
+  },
+  "aslan": {
+   "focus": "Gündelik Düzen",
+   "short": "Mesleki hedeflerin yükselirken günlük işlerinde abartıdan sakın.",
+   "text": "Günlük sorumluluklarını sıraya koyup çalışma ortamında somut bir intizam kurma vaktindesin; Güneş 6. evine adım atıyor. Tepe noktanı aydınlatan Ay'ın burcundaki Jüpiter ile kurduğu gergin temas, kendine aşırı yüklenme veya gurur yapma eğilimi doğurabilir. Hepsini aynı anda bitirmeye çalışmak yerine işlerini önem sırasına koy. Gün içinde bedenine dinlenme payı bırakmak verimini koruyacaktır.",
+   "motivation": "Alçakgönüllü duruş saygınlığı büyütür.",
+   "basis": "Güneş 6. evine girerken tepe noktandaki Ay, burcundaki Jüpiter ile kare yapıyor."
+  },
+  "basak": {
+   "focus": "Yaratıcı Şevk",
+   "short": "İlhamını disiplinle birleştir, gizli kaygılara kapılmadan üret.",
+   "text": "Yaratıcı projelerin ve hobilerin için daha verimli bir dönemin kapısı aralanıyor; Güneş 5. evine geçiş yapıyor. Boğa'daki Ay'ın Jüpiter ile gerilimli açısı, kafanda kurduğun görünmez endişelerin neşeni gölgelemesine sebep olabilir. Mars kendi burcunda ilerlerken elindeki işi mükemmelleştirmek için gereken güce sahipsin. Kendine gereksiz kısıtlamalar koymadan somut bir şeyler üretmeye odaklan.",
+   "motivation": "İçten heves üretime dönüşür.",
+   "basis": "Güneş 5. evine geçerken 9. evindeki Ay ile Jüpiter arasında kare açı gerçekleşiyor."
+  },
+  "terazi": {
+   "focus": "Aile ve Güven",
+   "short": "Yuva sıcaklığını korurken arkadaş ortamındaki masraflara dikkat et.",
+   "text": "Ev ortamındaki düzeni sağlamlaştırmak ve sevdiklerinle güven tazelemek bugün önceliğin haline geliyor; Güneş 4. evine yerleşiyor. Derin sularda gezen Ay'ın Jüpiter ile yaptığı kare ise sosyal çevrenle ortak bütçeler arasında abartılı beklentiler yaratabilir. Kendi sınırlarını net çizerek gereksiz maddi yükümlülüklerden uzak durmalısın. Yaşam alanında sadeleşmeye gitmek içsel ferahlık bulmanı kolaylaştırır.",
+   "motivation": "Huzurlu kökler güven tazeler.",
+   "basis": "Güneş 4. evine yerleşirken 8. evindeki Ay, Jüpiter ile kare açı oluşturuyor."
+  },
+  "akrep": {
+   "focus": "Diyalog Köprüleri",
+   "short": "İkili ilişkilerinde büyük iddialardan kaçın, net iletişimi seç.",
+   "text": "Kardeşler, komşular veya iş arkadaşlarınla kurduğun temaslarda netlik arayışı artıyor; Güneş 3. evine geçiyor. Yedinci evindeki Ay'ın Jüpiter ile gergin teması, ortaklıklarda haklılık çatışmalarına zemin hazırlayabilir. Burcunda duran Venüs sana zaten doğal bir çekicilik katıyor; bu yüzden sözlerini sakin ve yumuşak seç. Karşındakini gerçekten dinleyerek anlaşmazlıkları başlamadan çözebilirsin.",
+   "motivation": "Samimi dinleyiş mesafeleri eritir.",
+   "basis": "Güneş 3. evine geçerken 7. evindeki Ay, Jüpiter ile kare açı yapıyor."
+  },
+  "yay": {
+   "focus": "Maddi Tedbir",
+   "short": "Kazançlarını artırma isteğin yükselirken iş yükünü abartma.",
+   "text": "Maddi kazanımlarını ve sahip olduğun değerleri koruma isteğin belirginleşiyor; Güneş 2. evine geçiş yapıyor. Çalışma alanındaki Ay'ın Jüpiter ile oluşturduğu kare açı, gündelik işlerde her şeye yetişme hevesiyle sınırlarını zorlamana yol açabilir. Gerçekçi olmayan projelere kalkışmak yerine bütçeni ve mevcut görevlerini sağlama al. Pratik adımlarla ilerlemek telaşı ortadan kaldırır.",
+   "motivation": "Basiretli yaklaşım emeği korur.",
+   "basis": "Güneş 2. evine adım atarken 6. evindeki Ay, Jüpiter ile dik açı kuruyor."
+  },
+  "oglak": {
+   "focus": "Bireysel Başlangıç",
+   "short": "Güneş burcuna geçerken keyfi harcamalarda ölçülü kalmaya bak.",
+   "text": "Kendi döngünü başlatıyorsun; Güneş bugün burcuna geçerek hedeflerine güçlü bir kararlılık katıyor. Yaratıcı alandaki Ay'ın Jüpiter ile kurduğu kare açı, eğlenceye veya riskli girişimlere gereğinden fazla kaynak ayırma isteği uyandırabilir. Yeni bir döneme girerken öz disiplinini kaybetmeden uzun vadeli planlarını masaya yatır. Kendine duyduğun güveni sakin adımlarla somutlaştır.",
+   "motivation": "Öz disiplin yolu aydınlatır.",
+   "basis": "Güneş burcuna giriş yaparken 5. evindeki Ay, Jüpiter ile kare açı yapıyor."
+  },
+  "kova": {
+   "focus": "Hane Huzuru",
+   "short": "İç dünyana çekilip dinlenirken evdeki tartışmaları büyütme.",
+   "text": "Biraz geriye çekilip zihnini dinlendirmek ve iç dünyana kulak vermek isteyeceğin bir zaman dilimi başlıyor; Güneş 12. evine giriyor. Ev ve yuva alanındaki Ay'ın ilişkiler alanındaki Jüpiter ile yaptığı kare açı, ortaklıklarda veya evlilikte pireyi deve yapma riskini doğurabilir. Tartışmalarda ısrarcı olmak yerine kendine sessiz bir köşe yaratıp zihnini dinlendir. Sakin kalarak olayların doğal akışında çözülmesine izin ver.",
+   "motivation": "Sakin alan dinginlik aşılar.",
+   "basis": "Güneş 12. evine girerken 4. evindeki Ay, Jüpiter ile kare açı oluşturuyor."
+  },
+  "balik": {
+   "focus": "Gelecek Planları",
+   "short": "Dostlarınla hedeflerini konuşurken günlük işlerini aksatma.",
+   "text": "Geleceğe dair umutlarını ve arkadaş gruplarındaki bağlarını güçlendireceğin bir döneme adım atıyorsun; Güneş 11. evine geçiyor. İletişim alanındaki Ay'ın Jüpiter ile kurduğu kare açı, rutin işlerin getirdiği yükler yüzünden fikirlerinde abartılı çıkışlara yol açabilir. Büyük sözler vermeden önce ajandandaki görevleri bitirmeye özen göster. Paylaşımlarında yapıcı ve gerçekçi kalarak dostluklarını sağlam temellere taşıyabilirsin.",
+   "motivation": "Ortak niyet yolları açar.",
+   "basis": "Güneş 11. evine geçerken 3. evindeki Ay, Jüpiter ile kare açı yapıyor."
+  }
+ }
+}
