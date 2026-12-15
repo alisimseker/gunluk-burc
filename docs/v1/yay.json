@@ -1,37 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-14T12:30:58+03:00",
+ "updated": "2026-12-15T09:44:14+03:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "focus": "Fikir alışverişi",
-   "short": "Zihnindeki projeleri doğrudan kelimelere dökerek net adımlar atabilirsin.",
-   "text": "3. evindeki Ay ile kendi burcundaki Merkür arasındaki sekstil açı, kendini sözlü ve yazılı olarak berrak şekilde anlatmanı sağlıyor. Yakın çevrenle geliştirdiğin projelerde 5. evindeki Satürn'ün desteğiyle uzun vadeli planlar yapabilirsin. 12. evindeki Venüs'ün karesi içsel şüpheler uyandırsa da 7. evindeki Uranüs ikili görüşmelerde canlandırıcı sürprizler getirecektir. Kafandaki fikirleri ertelemeden kağıda dök.",
-   "motivation": "Açık zihninle doğru sözü bul.",
-   "basis": "Ay 3. evinde Kova'da, 1. evindeki Merkür ile altmışlık açıda.",
-   "sky_events": [
-    "Jüpiter bugün retro hareketine başlıyor.",
-    "Neptün bugün düz harekete geçiyor.",
-    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 21°21'",
-    "Ay Kova'da 8°19'",
-    "Merkür Yay'da 10°43'",
-    "Venüs Akrep'te 6°31'",
-    "Mars Başak'ta 6°01'",
-    "Jüpiter Aslan'da 27°01' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°57' ℞",
-    "Neptün Koç'ta 1°36'",
-    "Plüton Kova'da 3°50'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-14",
    "focus": "Sözlü Paylaşımlar",
@@ -230,6 +201,34 @@
     "Uranüs İkizler'de 2°39' ℞",
     "Neptün Koç'ta 1°38'",
     "Plüton Kova'da 4°02'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-22",
+   "focus": "Ortaklık Dengesi",
+   "short": "İlişkilerinde yapıcı ve olgun bir tutum sergileyerek uzlaşma sağlayabilirsin.",
+   "text": "İkili ilişkilerin ve iş ortaklıklarının öne çıktığı bir gün yaşayabilirsin. Yaratıcı projelerine vereceğin disiplinli emek, birlikteliklerine ciddiyet ve güven katacak. İş hayatındaki üstlerinle veya sorumluluklarınla ilgili çatışmalara girmemeye özen göstermelisin. Partnerinle veya bir iş arkadaşınla bir araya gelip planlarını net bir dille konuşabilirsin.",
+   "motivation": "Bağlarını ciddiyet ve özenle kur.",
+   "basis": "Ay 7. evinde, Satürn ile altmışlık açıda.",
+   "sky_events": [
+    "Ay bugün İkizler'e geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 0°30'",
+    "Ay İkizler'de 6°34'",
+    "Merkür Yay'da 24°40'",
+    "Venüs Akrep'te 14°15'",
+    "Mars Başak'ta 8°17'",
+    "Jüpiter Aslan'da 26°52' ℞",
+    "Satürn Koç'ta 8°02'",
+    "Uranüs İkizler'de 2°37' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°04'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

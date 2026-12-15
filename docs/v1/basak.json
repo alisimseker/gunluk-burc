@@ -1,37 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-14T12:30:58+03:00",
+ "updated": "2026-12-15T09:44:14+03:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "focus": "Günlük verimlilik",
-   "short": "Çalışma temponu sıradışı yöntemlerle hızlandırıp düzene kavuşturabilirsin.",
-   "text": "6. evindeki Ay, gündelik işlerini organize ederken sıra dışı metotlar denemeni kolaylaştırıyor. 10. evindeki Uranüs ile kurulan üçgen açı, mesleki rutinlerinde pratik kısayollar keşfetmeni sağlıyor. 3. evindeki Venüs ile oluşan kare açı, kardeşler ya da komşularla iletişimde aceleci yargılardan kaçınman gerektiğini hatırlatıyor. Eline aldığın işi sadeleştirerek gününü hafiflet.",
-   "motivation": "Pratik zekanla rutinlerini hafiflet.",
-   "basis": "Ay 6. evinde Kova'da, 10. evindeki Uranüs ile üçgen açıda.",
-   "sky_events": [
-    "Jüpiter bugün retro hareketine başlıyor.",
-    "Neptün bugün düz harekete geçiyor.",
-    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 21°21'",
-    "Ay Kova'da 8°19'",
-    "Merkür Yay'da 10°43'",
-    "Venüs Akrep'te 6°31'",
-    "Mars Başak'ta 6°01'",
-    "Jüpiter Aslan'da 27°01' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°57' ℞",
-    "Neptün Koç'ta 1°36'",
-    "Plüton Kova'da 3°50'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-14",
    "focus": "Çalışma Akışı",
@@ -230,6 +201,34 @@
     "Uranüs İkizler'de 2°39' ℞",
     "Neptün Koç'ta 1°38'",
     "Plüton Kova'da 4°02'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-22",
+   "focus": "Toplumsal Duruş",
+   "short": "Kariyerinde öne çıkarken sabırsız tutumlardan uzak durmaya çalış.",
+   "text": "Kariyerinde ve görünür hedeflerinde dikkatleri üzerine çekiyorsun. Kendi kişisel arzularınla iş hayatının gerekleri arasında ani gerilimler doğabilir, tepkilerini kontrol etmelisin. Finansal yükümlülükleri ciddiyetle ele alarak itibarını koruyabilirsin. Gün bitmeden tamamlaman gereken bir işi bitirip rahat bir nefes alabilirsin.",
+   "motivation": "Dengeli tavrınla farkını göster.",
+   "basis": "Ay 10. evinde, Mars ile kare açıda.",
+   "sky_events": [
+    "Ay bugün İkizler'e geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 0°30'",
+    "Ay İkizler'de 6°34'",
+    "Merkür Yay'da 24°40'",
+    "Venüs Akrep'te 14°15'",
+    "Mars Başak'ta 8°17'",
+    "Jüpiter Aslan'da 26°52' ℞",
+    "Satürn Koç'ta 8°02'",
+    "Uranüs İkizler'de 2°37' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°04'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

@@ -1,37 +1,8 @@
 {
  "sign": "terazi",
  "name": "Terazi",
- "updated": "2026-12-14T12:30:58+03:00",
+ "updated": "2026-12-15T09:44:14+03:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "focus": "Yaratıcı uğraşlar",
-   "short": "Sanatsal fikirlerini ve hobilerini ciddiyetle hayata geçirebilirsin.",
-   "text": "5. evindeki Ay, üretkenliğini ve neşeni artıran projelere odaklanmanı destekliyor. 7. evindeki Satürn ile kurulan sekstil açı, partnerinle ya da güvendiğin biriyle sağlam ortak kararlar almanı sağlıyor. 2. evindeki Venüs karesi keyfi harcamalara işaret etse de 3. evindeki Merkür ile kurulan uyumlu akış doğru adımlar atmana zemin hazırlıyor. Kendine zaman ayırıp içindeki özgün yetenekleri somutlaştır.",
-   "motivation": "Yaratıcı kıvılcımını disiplinle birleştir.",
-   "basis": "Ay 5. evinde Kova'da, 7. evindeki Satürn ile altmışlık açıda.",
-   "sky_events": [
-    "Jüpiter bugün retro hareketine başlıyor.",
-    "Neptün bugün düz harekete geçiyor.",
-    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 21°21'",
-    "Ay Kova'da 8°19'",
-    "Merkür Yay'da 10°43'",
-    "Venüs Akrep'te 6°31'",
-    "Mars Başak'ta 6°01'",
-    "Jüpiter Aslan'da 27°01' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°57' ℞",
-    "Neptün Koç'ta 1°36'",
-    "Plüton Kova'da 3°50'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-14",
    "focus": "İlham Dolu Sohbetler",
@@ -230,6 +201,34 @@
     "Uranüs İkizler'de 2°39' ℞",
     "Neptün Koç'ta 1°38'",
     "Plüton Kova'da 4°02'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-22",
+   "focus": "Ufuk Genişliği",
+   "short": "Farklı bakış açıları kazanırken ilişkilerinde sağlam adımlar atabilirsin.",
+   "text": "Yeni şeyler öğrenmek ve inançlarını tazelemek arzusu ön plana çıkabilir. İkili ilişkilerinde ciddiyetle alınan kararlar sana uzun vadeli bir bakış açısı sunacaktır. Arka planda biriken huzursuzlukları büyütmek yerine planlarına odaklanmak fayda getirir. Merak ettiğin bir konuda bir makale veya kitap okuyarak gününü zenginleştirebilirsin.",
+   "motivation": "Zihnini geniş ufuklara aç.",
+   "basis": "Ay 9. evinde, Satürn ile altmışlık açıda.",
+   "sky_events": [
+    "Ay bugün İkizler'e geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 0°30'",
+    "Ay İkizler'de 6°34'",
+    "Merkür Yay'da 24°40'",
+    "Venüs Akrep'te 14°15'",
+    "Mars Başak'ta 8°17'",
+    "Jüpiter Aslan'da 26°52' ℞",
+    "Satürn Koç'ta 8°02'",
+    "Uranüs İkizler'de 2°37' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°04'"
    ],
    "moon_phase": "Büyüyen Ay"
   }

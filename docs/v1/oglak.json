@@ -1,37 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-14T12:30:58+03:00",
+ "updated": "2026-12-15T09:44:14+03:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "focus": "Bütçe disiplini",
-   "short": "Maddi kaynaklarını güvenceye almak için ev harcamalarını gözden geçirmelisin.",
-   "text": "Maddi güvenceni ve kişisel kazançlarını temsil eden 2. evinde ilerleyen Ay, harcama alışkanlıklarına odaklanmanı istiyor. 4. evindeki yönetici gezegenin Satürn ile kurduğu sekstil açı, yaşam alanınla ilgili giderleri daha sorumlu biçimde dengelemeni sağlıyor. 11. evindeki Venüs'ün karesi grup etkinliklerinde gereksiz bütçe çıkışları yaratabilir. 6. evindeki Uranüs üçgeninden destek alarak çalışma düzenindeki verimi artırabilirsin.",
-   "motivation": "Somut adımlarınla güvenliğini inşa et.",
-   "basis": "Ay 2. evinde Kova'da, 4. evindeki Satürn ile altmışlık açıda.",
-   "sky_events": [
-    "Jüpiter bugün retro hareketine başlıyor.",
-    "Neptün bugün düz harekete geçiyor.",
-    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 21°21'",
-    "Ay Kova'da 8°19'",
-    "Merkür Yay'da 10°43'",
-    "Venüs Akrep'te 6°31'",
-    "Mars Başak'ta 6°01'",
-    "Jüpiter Aslan'da 27°01' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°57' ℞",
-    "Neptün Koç'ta 1°36'",
-    "Plüton Kova'da 3°50'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-14",
    "focus": "Gizli Güç ve Kaynaklar",
@@ -230,6 +201,34 @@
     "Uranüs İkizler'de 2°39' ℞",
     "Neptün Koç'ta 1°38'",
     "Plüton Kova'da 4°02'"
+   ],
+   "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-22",
+   "focus": "Rutin Disiplini",
+   "short": "Günlük işlerini planlı bir sıraya koyarak zihnini rahatlatabilirsin.",
+   "text": "Günlük koşturmacan ve çalışma alanın hareket kazanıyor. Ev ve aile hayatında kurduğun sağlam düzen, işlerini organize ederken sana pratiklik kazandıracaktır. Uzaklarla ilgili veya hukuki konulardaki pürüzlere takılmadan işlerini tamamlamaya bakmalısın. Çalışma masanı toparlayıp yapılacaklar listeni yenileyerek günü verimli kılabilirsin.",
+   "motivation": "Düzenli gayretle ilerlemeyi seç.",
+   "basis": "Ay 6. evinde, Satürn ile altmışlık açıda.",
+   "sky_events": [
+    "Ay bugün İkizler'e geçiyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 0°30'",
+    "Ay İkizler'de 6°34'",
+    "Merkür Yay'da 24°40'",
+    "Venüs Akrep'te 14°15'",
+    "Mars Başak'ta 8°17'",
+    "Jüpiter Aslan'da 26°52' ℞",
+    "Satürn Koç'ta 8°02'",
+    "Uranüs İkizler'de 2°37' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°04'"
    ],
    "moon_phase": "Büyüyen Ay"
   }
