@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-16T07:22:08+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 1°32'",
+   "Ay İkizler'de 21°43'",
+   "Merkür Yay'da 26°14'",
+   "Venüs Akrep'te 15°10'",
+   "Mars Başak'ta 8°29'",
+   "Jüpiter Aslan'da 26°50' ℞",
+   "Satürn Koç'ta 8°04'",
+   "Uranüs İkizler'de 2°35' ℞",
+   "Neptün Koç'ta 1°38'",
+   "Plüton Kova'da 4°06'"
+  ],
+  "events": [
+   "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
+   "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Dolunay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Vizyoner Fikirler",
+   "short": "Yeni fikirlerini paylaşırken aşırı beklentilere girmeden somut adımlar at.",
+   "text": "Uzak hedeflerin ya da eğitim planların konusunda zihnin bugün oldukça hevesli çalışıyor. Aklına gelen heyecan verici projeleri hemen uygulamaya koymak isteyebilirsin; fakat kariyerindeki sorumluluklarınla kişisel beklentilerin çatışabilir. Gerçekçi kalıp adımlarını aceleye getirmemek işlerini kolaylaştırır. İlham veren fikirlerini bir kenara not et ve gün içinde güvendiğin biriyle paylaşarak netleştir.",
+   "motivation": "Fikrini tart, hevesini diri tut.",
+   "basis": "9. evindeki Merkür ile 5. evindeki Jüpiter arasındaki üçgen açı."
+  },
+  "boga": {
+   "focus": "Aile İçi Anlaşmalar",
+   "short": "Ortak bütçelerde iyimserliği elden bırakmadan detayları net konuş.",
+   "text": "Hane içindeki ortak bütçe ya da borç-alacak konularında çözümsüz gibi duran meseleleri tatlıya bağlayabileceğin bir akış var. Konuşurken iyi niyetli yaklaşımlar kapıları aralar, ancak geleceğe dair varsayımlarla hareket etmek yanıltıcı olabilir. Elindeki somut verilere sadık kalarak harcamalarını planla. Akşam saatlerinde gereksiz masrafları gözden geçirmek sana ferahlık sağlayacaktır.",
+   "motivation": "Açık söz gerçek güven yaratır.",
+   "basis": "8. evindeki Merkür ile 4. evindeki Jüpiter arasındaki üçgen açı."
+  },
+  "ikizler": {
+   "focus": "Açık Diyalog",
+   "short": "İkili ilişkilerde kurduğun yapıcı diyaloglar pürüzleri hızla çözer.",
+   "text": "Partnerinle ya da iş birliği yaptığın kişilerle konuşmaların bugün çok daha akıcı ve yapıcı ilerleyebilir. Fikirlerini aktarırken sergilediğin neşeli tavır, karşı tarafın katı tutumunu yumuşatacaktır. Yine de ortak maddi paylaşımlarda ya da geleceğe dair belirsiz sözlerde temkini elden bırakma. Net, açık ve anlaşılır cümlelerle sınırlarını çizmen herkes için en doğrusu olur.",
+   "motivation": "Tatlı üslup çözümsüzlüğü çözer.",
+   "basis": "7. evindeki Merkür ile 3. evindeki Jüpiter arasındaki üçgen açı."
+  },
+  "yengec": {
+   "focus": "Pratik Çözümler",
+   "short": "Günlük işleri toparlarken zihnini gereksiz kuruntulardan arındır.",
+   "text": "Çalışma ortamındaki pürüzleri çözmek için zihnin oldukça pratik ve çözüm odaklı işliyor. Kazançlarını destekleyecek küçük ama etkili yöntemler geliştirebilirsin. Ancak ortaklıklarda ya da ikili görüşmelerde her duyduğuna hemen inanmaman, sınırlarını koruman önemli. Gün sonunda kendine sakin bir mola verip zihnini dinlendirmek günün yorgunluğunu silip atar.",
+   "motivation": "Zihnini sadeleştir, verimini koru.",
+   "basis": "6. evindeki Merkür ile 2. evindeki Jüpiter arasındaki üçgen açı."
+  },
+  "aslan": {
+   "focus": "Neşeli İlham",
+   "short": "İçindeki yaratıcı coşkuyu paylaşırken günlük rutinlerini ihmal etme.",
+   "text": "Kendini ortaya koyma isteğin ve yaşama duyduğun şevk bugün belirgin şekilde öne çıkıyor. Sanatsal bir hobiye ya da seni mutlu eden bir projeye zaman ayırmak zihnini hafifletecektir. Yine de günlük angaryaların yarattığı dağınıklık konsantrasyonunu bozmasın; görevlerini ertelemeden halletmeye çalış. Sosyal çevrenden alacağın yapıcı geri bildirimler ufkunu tazeleyebilir.",
+   "motivation": "İçindeki şevk emekle taçlansın.",
+   "basis": "5. evindeki Merkür ile burcundaki Jüpiter arasındaki üçgen açı."
+  },
+  "basak": {
+   "focus": "Yuva İçi Barış",
+   "short": "Evdeki konuları sakinlikle masaya yatırmak içsel bir rahatlama sağlar.",
+   "text": "Aile büyükleriyle veya evle ilgili konularda geçmişten gelen bir pürüzü tatlı dille çözüme kavuşturabilirsin. İç dünyanda biriktirdiğin kaygıları bir kenara bırakıp açık yüreklilikle konuşmak sana iyi gelecektir. Yaratıcı uğraşlarında aşırı mükemmeliyetçi olmaktan kaçın ve sınırlarını zorlama. Sade bir akşam sohbeti, gün boyu taşıdığın sorumluluk hissini dağıtmaya yetecektir.",
+   "motivation": "Sükunetle konuşulan her düğüm çözülür.",
+   "basis": "4. evindeki Merkür ile 12. evindeki Jüpiter arasındaki üçgen açı."
+  },
+  "terazi": {
+   "focus": "Zihinsel Paylaşım",
+   "short": "Arkadaşlarınla kurduğun samimi temaslar zihnindeki projeleri canlandırır.",
+   "text": "Yakın çevrenle geliştireceğin sohbetler bugün sana taptaze hevesler aşılayabilir. Bir ekip çalışmasında ya da grup mesajlaşmasında arabulucu ve birleştirici rolünle dikkat çekebilirsin. Ancak aile ortamında ya da evle ilgili konularda bazı belirsizlikler kafanı karıştırabilir; hemen tepki vermek yerine akışı izle. Gün içinde yapacağın kısa bir yürüyüş zihnini hızla toparlayacaktır.",
+   "motivation": "Taze niyetler taze kapılar açar.",
+   "basis": "3. evindeki Merkür ile 11. evindeki Jüpiter arasındaki üçgen açı."
+  },
+  "akrep": {
+   "focus": "Kazanç Stratejisi",
+   "short": "Emeklerinin karşılığını talep ederken sağlam verilerle ilerle.",
+   "text": "Bütçeni ilgilendiren konularda mesleki üstlerinle ya da müşterilerinle yapıcı görüşmeler gerçekleştirebilirsin. Kendine olan inancın, iş anlaşmalarında elini kuvvetlendiriyor; fakat iletişimde netliği koruman ve varsayımlara güvenmemen şart. Günlük temponun getirdiği dalgınlıkları önlemek için yapacaklarını listeleyerek hareket et. Akşamı kendi sessizliğinde planlarına odaklanarak değerlendir.",
+   "motivation": "Sağlam duruş değerini görünür kılar.",
+   "basis": "2. evindeki Merkür ile 10. evindeki Jüpiter arasındaki üçgen açı."
+  },
+  "yay": {
+   "focus": "Cesur İfade",
+   "short": "Sözlerindeki samimiyet ufkunu açacak yeni kapıları aralar.",
+   "text": "Zihninin son derece canlı ve öğrenmeye hevesli olduğu bir gündesin. Fikirlerini dile getirirken yaydığın pozitif hava, çevrendekileri de peşinden sürükleyebilir. Yine de maddi harcamalar veya spekülatif girişimler konusunda temkini elden bırakmamalısın; gerçekçi sınırları gözet. İkili ilişkilerinde dinlemeyi de konuşmak kadar önceliklendirirsen çok daha dengeli sonuçlar elde edersin.",
+   "motivation": "Geniş yürek doğruyu fısıldar.",
+   "basis": "Burcundaki Merkür ile 9. evindeki Jüpiter arasındaki üçgen açı."
+  },
+  "oglak": {
+   "focus": "Zihinsel Arınma",
+   "short": "Beklentilerini sadeleştirip gerçeklere odaklanmak içini ferahlatır.",
+   "text": "Kendine dair koyduğun hedeflerde ya da aile içindeki beklentilerde bir sis perdesi hissedebilirsin. Hayal kırıklığına uğramamak adına olayları olduğu gibi kabullenmek ve büyük adımları ertelemek en sağlıklısı. Perde arkasında yürüttüğün hazırlıklar veya finansal düzenlemeler ise zihnini oldukça rahatlatacak bir seyirde ilerliyor. Günlük işlerini sırayla bitirip akşamı sakin bir köşede dinlenmeye ayır.",
+   "motivation": "Sadeleşen bakış gerçeği berraklaştırır.",
+   "basis": "1. evindeki Güneş ile 4. evindeki Neptün arasındaki kare açı."
+  },
+  "kova": {
+   "focus": "Çevreyle Güç Birliği",
+   "short": "Ortak idealleri paylaştığın insanlarla samimi bağlar kurabilirsin.",
+   "text": "Arkadaş grupların veya dahil olduğun topluluklar içinde yapıcı konuşmalar gerçekleştirmek için harika bir akış var. İkili ilişkilerinde karşılıklı güveni tazeleyen sohbetler geleceğe dönük planlarını güçlendirebilir. Fakat arka planda dönen dedikodulara ya da belirsiz söylentilere prim vermemelisin. Sezgilerini pratik mantığınla dengelediğinde zihinsel netliğini çok daha kolay korursun.",
+   "motivation": "Birlikte konuşulan söz yol açar.",
+   "basis": "11. evindeki Merkür ile 7. evindeki Jüpiter arasındaki üçgen açı."
+  },
+  "balik": {
+   "focus": "Mesleki Fırsatlar",
+   "short": "İş ortamında sergileyeceğin yapıcı tavır yeni kapıları aralar.",
+   "text": "Mesleki hedeflerin doğrultusunda üstlerinle ya da çalışma arkadaşlarınla kuracağın temaslar oldukça verimli geçebilir. Rutinlerini organize etmek ve işleri kolaylaştıran yöntemler bulmak elini güçlendirecektir. Ancak arkadaş ortamlarında maddi konularla ilgili belirsiz durumlara karşı uyanık olmalı, hesapsız sözler vermemelisin. Evine döndüğünde huzurlu bir ortam yaratarak günün zihinsel yükünü hafiflet.",
+   "motivation": "Özenli çaba takdir toplar.",
+   "basis": "10. evindeki Merkür ile 6. evindeki Jüpiter arasındaki üçgen açı."
+  }
+ }
+}

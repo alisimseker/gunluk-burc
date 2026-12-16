@@ -1,32 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-15T18:26:32+03:00",
+ "updated": "2026-12-16T07:22:08+03:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "focus": "Sözlü Paylaşımlar",
-   "short": "Merak ettiğin konuları öğrenmek ve aktarmak için zihnin oldukça açık.",
-   "text": "Kendi burcundaki Güneş, üçüncü evindeki Ay ile sekstil açı yaparak dikkatini yakın çevrenle olan bilgi akışına çekiyor. Kendini net bir şekilde ortaya koyarken karşı tarafın fikirlerini de tarafsızca değerlendirebilirsin. Onuncu evindeki Mars ile on ikinci evindeki Venüs arasındaki sekstil açı, mesleğinde arka planda emek verdiğin konuları sağlamlaştırıyor. Uzun zamandır ertelediğin bir yazışmayı veya kısa görüşmeyi bugün hallet.",
-   "motivation": "Açık fikirler taze yollar açar.",
-   "basis": "Birinci evindeki Güneş ile üçüncü evindeki Ay arasındaki sekstil açı bugün kesinleşiyor.",
-   "sky_events": [
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 22°22'",
-    "Ay Kova'da 20°11'",
-    "Merkür Yay'da 12°15'",
-    "Venüs Akrep'te 7°19'",
-    "Mars Başak'ta 6°18'",
-    "Jüpiter Aslan'da 27°01' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°55' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°51'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-15",
    "focus": "Hane İçi Denge",
@@ -231,6 +207,32 @@
     "Plüton Kova'da 4°04'"
    ],
    "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-23",
+   "focus": "Cesur İfade",
+   "short": "Sözlerindeki samimiyet ufkunu açacak yeni kapıları aralar.",
+   "text": "Zihninin son derece canlı ve öğrenmeye hevesli olduğu bir gündesin. Fikirlerini dile getirirken yaydığın pozitif hava, çevrendekileri de peşinden sürükleyebilir. Yine de maddi harcamalar veya spekülatif girişimler konusunda temkini elden bırakmamalısın; gerçekçi sınırları gözet. İkili ilişkilerinde dinlemeyi de konuşmak kadar önceliklendirirsen çok daha dengeli sonuçlar elde edersin.",
+   "motivation": "Geniş yürek doğruyu fısıldar.",
+   "basis": "Burcundaki Merkür ile 9. evindeki Jüpiter arasındaki üçgen açı.",
+   "sky_events": [
+    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 1°32'",
+    "Ay İkizler'de 21°43'",
+    "Merkür Yay'da 26°14'",
+    "Venüs Akrep'te 15°10'",
+    "Mars Başak'ta 8°29'",
+    "Jüpiter Aslan'da 26°50' ℞",
+    "Satürn Koç'ta 8°04'",
+    "Uranüs İkizler'de 2°35' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°06'"
+   ],
+   "moon_phase": "Dolunay"
   }
  ]
 }

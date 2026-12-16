@@ -1,32 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-15T18:26:32+03:00",
+ "updated": "2026-12-16T07:22:08+03:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "focus": "Topluluk Bağı",
-   "short": "Bireysel amaçlarını dostlarının hedefleriyle aynı çizgide buluşturabilirsin.",
-   "text": "Kendi burcunda ilerleyen Ay, on birinci evindeki Güneş ile bugün tam sekstil açı kuruyor. Kendini dış dünyaya net biçimde yansıtabilir, içinde bulunduğun topluluklarla ortak amaçlar etrafında birleşebilirsin. Kariyer evindeki Venüs ile sekizinci evindeki Mars arasındaki destekleyici açı da sorumluluklarını titizlikle yönetmene yardım ediyor. Bir ekip çalışmasında kendi duruşunu netleştirerek inisiyatif alabilirsin.",
-   "motivation": "Birlikten doğan bilinç adımı netleştirir.",
-   "basis": "On birinci evindeki Güneş ile birinci evindeki Ay arasındaki sekstil açı bugün kesinleşiyor.",
-   "sky_events": [
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 22°22'",
-    "Ay Kova'da 20°11'",
-    "Merkür Yay'da 12°15'",
-    "Venüs Akrep'te 7°19'",
-    "Mars Başak'ta 6°18'",
-    "Jüpiter Aslan'da 27°01' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°55' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°51'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-15",
    "focus": "Bütçe Dengesi",
@@ -231,6 +207,32 @@
     "Plüton Kova'da 4°04'"
    ],
    "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-23",
+   "focus": "Çevreyle Güç Birliği",
+   "short": "Ortak idealleri paylaştığın insanlarla samimi bağlar kurabilirsin.",
+   "text": "Arkadaş grupların veya dahil olduğun topluluklar içinde yapıcı konuşmalar gerçekleştirmek için harika bir akış var. İkili ilişkilerinde karşılıklı güveni tazeleyen sohbetler geleceğe dönük planlarını güçlendirebilir. Fakat arka planda dönen dedikodulara ya da belirsiz söylentilere prim vermemelisin. Sezgilerini pratik mantığınla dengelediğinde zihinsel netliğini çok daha kolay korursun.",
+   "motivation": "Birlikte konuşulan söz yol açar.",
+   "basis": "11. evindeki Merkür ile 7. evindeki Jüpiter arasındaki üçgen açı.",
+   "sky_events": [
+    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 1°32'",
+    "Ay İkizler'de 21°43'",
+    "Merkür Yay'da 26°14'",
+    "Venüs Akrep'te 15°10'",
+    "Mars Başak'ta 8°29'",
+    "Jüpiter Aslan'da 26°50' ℞",
+    "Satürn Koç'ta 8°04'",
+    "Uranüs İkizler'de 2°35' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°06'"
+   ],
+   "moon_phase": "Dolunay"
   }
  ]
 }

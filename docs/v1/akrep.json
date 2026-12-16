@@ -1,32 +1,8 @@
 {
  "sign": "akrep",
  "name": "Akrep",
- "updated": "2026-12-15T18:26:32+03:00",
+ "updated": "2026-12-16T07:22:08+03:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "focus": "Aile ve Güvence",
-   "short": "Hane içindeki ihtiyaçları bütçeni sarsmadan karşılayabilirsin.",
-   "text": "Dördüncü evindeki Ay, ikinci evinde yer alan Güneş ile sekstil açı kurarak iç dünyanda sağlam bir güvenlik duygusu uyandırıyor. Evin için yapacağın harcamaları makul sınırlar içinde tutabilir, ailenle maddi konularda uzlaşmaya varabilirsin. Burcundaki Venüs ile on birinci evindeki Mars arasındaki uyumlu açı ise arkadaşlarınla ilişkilerinde sana cazip bir pratiklik kazandırıyor. Yaşadığın yerdeki bir eksiği bütçeni aşmadan giderebilirsin.",
-   "motivation": "Sağlam kökler yarınları güvenceye alır.",
-   "basis": "İkinci evindeki Güneş ile dördüncü evindeki Ay arasındaki sekstil açı bugün kesinleşiyor.",
-   "sky_events": [
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 22°22'",
-    "Ay Kova'da 20°11'",
-    "Merkür Yay'da 12°15'",
-    "Venüs Akrep'te 7°19'",
-    "Mars Başak'ta 6°18'",
-    "Jüpiter Aslan'da 27°01' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°55' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°51'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-15",
    "focus": "Kişisel Hevesler",
@@ -231,6 +207,32 @@
     "Plüton Kova'da 4°04'"
    ],
    "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-23",
+   "focus": "Kazanç Stratejisi",
+   "short": "Emeklerinin karşılığını talep ederken sağlam verilerle ilerle.",
+   "text": "Bütçeni ilgilendiren konularda mesleki üstlerinle ya da müşterilerinle yapıcı görüşmeler gerçekleştirebilirsin. Kendine olan inancın, iş anlaşmalarında elini kuvvetlendiriyor; fakat iletişimde netliği koruman ve varsayımlara güvenmemen şart. Günlük temponun getirdiği dalgınlıkları önlemek için yapacaklarını listeleyerek hareket et. Akşamı kendi sessizliğinde planlarına odaklanarak değerlendir.",
+   "motivation": "Sağlam duruş değerini görünür kılar.",
+   "basis": "2. evindeki Merkür ile 10. evindeki Jüpiter arasındaki üçgen açı.",
+   "sky_events": [
+    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 1°32'",
+    "Ay İkizler'de 21°43'",
+    "Merkür Yay'da 26°14'",
+    "Venüs Akrep'te 15°10'",
+    "Mars Başak'ta 8°29'",
+    "Jüpiter Aslan'da 26°50' ℞",
+    "Satürn Koç'ta 8°04'",
+    "Uranüs İkizler'de 2°35' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°06'"
+   ],
+   "moon_phase": "Dolunay"
   }
  ]
 }

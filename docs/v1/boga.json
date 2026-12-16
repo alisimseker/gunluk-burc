@@ -1,32 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-15T18:26:32+03:00",
+ "updated": "2026-12-16T07:22:08+03:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "focus": "Mesleki Rota",
-   "short": "Hedeflerini ortaklaşa yürütülen bütçelerle dengeli biçimde eşleştirebilirsin.",
-   "text": "Kova burcunda yer alan Ay onuncu evini aydınlatırken, sekizinci evindeki Güneş ile kurduğu altmışlık açı iş hayatında kritik bir denge kurmanı sağlıyor. Üzerinde çalıştığın sorumlulukları kaynak yönetimini gözeterek ele alabilirsin. Karşıt burcun Akrep'teki Venüs ile Başak burcundaki Mars arasındaki olumlu açı, ikili diyaloglarda pratik çözümler üretmeni kolaylaştırıyor. Üstlerinle veya ortaklarınla görüşürken net rakamlar üzerinden konuşmak işini rahatlatır.",
-   "motivation": "Hedefe odaklanan plan netlik getirir.",
-   "basis": "Sekizinci evindeki Güneş ile onuncu evindeki Ay arasındaki sekstil açı bugün kesinleşiyor.",
-   "sky_events": [
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 22°22'",
-    "Ay Kova'da 20°11'",
-    "Merkür Yay'da 12°15'",
-    "Venüs Akrep'te 7°19'",
-    "Mars Başak'ta 6°18'",
-    "Jüpiter Aslan'da 27°01' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°55' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°51'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-15",
    "focus": "Sosyal Çevre",
@@ -231,6 +207,32 @@
     "Plüton Kova'da 4°04'"
    ],
    "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-23",
+   "focus": "Aile İçi Anlaşmalar",
+   "short": "Ortak bütçelerde iyimserliği elden bırakmadan detayları net konuş.",
+   "text": "Hane içindeki ortak bütçe ya da borç-alacak konularında çözümsüz gibi duran meseleleri tatlıya bağlayabileceğin bir akış var. Konuşurken iyi niyetli yaklaşımlar kapıları aralar, ancak geleceğe dair varsayımlarla hareket etmek yanıltıcı olabilir. Elindeki somut verilere sadık kalarak harcamalarını planla. Akşam saatlerinde gereksiz masrafları gözden geçirmek sana ferahlık sağlayacaktır.",
+   "motivation": "Açık söz gerçek güven yaratır.",
+   "basis": "8. evindeki Merkür ile 4. evindeki Jüpiter arasındaki üçgen açı.",
+   "sky_events": [
+    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 1°32'",
+    "Ay İkizler'de 21°43'",
+    "Merkür Yay'da 26°14'",
+    "Venüs Akrep'te 15°10'",
+    "Mars Başak'ta 8°29'",
+    "Jüpiter Aslan'da 26°50' ℞",
+    "Satürn Koç'ta 8°04'",
+    "Uranüs İkizler'de 2°35' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°06'"
+   ],
+   "moon_phase": "Dolunay"
   }
  ]
 }

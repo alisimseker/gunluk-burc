@@ -1,32 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-15T18:26:32+03:00",
+ "updated": "2026-12-16T07:22:08+03:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "focus": "Fikir Köprüleri",
-   "short": "Uzak hedeflerini ikili diyalogların desteğiyle somutlaştırabilirsin.",
-   "text": "Dokuzuncu evindeki Ay ile yedinci evindeki Güneş arasındaki sekstil açı, karşı tarafla kurduğun iletişime taze bir soluk getiriyor. Farklı görüşlere açık olmak, ortak bir zeminde buluşmanızı ve yeni planlar yapmanızı kolaylaştırıyor. Günlük işlerindeki detayları toparlamak adına ev ortamındaki pürüzleri çözüme kavuşturabilirsin. Biriyle önemli bir konuyu tartışırken teorik bilgiler yerine uygulanabilir adımlara öncelik ver.",
-   "motivation": "Öğrenmeye açık zihin bağları güçlendirir.",
-   "basis": "Yedinci evindeki Güneş ile dokuzuncu evindeki Ay arasındaki sekstil açı bugün kesinleşiyor.",
-   "sky_events": [
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 22°22'",
-    "Ay Kova'da 20°11'",
-    "Merkür Yay'da 12°15'",
-    "Venüs Akrep'te 7°19'",
-    "Mars Başak'ta 6°18'",
-    "Jüpiter Aslan'da 27°01' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°55' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°51'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-15",
    "focus": "Mesleki Hedefler",
@@ -231,6 +207,32 @@
     "Plüton Kova'da 4°04'"
    ],
    "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-23",
+   "focus": "Açık Diyalog",
+   "short": "İkili ilişkilerde kurduğun yapıcı diyaloglar pürüzleri hızla çözer.",
+   "text": "Partnerinle ya da iş birliği yaptığın kişilerle konuşmaların bugün çok daha akıcı ve yapıcı ilerleyebilir. Fikirlerini aktarırken sergilediğin neşeli tavır, karşı tarafın katı tutumunu yumuşatacaktır. Yine de ortak maddi paylaşımlarda ya da geleceğe dair belirsiz sözlerde temkini elden bırakma. Net, açık ve anlaşılır cümlelerle sınırlarını çizmen herkes için en doğrusu olur.",
+   "motivation": "Tatlı üslup çözümsüzlüğü çözer.",
+   "basis": "7. evindeki Merkür ile 3. evindeki Jüpiter arasındaki üçgen açı.",
+   "sky_events": [
+    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 1°32'",
+    "Ay İkizler'de 21°43'",
+    "Merkür Yay'da 26°14'",
+    "Venüs Akrep'te 15°10'",
+    "Mars Başak'ta 8°29'",
+    "Jüpiter Aslan'da 26°50' ℞",
+    "Satürn Koç'ta 8°04'",
+    "Uranüs İkizler'de 2°35' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°06'"
+   ],
+   "moon_phase": "Dolunay"
   }
  ]
 }

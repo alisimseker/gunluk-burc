@@ -1,32 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-15T18:26:32+03:00",
+ "updated": "2026-12-16T07:22:08+03:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "focus": "Çalışma Akışı",
-   "short": "Ev ortamındaki dinginliği günlük rutinlerine verim olarak aktarabilirsin.",
-   "text": "Altıncı evindeki Ay ile dördüncü evindeki Güneş arasındaki sekstil açı, yaşam alanın ile görevlerin arasında uyumlu bir denge sağlıyor. Evden halledilecek işleri hızla tamamlayabilir, çalışma ortamını daha işlevsel hale getirebilirsin. Burcundaki Mars ile üçüncü evindeki Venüs arasındaki yapıcı açı, kendini net ve kibar biçimde dile getirmeni kolaylaştırıyor. Masanı derleyip toplayarak güne başlamak odaklanmanı artıracaktır.",
-   "motivation": "Özenli adımlar verimli gün örer.",
-   "basis": "Dördüncü evindeki Güneş ile altıncı evindeki Ay arasındaki sekstil açı bugün kesinleşiyor.",
-   "sky_events": [
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 22°22'",
-    "Ay Kova'da 20°11'",
-    "Merkür Yay'da 12°15'",
-    "Venüs Akrep'te 7°19'",
-    "Mars Başak'ta 6°18'",
-    "Jüpiter Aslan'da 27°01' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°55' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°51'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-15",
    "focus": "Karşılıklı Uyum",
@@ -231,6 +207,32 @@
     "Plüton Kova'da 4°04'"
    ],
    "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-23",
+   "focus": "Yuva İçi Barış",
+   "short": "Evdeki konuları sakinlikle masaya yatırmak içsel bir rahatlama sağlar.",
+   "text": "Aile büyükleriyle veya evle ilgili konularda geçmişten gelen bir pürüzü tatlı dille çözüme kavuşturabilirsin. İç dünyanda biriktirdiğin kaygıları bir kenara bırakıp açık yüreklilikle konuşmak sana iyi gelecektir. Yaratıcı uğraşlarında aşırı mükemmeliyetçi olmaktan kaçın ve sınırlarını zorlama. Sade bir akşam sohbeti, gün boyu taşıdığın sorumluluk hissini dağıtmaya yetecektir.",
+   "motivation": "Sükunetle konuşulan her düğüm çözülür.",
+   "basis": "4. evindeki Merkür ile 12. evindeki Jüpiter arasındaki üçgen açı.",
+   "sky_events": [
+    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 1°32'",
+    "Ay İkizler'de 21°43'",
+    "Merkür Yay'da 26°14'",
+    "Venüs Akrep'te 15°10'",
+    "Mars Başak'ta 8°29'",
+    "Jüpiter Aslan'da 26°50' ℞",
+    "Satürn Koç'ta 8°04'",
+    "Uranüs İkizler'de 2°35' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°06'"
+   ],
+   "moon_phase": "Dolunay"
   }
  ]
 }

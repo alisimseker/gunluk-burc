@@ -1,32 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-15T18:26:32+03:00",
+ "updated": "2026-12-16T07:22:08+03:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "focus": "Karşılıklı İlham",
-   "short": "Ortaklıklarda yaratıcı kıvılcımları eyleme dönüştürmek için uygun bir zemin var.",
-   "text": "Beşinci evindeki Güneş, yedinci evinde bulunan Ay ile tam bir altmışlık açı yapıyor. Bu etki, ilişkilerinde heyecanını ve keyif aldığın konuları rahatça paylaşmana imkan tanıyor. Birlikte vakit geçirdiğin kişiyle ortak bir proje tasarlayabilir, karşılıklı heveslerinizi birleştirebilirsiniz. Hane içinde pratik adımlar atarak konforunu artırman da mümkün. Sevdiğin birine aklındaki heyecan verici fikri bugün açıkça anlatmayı dene.",
-   "motivation": "Birlikte üretilen neşe kalpleri birleştirir.",
-   "basis": "Beşinci evindeki Güneş ile yedinci evindeki Ay arasındaki sekstil açı bugün kesinleşiyor.",
-   "sky_events": [
-    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 22°22'",
-    "Ay Kova'da 20°11'",
-    "Merkür Yay'da 12°15'",
-    "Venüs Akrep'te 7°19'",
-    "Mars Başak'ta 6°18'",
-    "Jüpiter Aslan'da 27°01' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°55' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°51'"
-   ],
-   "moon_phase": "Büyüyen Hilal"
-  },
   {
    "date": "2026-12-15",
    "focus": "Finansal Paylaşım",
@@ -231,6 +207,32 @@
     "Plüton Kova'da 4°04'"
    ],
    "moon_phase": "Büyüyen Ay"
+  },
+  {
+   "date": "2026-12-23",
+   "focus": "Neşeli İlham",
+   "short": "İçindeki yaratıcı coşkuyu paylaşırken günlük rutinlerini ihmal etme.",
+   "text": "Kendini ortaya koyma isteğin ve yaşama duyduğun şevk bugün belirgin şekilde öne çıkıyor. Sanatsal bir hobiye ya da seni mutlu eden bir projeye zaman ayırmak zihnini hafifletecektir. Yine de günlük angaryaların yarattığı dağınıklık konsantrasyonunu bozmasın; görevlerini ertelemeden halletmeye çalış. Sosyal çevrenden alacağın yapıcı geri bildirimler ufkunu tazeleyebilir.",
+   "motivation": "İçindeki şevk emekle taçlansın.",
+   "basis": "5. evindeki Merkür ile burcundaki Jüpiter arasındaki üçgen açı.",
+   "sky_events": [
+    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 1°32'",
+    "Ay İkizler'de 21°43'",
+    "Merkür Yay'da 26°14'",
+    "Venüs Akrep'te 15°10'",
+    "Mars Başak'ta 8°29'",
+    "Jüpiter Aslan'da 26°50' ℞",
+    "Satürn Koç'ta 8°04'",
+    "Uranüs İkizler'de 2°35' ℞",
+    "Neptün Koç'ta 1°38'",
+    "Plüton Kova'da 4°06'"
+   ],
+   "moon_phase": "Dolunay"
   }
  ]
 }
