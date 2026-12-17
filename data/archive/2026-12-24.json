@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-17T04:48:52+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 2°33'",
+   "Ay Yengeç'te 7°02'",
+   "Merkür Yay'da 27°48'",
+   "Venüs Akrep'te 16°06'",
+   "Mars Başak'ta 8°41'",
+   "Jüpiter Aslan'da 26°48' ℞",
+   "Satürn Koç'ta 8°05'",
+   "Uranüs İkizler'de 2°33' ℞",
+   "Neptün Koç'ta 1°39'",
+   "Plüton Kova'da 4°07'"
+  ],
+  "events": [
+   "Bugün Dolunay (Yengeç burcunda) gerçekleşiyor.",
+   "Ay bugün Yengeç'e geçiyor.",
+   "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
+   "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+   "Ay ile Neptün arasında kare açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Dolunay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Hane Sınırları",
+   "short": "Ailevi sorumluluklar ile bireysel hedeflerin arasında denge kurma vakti.",
+   "text": "Dördüncü evinde parlayan Dolunay, aile hayatın ile kişisel isteklerin arasındaki gerilimi görünür kılabilir. Üzerine aldığın bireysel yükler ev içindeki sabrını zorlayabilir, bu yüzden anlık çıkışlardan kaçınmalısın. Günlük işlerini sıraya koyup pratik adımlara odaklanmak zihnini rahatlatacaktır. Yaşam alanında kendine sakin bir köşe ayır ve dinlenmeye öncelik ver.",
+   "motivation": "Kendi alanına şefkatle sahip çık.",
+   "basis": "Yengeç burcundaki Dolunay dördüncü evinde gerçekleşirken Satürn ile kare açı yapıyor."
+  },
+  "boga": {
+   "focus": "Yapıcı İfadeler",
+   "short": "Yakınlarınla konuşurken duygusal netlik ve pratik adımlar kazanım sağlar.",
+   "text": "Dolunayın etkisiyle kardeşlerinle veya komşularınla kurduğun iletişimde bir netleşme sürecine giriyorsun. İçsel belirsizlikler kafanı karıştırsa da yaratıcı projelerine veya seni heyecanlandıran uğraşlara odaklanmak eylemlerine güç katacaktır. Kararsız kaldığın konularda sezgilerini mantıklı bir planla harmanla. Önemli bir yazışmayı ya da konuşmayı ertelemeden, sakince ele al.",
+   "motivation": "Düşüncelerine berrak bir yön ver.",
+   "basis": "Yengeç Dolunayı üçüncü evinde gerçekleşirken beşinci evdeki Mars ile altmışlık açı yapıyor."
+  },
+  "ikizler": {
+   "focus": "Maddi Muhasebe",
+   "short": "Bütçeni gözden geçirmek ve evdeki gereksinimleri planlamak güven verir.",
+   "text": "Bireysel bütçen ve kişisel birikimlerin bu Dolunay ile birlikte mercek altına alınıyor. Geleceğe dair grup projeleri veya sosyal harcamalar kaygı yaratsa da hane içindeki düzeni sağlama isteğin sana pratik çözümler sunacak. Harcamalarını gözden geçirip gereksiz masrafları elemeyi dene. Somut ihtiyaçlarına odaklandığında belirsizlik hissinin dağıldığını göreceksin.",
+   "motivation": "Güvenceni sağduyulu kararlarla pekiştir.",
+   "basis": "İkinci evindeki Yengeç Dolunayı dördüncü evdeki Mars ile sekstil açı kuruyor."
+  },
+  "yengec": {
+   "focus": "Bireysel Farkındalık",
+   "short": "Kendi isteklerini iş sorumluluklarının gölgesinde bırakmadan korumalısın.",
+   "text": "Burcundaki Dolunay, doğrudan kişisel hedeflerine ve bedenine ışık tutuyor. Kariyerindeki yoğun beklentiler veya üstlerin getirdiği sorumluluklar omuzlarına ağırlık yapabilir; ancak mantıklı diyaloglarla sorunları çözme gücün yüksek. İlişkilerinde sınırlarını net belirlemeli, başkalarının yükünü üstlenmekten kaçınmalısın. Kendine özel bir zaman ayırıp yorgunluğunu yatıştıracak adımlar at.",
+   "motivation": "Özüne şefkatle ve cesaretle sarıl.",
+   "basis": "Burcunda gerçekleşen Dolunay, onuncu evdeki Satürn ile kare açı yapıyor."
+  },
+  "aslan": {
+   "focus": "Zihinsel Arınma",
+   "short": "Geri planda kalıp iç sesini dinlemek sana güç ve toparlanma getirecektir.",
+   "text": "Yengeç Dolunayı içsel dünyandaki yorgunlukları ve tamamlanması gereken konuları gün yüzüne çıkarıyor. Uzak planlar veya resmi işlerle ilgili baskılar hissetsen de elindeki maddi ve pratik imkanları düzenlemek sana iyi gelecek. Günlük koşturmanın ortasında bir an durup nefes almayı ihmal etme. Bitirilmesi gereken işleri sessizce halletmek içsel ferahlık sağlayacaktır.",
+   "motivation": "Ruhunu dinginlikle tazele.",
+   "basis": "Yengeç Dolunayı 12. evinde gerçekleşirken ikinci evdeki Mars ile altmışlık açı oluşturuyor."
+  },
+  "basak": {
+   "focus": "Sosyal Hedefler",
+   "short": "Gelecek ideallerin için harekete geçerken grup ilişkilerini dengede tut.",
+   "text": "Geleceğe dair beklentilerin ve sosyal bağların bu Dolunay ile daha belirgin bir hal alıyor. Ortak paylaşımlar veya mali pürüzler canını sıkmaya meyilli olsa da burcundaki Mars’ın verdiği çalışma azmiyle inisiyatif alabilirsin. Topluluklar içinde sorumluluk alırken kendi sınırlarını da korumayı unutma. Uzun vadeli bir tasarın için bugün ilk somut adımı planla.",
+   "motivation": "İdeallerine dirayetle yönel.",
+   "basis": "Yengeç Dolunayı 11. evinde gerçekleşirken birinci evdeki Mars ile sekstil açı kuruyor."
+  },
+  "terazi": {
+   "focus": "Kariyer Dengesi",
+   "short": "İş yaşamındaki görevlerinle ilişkilerindeki beklentileri sakince ayrıştır.",
+   "text": "Kariyer alanında parlayan Dolunay, mesleki duruşunu ve görünür başarılarını gündeme taşıyor. İkili ilişkilerinde ya da ortaklıklarında karşılaştığın soğukluklar moralini bozmasın; iç dünyandaki sezgisel hazırlık her şeyin üstesinden gelmeni sağlayacak. Hane hayatın ile mesleğin arasındaki çizgiyi net tutarak adımlarını planla. Beklentileri karşılarken kendi önceliklerini gözden kaçırma.",
+   "motivation": "Hedefinde soğukkanlı adımlarla yürü.",
+   "basis": "Yengeç Dolunayı 10. evinde gerçekleşirken yedinci evdeki Satürn ile kare açı yapıyor."
+  },
+  "akrep": {
+   "focus": "Vizyon Genişletme",
+   "short": "Yeni öğrenmeler ve uzak hedefler için çevrenden yapıcı destekler alabilirsin.",
+   "text": "Uzak hedeflerin ve yaşam felsefen bu Dolunay ile daha görünür bir anlam kazanıyor. Günlük çalışma ortamında üstlendiğin rutinler zaman zaman seni zorlasa da ekip arkadaşlarınla kuracağın dayanışma sana ivme kazandıracak. Zihnini kurcalayan şüpheleri geride bırakıp araştırmalarına odaklan. Bugün ufkunu açacak bir konuda derinleşmek sana ilham verecektir.",
+   "motivation": "Bakışını geleceğin netliğine çevir.",
+   "basis": "Dokuzuncu evindeki Dolunay, 11. evdeki Mars ile destekleyici sekstil açı yapıyor."
+  },
+  "yay": {
+   "focus": "Ortak Kaynaklar",
+   "short": "Finansal paylaşımları ve bütçe dengeni profesyonel bir dikkatle ele al.",
+   "text": "Mali yükümlülükler ve paylaşımlı kaynaklar bu Dolunay ile önemli bir sonuca ulaşıyor. Riskli harcamalardan ya da spekülatif adımlardan uzak durarak kariyerindeki çalışkanlığına güvenmelisin. İşindeki üretken tavrın maddi kaygılarını hafifletmeye yardımcı olacak. Karşılıklı yükümlülükleri masaya yatırıp dürüst bir değerlendirme yapman yararına olur.",
+   "motivation": "Emeğine güven, dengeni kur.",
+   "basis": "Yengeç Dolunayı 8. evinde gerçekleşirken onuncu evdeki Mars ile altmışlık açı yapıyor."
+  },
+  "oglak": {
+   "focus": "İkili İlişkiler",
+   "short": "Karşılıklı beklentileri netleştirirken evdeki sorumlulukları da gözet.",
+   "text": "Karşıt burcunda parlayan Dolunay, evlilik ve ortaklık bağlarında önemli bir dönüm noktasına işaret ediyor. Ailevi yükümlülükler veya geçmişten gelen sorumluluklar ilişkilerinde baskı yaratabilir; ancak olaylara geniş bir perspektiften bakmak çözüm getirecektir. Savunmaya geçmek yerine karşındakinin duygusal ihtiyaçlarına kulak ver. Uzlaşmacı ve gerçekçi bir tutum pürüzleri giderir.",
+   "motivation": "Anlayışla örülen bağ sağlamlaşır.",
+   "basis": "Yedinci evindeki Dolunay, dördüncü evdeki Satürn ile kare açı oluşturuyor."
+  },
+  "kova": {
+   "focus": "Çalışma Düzeni",
+   "short": "Gündelik işlerini toparlamak ve bedenine iyi bakmak verimini artırır.",
+   "text": "Gündelik rutinlerin ve çalışma ortamın bu Dolunay ile birlikte dikkat çekiyor. Zihnini meşgul eden haberler ya da yakın çevreyle yaşanan iletişim aksaklıkları odağını dağıtmasın. Derin bir araştırma yapma ve krizleri çözme becerini kullanarak aksayan işleri yoluna koyabilirsin. Bedenini dinlendirici alışkanlıklar edinmek ve çalışma masanı sadeleştirmek için çok uygun bir gün.",
+   "motivation": "Rutinine özen kat, hafifle.",
+   "basis": "Yengeç Dolunayı 6. evinde gerçekleşirken sekizinci evdeki Mars ile altmışlık açı kuruyor."
+  },
+  "balik": {
+   "focus": "Yaratıcı Coşku",
+   "short": "Sevdiklerinle paylaşımlarını güçlendirirken yaratıcılığına alan aç.",
+   "text": "Yaratıcı yönlerin ve sevdiklerinle kurduğun bağlar bu Dolunay ile parlıyor. Maddi güvence arayışın veya parasal sınırların keyfini gölgelemeye çalışsa da ortaklıklarında sergileyeceğin yapıcı tutum seni destekleyecek. Birlikte hareket ettiğin kişilerle açık ve net planlar yapabilirsin. İçindeki üretme arzusunu ertelemeden somut bir uğraşa yönlendir.",
+   "motivation": "Kalbinin sesini emeğinle büyüt.",
+   "basis": "Yengeç Dolunayı 5. evinde gerçekleşirken yedinci evdeki Mars ile sekstil açı yapıyor."
+  }
+ }
+}

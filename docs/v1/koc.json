@@ -1,33 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-16T22:25:59+03:00",
+ "updated": "2026-12-17T04:48:52+03:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "focus": "Zihinsel Dinginlik",
-   "short": "Beklenmedik haberler karşısında sakin kalıp sezgilerine güven.",
-   "text": "Bugün Balık burcuna geçen Ay iç sesini oldukça güçlendiriyor, ancak İkizler burcundaki Uranüs ile kurduğu sert etkileşim zihnine ani haberler veya kafa karıştırıcı bilgiler taşıyabilir. Duyduğun her bilgiye anında tepki vermek yerine biraz geri çekilip durumu sindirmen çok daha sağlıklı olur. Günlük temponu yavaşlatıp gereksiz telaşlardan kaçınmak gününü kurtaracaktır. Akşam saatlerini kendine ayırıp zihnini dinlendirecek pratik işlere yönel.",
-   "motivation": "Yavaşla ve sezgilerine güven.",
-   "basis": "Ay'ın Balık burcuna geçişi ve Uranüs ile yaptığı kare açı.",
-   "sky_events": [
-    "Ay bugün Balık'a geçiyor.",
-    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 23°23'",
-    "Ay Balık'ta 2°13'",
-    "Merkür Yay'da 13°48'",
-    "Venüs Akrep'te 8°09'",
-    "Mars Başak'ta 6°35'",
-    "Jüpiter Aslan'da 27°00' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°52' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°53'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-16",
    "focus": "İçsel Arınma",
@@ -231,6 +206,34 @@
     "Uranüs İkizler'de 2°35' ℞",
     "Neptün Koç'ta 1°38'",
     "Plüton Kova'da 4°06'"
+   ],
+   "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-24",
+   "focus": "Hane Sınırları",
+   "short": "Ailevi sorumluluklar ile bireysel hedeflerin arasında denge kurma vakti.",
+   "text": "Dördüncü evinde parlayan Dolunay, aile hayatın ile kişisel isteklerin arasındaki gerilimi görünür kılabilir. Üzerine aldığın bireysel yükler ev içindeki sabrını zorlayabilir, bu yüzden anlık çıkışlardan kaçınmalısın. Günlük işlerini sıraya koyup pratik adımlara odaklanmak zihnini rahatlatacaktır. Yaşam alanında kendine sakin bir köşe ayır ve dinlenmeye öncelik ver.",
+   "motivation": "Kendi alanına şefkatle sahip çık.",
+   "basis": "Yengeç burcundaki Dolunay dördüncü evinde gerçekleşirken Satürn ile kare açı yapıyor.",
+   "sky_events": [
+    "Bugün Dolunay (Yengeç burcunda) gerçekleşiyor.",
+    "Ay bugün Yengeç'e geçiyor.",
+    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
+    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 2°33'",
+    "Ay Yengeç'te 7°02'",
+    "Merkür Yay'da 27°48'",
+    "Venüs Akrep'te 16°06'",
+    "Mars Başak'ta 8°41'",
+    "Jüpiter Aslan'da 26°48' ℞",
+    "Satürn Koç'ta 8°05'",
+    "Uranüs İkizler'de 2°33' ℞",
+    "Neptün Koç'ta 1°39'",
+    "Plüton Kova'da 4°07'"
    ],
    "moon_phase": "Dolunay"
   }

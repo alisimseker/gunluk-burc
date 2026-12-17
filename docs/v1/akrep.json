@@ -1,33 +1,8 @@
 {
  "sign": "akrep",
  "name": "Akrep",
- "updated": "2026-12-16T22:25:59+03:00",
+ "updated": "2026-12-17T04:48:52+03:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "focus": "Kişisel Hevesler",
-   "short": "Yaratıcı projelerde anlık heveslerle aşırı masraftan kaçın.",
-   "text": "İçindeki ilham dolu taraf bugün canlanıyor fakat heyecanla atılacak adımlarda temkinli olmalısın. Balık burcundaki Ay ile finansal alanındaki Uranüs'ün oluşturduğu sert açı, keyfi harcamalarda ya da riskli girişimlerde sürpriz maliyetler doğurabilir. Yaratıcılığını üretken bir projeye kanalize etmek sana çok iyi gelecektir. Kendini ifade ederken abartıdan uzak kalıp duygularını ölçülü biçimde aktar.",
-   "motivation": "İlhamını sağduyuyla birleştir.",
-   "basis": "Ay'ın 5. evden Uranüs ile kare açı yapması.",
-   "sky_events": [
-    "Ay bugün Balık'a geçiyor.",
-    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 23°23'",
-    "Ay Balık'ta 2°13'",
-    "Merkür Yay'da 13°48'",
-    "Venüs Akrep'te 8°09'",
-    "Mars Başak'ta 6°35'",
-    "Jüpiter Aslan'da 27°00' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°52' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°53'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-16",
    "focus": "Yaratıcı Coşku",
@@ -231,6 +206,34 @@
     "Uranüs İkizler'de 2°35' ℞",
     "Neptün Koç'ta 1°38'",
     "Plüton Kova'da 4°06'"
+   ],
+   "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-24",
+   "focus": "Vizyon Genişletme",
+   "short": "Yeni öğrenmeler ve uzak hedefler için çevrenden yapıcı destekler alabilirsin.",
+   "text": "Uzak hedeflerin ve yaşam felsefen bu Dolunay ile daha görünür bir anlam kazanıyor. Günlük çalışma ortamında üstlendiğin rutinler zaman zaman seni zorlasa da ekip arkadaşlarınla kuracağın dayanışma sana ivme kazandıracak. Zihnini kurcalayan şüpheleri geride bırakıp araştırmalarına odaklan. Bugün ufkunu açacak bir konuda derinleşmek sana ilham verecektir.",
+   "motivation": "Bakışını geleceğin netliğine çevir.",
+   "basis": "Dokuzuncu evindeki Dolunay, 11. evdeki Mars ile destekleyici sekstil açı yapıyor.",
+   "sky_events": [
+    "Bugün Dolunay (Yengeç burcunda) gerçekleşiyor.",
+    "Ay bugün Yengeç'e geçiyor.",
+    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
+    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 2°33'",
+    "Ay Yengeç'te 7°02'",
+    "Merkür Yay'da 27°48'",
+    "Venüs Akrep'te 16°06'",
+    "Mars Başak'ta 8°41'",
+    "Jüpiter Aslan'da 26°48' ℞",
+    "Satürn Koç'ta 8°05'",
+    "Uranüs İkizler'de 2°33' ℞",
+    "Neptün Koç'ta 1°39'",
+    "Plüton Kova'da 4°07'"
    ],
    "moon_phase": "Dolunay"
   }

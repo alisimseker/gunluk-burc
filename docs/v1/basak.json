@@ -1,33 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-16T22:25:59+03:00",
+ "updated": "2026-12-17T04:48:52+03:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "focus": "Karşılıklı Uyum",
-   "short": "İlişkilerinde ani gelişmelere karşı soğukkanlılığını koru.",
-   "text": "Karşıt burcun Balık'a geçen Ay ikili ilişkilerini hareketlendirirken, kariyer alanındaki Uranüs'ün sert açısı iş ve ortaklık arasında beklenmedik durumlar yaratabilir. Karşındaki insanın tavırlarında öngörülemezlik sezebilirsin; savunmaya geçmek yerine durumu anlamaya çalışmak bağı güçlendirir. Ani kararlarla köprüleri atmak yerine sakin bir iletişim dili kurmalısın. Kendi sınırlarını nazik ama net bir şekilde belli et.",
-   "motivation": "İlişkilerinde soğukkanlılığı elden bırakma.",
-   "basis": "Balık Ay'ı ile Uranüs arasındaki kare açı.",
-   "sky_events": [
-    "Ay bugün Balık'a geçiyor.",
-    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 23°23'",
-    "Ay Balık'ta 2°13'",
-    "Merkür Yay'da 13°48'",
-    "Venüs Akrep'te 8°09'",
-    "Mars Başak'ta 6°35'",
-    "Jüpiter Aslan'da 27°00' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°52' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°53'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-16",
    "focus": "Samimi Diyalog",
@@ -231,6 +206,34 @@
     "Uranüs İkizler'de 2°35' ℞",
     "Neptün Koç'ta 1°38'",
     "Plüton Kova'da 4°06'"
+   ],
+   "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-24",
+   "focus": "Sosyal Hedefler",
+   "short": "Gelecek ideallerin için harekete geçerken grup ilişkilerini dengede tut.",
+   "text": "Geleceğe dair beklentilerin ve sosyal bağların bu Dolunay ile daha belirgin bir hal alıyor. Ortak paylaşımlar veya mali pürüzler canını sıkmaya meyilli olsa da burcundaki Mars’ın verdiği çalışma azmiyle inisiyatif alabilirsin. Topluluklar içinde sorumluluk alırken kendi sınırlarını da korumayı unutma. Uzun vadeli bir tasarın için bugün ilk somut adımı planla.",
+   "motivation": "İdeallerine dirayetle yönel.",
+   "basis": "Yengeç Dolunayı 11. evinde gerçekleşirken birinci evdeki Mars ile sekstil açı kuruyor.",
+   "sky_events": [
+    "Bugün Dolunay (Yengeç burcunda) gerçekleşiyor.",
+    "Ay bugün Yengeç'e geçiyor.",
+    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
+    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 2°33'",
+    "Ay Yengeç'te 7°02'",
+    "Merkür Yay'da 27°48'",
+    "Venüs Akrep'te 16°06'",
+    "Mars Başak'ta 8°41'",
+    "Jüpiter Aslan'da 26°48' ℞",
+    "Satürn Koç'ta 8°05'",
+    "Uranüs İkizler'de 2°33' ℞",
+    "Neptün Koç'ta 1°39'",
+    "Plüton Kova'da 4°07'"
    ],
    "moon_phase": "Dolunay"
   }

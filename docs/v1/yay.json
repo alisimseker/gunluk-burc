@@ -1,33 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-16T22:25:59+03:00",
+ "updated": "2026-12-17T04:48:52+03:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "focus": "Hane İçi Denge",
-   "short": "Evinde huzuru ararken ilişkilerdeki ani gelişmelere karşı serinkanlı kal.",
-   "text": "Ay'ın dördüncü evine adım atmasıyla birlikte dikkatin yaşam alanına ve kişisel güvenliğine yöneliyor. Yedinci evindeki Uranüs ile Ay arasındaki gergin açı, ortaklaşa konularda veya partnerinle olan paylaşımlarda beklenmedik tepkilere yol açabilir. Karşı taraftan gelen fevri çıkışları kişiselleştirmek yerine kendi özel alanının sınırlarını netleştirmelisin. Yuvanı toparlamak ve sakin bir tempo belirlemek zihnini rahatlatacaktır.",
-   "motivation": "Özel alanına serinkanlılıkla sahip çık.",
-   "basis": "Ay dördüncü evine geçerken yedinci evindeki Uranüs ile sert bir kare açı oluşturuyor.",
-   "sky_events": [
-    "Ay bugün Balık'a geçiyor.",
-    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 23°23'",
-    "Ay Balık'ta 2°13'",
-    "Merkür Yay'da 13°48'",
-    "Venüs Akrep'te 8°09'",
-    "Mars Başak'ta 6°35'",
-    "Jüpiter Aslan'da 27°00' ℞",
-    "Satürn Koç'ta 7°56'",
-    "Uranüs İkizler'de 2°52' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°53'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-16",
    "focus": "İç Sığınak",
@@ -231,6 +206,34 @@
     "Uranüs İkizler'de 2°35' ℞",
     "Neptün Koç'ta 1°38'",
     "Plüton Kova'da 4°06'"
+   ],
+   "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-24",
+   "focus": "Ortak Kaynaklar",
+   "short": "Finansal paylaşımları ve bütçe dengeni profesyonel bir dikkatle ele al.",
+   "text": "Mali yükümlülükler ve paylaşımlı kaynaklar bu Dolunay ile önemli bir sonuca ulaşıyor. Riskli harcamalardan ya da spekülatif adımlardan uzak durarak kariyerindeki çalışkanlığına güvenmelisin. İşindeki üretken tavrın maddi kaygılarını hafifletmeye yardımcı olacak. Karşılıklı yükümlülükleri masaya yatırıp dürüst bir değerlendirme yapman yararına olur.",
+   "motivation": "Emeğine güven, dengeni kur.",
+   "basis": "Yengeç Dolunayı 8. evinde gerçekleşirken onuncu evdeki Mars ile altmışlık açı yapıyor.",
+   "sky_events": [
+    "Bugün Dolunay (Yengeç burcunda) gerçekleşiyor.",
+    "Ay bugün Yengeç'e geçiyor.",
+    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
+    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 2°33'",
+    "Ay Yengeç'te 7°02'",
+    "Merkür Yay'da 27°48'",
+    "Venüs Akrep'te 16°06'",
+    "Mars Başak'ta 8°41'",
+    "Jüpiter Aslan'da 26°48' ℞",
+    "Satürn Koç'ta 8°05'",
+    "Uranüs İkizler'de 2°33' ℞",
+    "Neptün Koç'ta 1°39'",
+    "Plüton Kova'da 4°07'"
    ],
    "moon_phase": "Dolunay"
   }
