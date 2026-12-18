@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-18T03:39:03+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 3°34'",
+   "Ay Yengeç'te 22°18'",
+   "Merkür Yay'da 29°23'",
+   "Venüs Akrep'te 17°02'",
+   "Mars Başak'ta 8°52'",
+   "Jüpiter Aslan'da 26°46' ℞",
+   "Satürn Koç'ta 8°07'",
+   "Uranüs İkizler'de 2°30' ℞",
+   "Neptün Koç'ta 1°39'",
+   "Plüton Kova'da 4°09'"
+  ],
+  "events": [
+   "Merkür bugün Oğlak'a geçiyor.",
+   "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Dolunay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Kariyer Konuşmaları",
+   "short": "Hedeflerini ciddiyetle dile getirerek iş ortamında güven sağlayabilirsin.",
+   "text": "Merkür'ün mesleki alanına adım atmasıyla birlikte üstlerinle yapacağın görüşmelerde daha net ve somut bir tavır sergilemeye başlıyorsun. Aile içinde paylaşılan derin bir duygu ya da finansal rahatlama, sorumluluklarına odaklanmanı kolaylaştırıyor. Geleceğe dair adımlarını netleştirirken aceleci davranmak yerine sözlerini tartarak ilerlemelisin. İş görüşmelerinde yazılı detaylara dikkat etmen fayda sağlar.",
+   "motivation": "Net sözler saygınlığı pekiştirir.",
+   "basis": "Merkür bugün Oğlak burcuna ve 10. evine geçiş yapıyor."
+  },
+  "boga": {
+   "focus": "Uzak Planlar",
+   "short": "İlişkindeki samimi uyum, geleceğe dönük fikirlerini somutlaştırıyor.",
+   "text": "Ay ile Venüs arasındaki ahenkli açı, özel bağlarında derin bir anlayış ve zarafet yakalamanı sağlıyor. Düşüncelerini uzak hedeflerine ve eğitim planlarına yöneltirken daha disiplinli bir bakış açısı geliştirebilirsin. Partnerinle yapacağın samimi bir sohbet, kafandaki soru işaretlerini giderebilir. Yeni bir seyahat veya öğrenme süreci planlıyorsan takvimini bugünden netleştirmeyi dene.",
+   "motivation": "İncelikle paylaşılan fikir çoğalır.",
+   "basis": "Ay 3. evinde ve 7. evindeki Venüs ile tam üçgen açı kuruyor."
+  },
+  "ikizler": {
+   "focus": "Bütçe Disiplini",
+   "short": "Günlük işlerini toparlarken ortaklaşa harcamalarda ciddiyeti korumalısın.",
+   "text": "Gündelik temponda sağladığın uyum sayesinde maddi kaynaklarını daha düzenli yönetme fırsatı buluyorsun. Merkür'ün ortak kazanımlar alanına geçişi, bekleyen ödemeleri ve paylaşımlı bütçeleri ciddiyetle masaya yatırmanı gerektirebilir. Savurgan adımlardan kaçınarak harcamalarını listelemek zihnini rahatlatacaktır. Önceliklerini sıraya koyarak bütçene gerçekçi bir rota çiz.",
+   "motivation": "Düzenli bütçe iç ferahlığıdır.",
+   "basis": "Merkür bugün 8. evine geçiş yapıyor ve Ay-Venüs üçgeni etkin."
+  },
+  "yengec": {
+   "focus": "İlişkilerde Netlik",
+   "short": "Karşındaki insanlarla kurduğun dürüst bağlar yeni bir denge getiriyor.",
+   "text": "Bugün burcundaki Ay ile Venüs arasındaki üçgen açı, yaratıcı yönlerini ve hayattan aldığın keyfi görünür kılıyor. Karşıt alanına geçen Merkür ise ikili temaslarında daha ölçülü ve ciddi diyaloglar kurmanı talep ediyor. Duygusal derinliğini korurken karşındakinin sınırlarına da saygı duymak bağlarını güçlendirecektir. İş ortaklıklarında veya birlikteliklerinde açık kurallar belirlemek sana iyi gelebilir.",
+   "motivation": "Şefkatli dürüstlük güven tazeler.",
+   "basis": "Merkür 7. evine geçiyor ve burcundaki Ay Venüs ile üçgen açı yapıyor."
+  },
+  "aslan": {
+   "focus": "Çalışma Ritmikliği",
+   "short": "Gündelik görevlerini organize ederek içsel dinginliğini koruyabilirsin.",
+   "text": "İç dünyana çekilip dinlenmek isterken Merkür'ün iş ve sağlık alanına girişi seni pratik düzenlemeler yapmaya çağırıyor. Evindeki huzurlu atmosfer, biriken günlük işleri sırasıyla tamamlaman için gereken sakinliği sunuyor. Ayrıntılara gereğinden fazla takılmadan planlı bir çizelge hazırlayabilirsin. Bedenini dinlendirecek ufak molalar vermeyi ihmal etme.",
+   "motivation": "Dingin emek verimi besler.",
+   "basis": "Merkür bugün Oğlak burcuna ve 6. evine geçiş yapıyor."
+  },
+  "basak": {
+   "focus": "Yaratıcı Disiplin",
+   "short": "Sosyal çevrenden aldığın ilhamı üretken bir hedefe dönüştürebilirsin.",
+   "text": "Arkadaş çevrenden gelen zarif ve yapıcı destekler, kendini daha güvende hissetmeni sağlıyor. Merkür'ün aşk ve yetenekler alanına geçişiyle beraber fikirlerini elle tutulur projelere dönüştürmek için güçlü bir konsantrasyon yakalıyorsun. Hobilerini veya keyif aldığın konuları ciddiye alıp bir plana bağlamak sana moral verebilir. İletişimde samimi kalırken netliği elden bırakma.",
+   "motivation": "Ölçülü heves somutlaşır.",
+   "basis": "Merkür 5. evine geçiyor, 11. evindeki Ay Venüs ile üçgen açıda."
+  },
+  "terazi": {
+   "focus": "Ev İçi Düzen",
+   "short": "Kariyerindeki saygınlığı hanendeki akılcı düzenlemelerle dengeleyebilirsin.",
+   "text": "Toplumsal duruşunda ve iş hedeflerinde yakaladığın olumlu hava, maddi konularda da kendini değerli hissettiriyor. Merkür'ün dördüncü evine adımıyla evrak işleri, mülk veya ailevi kararlar için daha planlı hareket etme zamanı başlıyor. Yaşam alanını gereksiz fazlalıklardan arındırmak zihinsel bir ferahlık sağlayacaktır. Aile büyükleriyle görüşürken yapıcı ve somut öneriler sunabilirsin.",
+   "motivation": "Düzenli yuva zihni berraklaştırır.",
+   "basis": "Merkür bugün Oğlak burcuna ve 4. evine geçiş yapıyor."
+  },
+  "akrep": {
+   "focus": "Zihinsel Konsantrasyon",
+   "short": "Kişisel cazibenle sözlerinin ciddiyeti birleşerek ikna gücünü artırıyor.",
+   "text": "Burcundaki Venüs ile Ay arasındaki tatlı uyum, vizyonunu genişletirken çevrene karşı daha anlayışlı bir tavır takınmanı kolaylaştırıyor. Merkür'ün üçüncü evine girişi ise yazışmalarında, sözleşmelerinde ve kardeşlerle diyaloglarında net bir odaklanma getiriyor. Dağınık düşünceler yerini somut ve uygulanabilir planlara bırakıyor. Önemli bir anlaşma veya araştırma üzerinde sakince çalışabilirsin.",
+   "motivation": "Derin sükunet etki yaratır.",
+   "basis": "Venüs burcunda ve Ay ile üçgen açıda; Merkür 3. evine geçiyor."
+  },
+  "yay": {
+   "focus": "Finansal Planlama",
+   "short": "Harcamalarını gözden geçirip kazançlarına odaklanmak güven verecektir.",
+   "text": "İçsel sezgilerin ve geri planda yürüttüğün hazırlıklar, ortak kaynaklar konusunda doğru kararlar almana yardımcı oluyor. Merkür'ün bugün kazançlar alanına geçmesiyle gelirlerini, yatırımlarını ve kişisel bütçeni çok daha gerçekçi biçimde yönetmeye başlayabilirsin. İhtiyaçlarını lüks harcamalardan ayırmak ve tasarrufa yönelmek seni rahatlatacaktır. Maddi konularda acele kararlar yerine sağlam adımları seç.",
+   "motivation": "Sağduyulu hesap huzur sağlar.",
+   "basis": "Merkür bugün burcundan çıkıp Oğlak'a, 2. evine geçiyor."
+  },
+  "oglak": {
+   "focus": "Kişisel Kararlar",
+   "short": "Zihnini toparlayarak hedeflerini açık ve net bir biçimde dile getirebilirsin.",
+   "text": "Merkür'ün bugün burcuna adım atması zihnini toparlamanı ve fikirlerini çok daha otoriter, kararlı bir üslupla ifade etmeni sağlıyor. İkili ilişkilerinde karşı taraftan gördüğün destek ve dostane tavırlar gününe yumuşaklık katıyor. Yeni başlangıçlar yaparken sorumluluklarını bilerek ama kendini kasmadan hareket etmelisin. Önemli kararlarını yazılı hale getirip tek tek hayata geçir.",
+   "motivation": "Kararlı söz yolu belirler.",
+   "basis": "Merkür bugün 1. evine, Oğlak burcuna geçiş yapıyor."
+  },
+  "kova": {
+   "focus": "İçsel Muhasebe",
+   "short": "Günlük işlerini yoluna koyarken zihnini gereksiz yüklerden arındırabilirsin.",
+   "text": "Çalışma ortamında sergilediğin özen ve mesleki statündeki saygınlık, günlük sorumluluklarını rahatça tamamlamana zemin hazırlıyor. Merkür'ün bilinçaltı alanına geçişi ise seni bir süre düşüncelerini gizli tutmaya ve içsel bir planlama yapmaya davet ediyor. Kalabalıkların gürültüsünden biraz uzaklaşıp yalnız başına çalışmak üretkenliğini artıracaktır. Yargılamadan gözlem yapmayı tercih et.",
+   "motivation": "Sessiz odaklanma güç toplar.",
+   "basis": "Merkür bugün 12. evine geçiyor ve 6. evindeki Ay Venüs ile üçgen açıda."
+  },
+  "balik": {
+   "focus": "Gelecek Planları",
+   "short": "İlham dolu fikirlerini uzun vadeli bir topluluk projesine taşıyabilirsin.",
+   "text": "Aşk ve yaratıcılık alanında Ay'ın Venüs ile kurduğu üçgen, neşeni ve sezgisel gücünü belirgin kılıyor. Merkür'ün sosyal çevre evine adımıyla beraber arkadaşlarınla ortak hedefler doğrultusunda daha sistemli konuşmalar yapmaya başlıyorsun. Hayallerini soyut bırakmak yerine gerçekçi bir takvime bağlamak seni motive edecektir. Güvendiğin dostlarınla oturup geleceğe dönük fikir alışverişinde bulunabilirsin.",
+   "motivation": "Net adımlar idealleri yaşatır.",
+   "basis": "Merkür 11. evine geçiyor ve 5. evindeki Ay Venüs ile tam üçgen açıda."
+  }
+ }
+}

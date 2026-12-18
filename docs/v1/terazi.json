@@ -1,33 +1,8 @@
 {
  "sign": "terazi",
  "name": "Terazi",
- "updated": "2026-12-17T18:47:23+03:00",
+ "updated": "2026-12-18T03:39:03+03:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "focus": "Bedensel Özen",
-   "short": "Gündelik işlerini toparlarken bedenine kulak vermeyi unutma.",
-   "text": "Günlük tempoda aksayan küçük detaylar bugün biraz sabır isteyebilir. İkinci evindeki Venüs'ün getirdiği öz değer duygusuyla, kendi emeğini küçümsemeden ilerlemelisin. Yakın çevrenden gelen aceleci haberler veya konuşmalar kafanı karıştırabilir; hemen cevap vermek zorunda hissetme. Çalışma alanına sıcak bir dokunuş katmak veya beslenmene özen göstermek dengeni korur.",
-   "motivation": "Kendine verdiğin değer ritmini korur.",
-   "basis": "6. evindeki Ay'ın 2. evdeki Venüs ile üçgeni ve 3. evdeki Merkür ile karesi.",
-   "sky_events": [
-    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 24°24'",
-    "Ay Balık'ta 14°28'",
-    "Merkür Yay'da 15°21'",
-    "Venüs Akrep'te 8°59'",
-    "Mars Başak'ta 6°51'",
-    "Jüpiter Aslan'da 27°00' ℞",
-    "Satürn Koç'ta 7°57'",
-    "Uranüs İkizler'de 2°50' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°55'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-17",
    "focus": "İkili Dengeler",
@@ -234,6 +209,31 @@
     "Uranüs İkizler'de 2°33' ℞",
     "Neptün Koç'ta 1°39'",
     "Plüton Kova'da 4°07'"
+   ],
+   "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-25",
+   "focus": "Ev İçi Düzen",
+   "short": "Kariyerindeki saygınlığı hanendeki akılcı düzenlemelerle dengeleyebilirsin.",
+   "text": "Toplumsal duruşunda ve iş hedeflerinde yakaladığın olumlu hava, maddi konularda da kendini değerli hissettiriyor. Merkür'ün dördüncü evine adımıyla evrak işleri, mülk veya ailevi kararlar için daha planlı hareket etme zamanı başlıyor. Yaşam alanını gereksiz fazlalıklardan arındırmak zihinsel bir ferahlık sağlayacaktır. Aile büyükleriyle görüşürken yapıcı ve somut öneriler sunabilirsin.",
+   "motivation": "Düzenli yuva zihni berraklaştırır.",
+   "basis": "Merkür bugün Oğlak burcuna ve 4. evine geçiş yapıyor.",
+   "sky_events": [
+    "Merkür bugün Oğlak'a geçiyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 3°34'",
+    "Ay Yengeç'te 22°18'",
+    "Merkür Yay'da 29°23'",
+    "Venüs Akrep'te 17°02'",
+    "Mars Başak'ta 8°52'",
+    "Jüpiter Aslan'da 26°46' ℞",
+    "Satürn Koç'ta 8°07'",
+    "Uranüs İkizler'de 2°30' ℞",
+    "Neptün Koç'ta 1°39'",
+    "Plüton Kova'da 4°09'"
    ],
    "moon_phase": "Dolunay"
   }

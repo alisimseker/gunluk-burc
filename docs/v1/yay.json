@@ -1,33 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-17T18:47:23+03:00",
+ "updated": "2026-12-18T03:39:03+03:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "focus": "İç Sığınak",
-   "short": "Kendi içine çekilip dinlenmek telaşlı zihnini rahatlatır.",
-   "text": "Ailene, yuvana ve dinlenmeye duyduğun ihtiyaç bugün kendini daha çok hissettiriyor. On ikinci evindeki Venüs'ün dingin etkisiyle, yalnız kalıp kendi sesini dinlemek sana şifa gibi gelecektir. Burcundaki Merkür aklından binbir türlü fikir geçirse de bugün her şeyi konuşmak zorunda değilsin. Evinde sessizce geçireceğin bir saat, yarınki adımlarına ferahlık katar.",
-   "motivation": "Sakinlikte gizlenen gücü fark et.",
-   "basis": "4. evindeki Ay'ın 12. evdeki Venüs ile üçgeni ve 1. evdeki Merkür ile karesi.",
-   "sky_events": [
-    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 24°24'",
-    "Ay Balık'ta 14°28'",
-    "Merkür Yay'da 15°21'",
-    "Venüs Akrep'te 8°59'",
-    "Mars Başak'ta 6°51'",
-    "Jüpiter Aslan'da 27°00' ℞",
-    "Satürn Koç'ta 7°57'",
-    "Uranüs İkizler'de 2°50' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°55'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-17",
    "focus": "Canlı Hevesler",
@@ -234,6 +209,31 @@
     "Uranüs İkizler'de 2°33' ℞",
     "Neptün Koç'ta 1°39'",
     "Plüton Kova'da 4°07'"
+   ],
+   "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-25",
+   "focus": "Finansal Planlama",
+   "short": "Harcamalarını gözden geçirip kazançlarına odaklanmak güven verecektir.",
+   "text": "İçsel sezgilerin ve geri planda yürüttüğün hazırlıklar, ortak kaynaklar konusunda doğru kararlar almana yardımcı oluyor. Merkür'ün bugün kazançlar alanına geçmesiyle gelirlerini, yatırımlarını ve kişisel bütçeni çok daha gerçekçi biçimde yönetmeye başlayabilirsin. İhtiyaçlarını lüks harcamalardan ayırmak ve tasarrufa yönelmek seni rahatlatacaktır. Maddi konularda acele kararlar yerine sağlam adımları seç.",
+   "motivation": "Sağduyulu hesap huzur sağlar.",
+   "basis": "Merkür bugün burcundan çıkıp Oğlak'a, 2. evine geçiyor.",
+   "sky_events": [
+    "Merkür bugün Oğlak'a geçiyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 3°34'",
+    "Ay Yengeç'te 22°18'",
+    "Merkür Yay'da 29°23'",
+    "Venüs Akrep'te 17°02'",
+    "Mars Başak'ta 8°52'",
+    "Jüpiter Aslan'da 26°46' ℞",
+    "Satürn Koç'ta 8°07'",
+    "Uranüs İkizler'de 2°30' ℞",
+    "Neptün Koç'ta 1°39'",
+    "Plüton Kova'da 4°09'"
    ],
    "moon_phase": "Dolunay"
   }

@@ -1,33 +1,8 @@
 {
  "sign": "akrep",
  "name": "Akrep",
- "updated": "2026-12-17T18:47:23+03:00",
+ "updated": "2026-12-18T03:39:03+03:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "focus": "Yaratıcı Coşku",
-   "short": "Burcundaki Venüs ile kalbinden geçenleri rahatça ortaya koy.",
-   "text": "Aşk, keyif ve yaratıcı uğraşlar bakımından oldukça besleyici bir akıştasın. Kendi burcunda parlayan Venüs, kişisel çekimini artırırken girdiğin ortamlarda sıcak bir iz bırakmanı sağlıyor. Harcamalar veya maddi konular kafanı kurcalasa bile enerjini sevdiklerinle güzel vakit geçirmeye yönlendirebilirsin. İçindeki neşeli tarafı ortaya çıkaracak bir uğraşa zaman ayır.",
-   "motivation": "İçindeki ışıltıyı dünyaya yansıt.",
-   "basis": "5. evindeki Ay'ın 1. evdeki Venüs ile üçgeni ve 2. evdeki Merkür ile karesi.",
-   "sky_events": [
-    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 24°24'",
-    "Ay Balık'ta 14°28'",
-    "Merkür Yay'da 15°21'",
-    "Venüs Akrep'te 8°59'",
-    "Mars Başak'ta 6°51'",
-    "Jüpiter Aslan'da 27°00' ℞",
-    "Satürn Koç'ta 7°57'",
-    "Uranüs İkizler'de 2°50' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°55'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-17",
    "focus": "Gündelik Düzen",
@@ -234,6 +209,31 @@
     "Uranüs İkizler'de 2°33' ℞",
     "Neptün Koç'ta 1°39'",
     "Plüton Kova'da 4°07'"
+   ],
+   "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-25",
+   "focus": "Zihinsel Konsantrasyon",
+   "short": "Kişisel cazibenle sözlerinin ciddiyeti birleşerek ikna gücünü artırıyor.",
+   "text": "Burcundaki Venüs ile Ay arasındaki tatlı uyum, vizyonunu genişletirken çevrene karşı daha anlayışlı bir tavır takınmanı kolaylaştırıyor. Merkür'ün üçüncü evine girişi ise yazışmalarında, sözleşmelerinde ve kardeşlerle diyaloglarında net bir odaklanma getiriyor. Dağınık düşünceler yerini somut ve uygulanabilir planlara bırakıyor. Önemli bir anlaşma veya araştırma üzerinde sakince çalışabilirsin.",
+   "motivation": "Derin sükunet etki yaratır.",
+   "basis": "Venüs burcunda ve Ay ile üçgen açıda; Merkür 3. evine geçiyor.",
+   "sky_events": [
+    "Merkür bugün Oğlak'a geçiyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 3°34'",
+    "Ay Yengeç'te 22°18'",
+    "Merkür Yay'da 29°23'",
+    "Venüs Akrep'te 17°02'",
+    "Mars Başak'ta 8°52'",
+    "Jüpiter Aslan'da 26°46' ℞",
+    "Satürn Koç'ta 8°07'",
+    "Uranüs İkizler'de 2°30' ℞",
+    "Neptün Koç'ta 1°39'",
+    "Plüton Kova'da 4°09'"
    ],
    "moon_phase": "Dolunay"
   }

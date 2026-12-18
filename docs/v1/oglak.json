@@ -1,33 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-17T18:47:23+03:00",
+ "updated": "2026-12-18T03:39:03+03:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "focus": "Sosyal Diyaloglar",
-   "short": "Güven duyduğun bir dostla yapacağın sohbet, zihnindeki soru işaretlerini dağıtır.",
-   "text": "Kafanı meşgul eden belirsizlikleri tek başına tartmak yerine, yakın çevrenden bir dostunun bakış açısına kulak verebilirsin. Arka planda seni düşündüren bazı konular sözcüklere dökülürken anlık karışıklıklar yaşansa da içten bir yaklaşım ortamı hızla yumuşatıyor. Geleceğe dair umutlarını paylaşabileceğin insanlarla bir araya gelmek sana moral katacaktır. Aklındaki projeyi güvenilir bir süzgeçten geçirmek için bugün bir adım at.",
-   "motivation": "Gönülden paylaşım zihni ferahlatır.",
-   "basis": "3. evindeki Ay'ın 11. evdeki Venüs ile üçgen ve 12. evdeki Merkür ile kare açısı.",
-   "sky_events": [
-    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 24°24'",
-    "Ay Balık'ta 14°28'",
-    "Merkür Yay'da 15°21'",
-    "Venüs Akrep'te 8°59'",
-    "Mars Başak'ta 6°51'",
-    "Jüpiter Aslan'da 27°00' ℞",
-    "Satürn Koç'ta 7°57'",
-    "Uranüs İkizler'de 2°50' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°55'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-17",
    "focus": "Ev Dinlencesi",
@@ -234,6 +209,31 @@
     "Uranüs İkizler'de 2°33' ℞",
     "Neptün Koç'ta 1°39'",
     "Plüton Kova'da 4°07'"
+   ],
+   "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-25",
+   "focus": "Kişisel Kararlar",
+   "short": "Zihnini toparlayarak hedeflerini açık ve net bir biçimde dile getirebilirsin.",
+   "text": "Merkür'ün bugün burcuna adım atması zihnini toparlamanı ve fikirlerini çok daha otoriter, kararlı bir üslupla ifade etmeni sağlıyor. İkili ilişkilerinde karşı taraftan gördüğün destek ve dostane tavırlar gününe yumuşaklık katıyor. Yeni başlangıçlar yaparken sorumluluklarını bilerek ama kendini kasmadan hareket etmelisin. Önemli kararlarını yazılı hale getirip tek tek hayata geçir.",
+   "motivation": "Kararlı söz yolu belirler.",
+   "basis": "Merkür bugün 1. evine, Oğlak burcuna geçiş yapıyor.",
+   "sky_events": [
+    "Merkür bugün Oğlak'a geçiyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 3°34'",
+    "Ay Yengeç'te 22°18'",
+    "Merkür Yay'da 29°23'",
+    "Venüs Akrep'te 17°02'",
+    "Mars Başak'ta 8°52'",
+    "Jüpiter Aslan'da 26°46' ℞",
+    "Satürn Koç'ta 8°07'",
+    "Uranüs İkizler'de 2°30' ℞",
+    "Neptün Koç'ta 1°39'",
+    "Plüton Kova'da 4°09'"
    ],
    "moon_phase": "Dolunay"
   }

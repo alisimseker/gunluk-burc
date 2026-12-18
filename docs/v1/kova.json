@@ -1,33 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-17T18:47:23+03:00",
+ "updated": "2026-12-18T03:39:03+03:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "focus": "Emek ve Takdir",
-   "short": "Kendi değerini bilerek işine sahip çık, karşılığını alırsın.",
-   "text": "Maddi kazanımların ve sahip olduklarınla ilgili hislerin bugün daha duyarlı olabilir. Onuncu evindeki Venüs'ün varlığı, mesleki duruşuna saygın ve estetik bir hava katıyor. Sosyal çevrende hararetli tartışmalar yaşansa da sen kendi ilkelerine sadık kalarak soğukkanlılığını koru. Emeğine saygı duy ve bütçeni küçük keyiflerle dengede tutmayı ihmal etme.",
-   "motivation": "Emeğine gösterdiğin özen karşılık bulur.",
-   "basis": "2. evindeki Ay'ın 10. evdeki Venüs ile üçgeni ve 11. evdeki Merkür ile karesi.",
-   "sky_events": [
-    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
-    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 24°24'",
-    "Ay Balık'ta 14°28'",
-    "Merkür Yay'da 15°21'",
-    "Venüs Akrep'te 8°59'",
-    "Mars Başak'ta 6°51'",
-    "Jüpiter Aslan'da 27°00' ℞",
-    "Satürn Koç'ta 7°57'",
-    "Uranüs İkizler'de 2°50' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°55'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-17",
    "focus": "Fikir Paylaşımı",
@@ -234,6 +209,31 @@
     "Uranüs İkizler'de 2°33' ℞",
     "Neptün Koç'ta 1°39'",
     "Plüton Kova'da 4°07'"
+   ],
+   "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-25",
+   "focus": "İçsel Muhasebe",
+   "short": "Günlük işlerini yoluna koyarken zihnini gereksiz yüklerden arındırabilirsin.",
+   "text": "Çalışma ortamında sergilediğin özen ve mesleki statündeki saygınlık, günlük sorumluluklarını rahatça tamamlamana zemin hazırlıyor. Merkür'ün bilinçaltı alanına geçişi ise seni bir süre düşüncelerini gizli tutmaya ve içsel bir planlama yapmaya davet ediyor. Kalabalıkların gürültüsünden biraz uzaklaşıp yalnız başına çalışmak üretkenliğini artıracaktır. Yargılamadan gözlem yapmayı tercih et.",
+   "motivation": "Sessiz odaklanma güç toplar.",
+   "basis": "Merkür bugün 12. evine geçiyor ve 6. evindeki Ay Venüs ile üçgen açıda.",
+   "sky_events": [
+    "Merkür bugün Oğlak'a geçiyor.",
+    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 3°34'",
+    "Ay Yengeç'te 22°18'",
+    "Merkür Yay'da 29°23'",
+    "Venüs Akrep'te 17°02'",
+    "Mars Başak'ta 8°52'",
+    "Jüpiter Aslan'da 26°46' ℞",
+    "Satürn Koç'ta 8°07'",
+    "Uranüs İkizler'de 2°30' ℞",
+    "Neptün Koç'ta 1°39'",
+    "Plüton Kova'da 4°09'"
    ],
    "moon_phase": "Dolunay"
   }
