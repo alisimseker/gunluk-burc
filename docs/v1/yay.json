@@ -1,30 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-19T17:57:59+03:00",
+ "updated": "2026-12-20T02:56:16+03:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "focus": "Odaklı İlham",
-   "short": "Yaratıcılığını somut bir projeye dönüştürüyorsun.",
-   "text": "Beşinci evinde bir araya gelen Ay ve Satürn, keyif aldığın hobilerini ve sanatsal fikirlerini ciddiyetle ele almanı sağlıyor. Heveslerini dağınık bırakmak yerine somut bir esere veya kalıcı bir uğraşa dönüştürebilirsin. Burcundaki Güneş'in Jüpiter ile yaptığı üçgen açı, kendine olan inancını ve vizyonunu doruğa çıkarıyor. Sevdiğin bir üretim alanına bugün belirli bir çalışma takvimi çıkarabilirsin.",
-   "motivation": "Sabırlı heves başarı üretir.",
-   "basis": "Ay 5. evinde Satürn ile kavuşumda.",
-   "sky_events": [],
-   "sky_summary": [
-    "Güneş Yay'da 26°26'",
-    "Ay Koç'ta 9°59'",
-    "Merkür Yay'da 18°27'",
-    "Venüs Akrep'te 10°41'",
-    "Mars Başak'ta 7°22'",
-    "Jüpiter Aslan'da 26°58' ℞",
-    "Satürn Koç'ta 7°58'",
-    "Uranüs İkizler'de 2°46' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°58'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-19",
    "focus": "Bireysel Işıltı",
@@ -235,6 +213,30 @@
     "Uranüs İkizler'de 2°28' ℞",
     "Neptün Koç'ta 1°40'",
     "Plüton Kova'da 4°11'"
+   ],
+   "moon_phase": "Küçülen Ay"
+  },
+  {
+   "date": "2026-12-27",
+   "focus": "İnançlar ve Sezgiler",
+   "short": "Geleceğe dair vizyonunu gizli endişelerin gölgesinde bırakma.",
+   "text": "Uzak hedefler, eğitim veya yeni bakış açıları zihnini meşgul ederken, bilinçaltından yükselen bazı şüpheler adımlarını yavaşlatabilir. Geçmişe dayalı kırgınlıkların hevesini kırmasına izin vermemelisin. İş hayatındaki somut gerekliliklere odaklanmak, zihnindeki soyut çelişkileri yatıştırmanın en sağlam yoludur.",
+   "motivation": "Berrak niyet yolu netleştirir.",
+   "basis": "Dokuzuncu evindeki Ay, on ikinci evindeki Venüs ile kare açı oluşturuyor.",
+   "sky_events": [
+    "Ay ile Venüs arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 5°36'",
+    "Ay Aslan'da 22°04'",
+    "Merkür Oğlak'ta 2°32'",
+    "Venüs Akrep'te 18°57'",
+    "Mars Başak'ta 9°13'",
+    "Jüpiter Aslan'da 26°41' ℞",
+    "Satürn Koç'ta 8°10'",
+    "Uranüs İkizler'de 2°26' ℞",
+    "Neptün Koç'ta 1°40'",
+    "Plüton Kova'da 4°13'"
    ],
    "moon_phase": "Küçülen Ay"
   }

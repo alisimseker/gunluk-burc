@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-20T02:56:16+03:00",
+ "model": "gemini-3.7-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 5°36'",
+   "Ay Aslan'da 22°04'",
+   "Merkür Oğlak'ta 2°32'",
+   "Venüs Akrep'te 18°57'",
+   "Mars Başak'ta 9°13'",
+   "Jüpiter Aslan'da 26°41' ℞",
+   "Satürn Koç'ta 8°10'",
+   "Uranüs İkizler'de 2°26' ℞",
+   "Neptün Koç'ta 1°40'",
+   "Plüton Kova'da 4°13'"
+  ],
+  "events": [
+   "Ay ile Venüs arasında kare açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Küçülen Ay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Harcama ve Keyif",
+   "short": "Eğlence arzun ile bütçe sınırların arasında denge kurman gereken bir gün.",
+   "text": "Sevdiğin aktivitelere zaman ayırmak ve yaratıcı yönünü öne çıkarmak isteyebilirsin. Ancak ortaklaşa kaynaklar veya anlık harcamalar konusunda duygusal kararlar vermeye yatkınsın. Keyif aldığın şeylere bütçe ayırırken sınırlarını korumayı ihmal etme. İş ortamında detay gerektiren sorumluluklara yönelmek, gün içindeki dalgalanmaları yatıştırmana yardımcı olur.",
+   "motivation": "Ölçülü heves huzuru korur.",
+   "basis": "Ay beşinci evinde ilerlerken sekizinci evindeki Venüs ile kare açı yapıyor."
+  },
+  "boga": {
+   "focus": "Ev ve Ortaklık",
+   "short": "İç dünyandaki beklentiler ile ikili ilişkilerindeki tavırlar çatışabilir.",
+   "text": "Kendi alanında huzur bulmak ve dinlenmek isterken, partnerinin veya ortaklarının ilgisizliği ya da aşırı talepleri seni düşündürebilir. İlişkilerde tutkulu ama gergin tutumlar sergilemek yerine beklentilerini açıkça ifade etmelisin. Alınganlıkları büyütmeden önce olaylara daha geniş bir perspektiften bakmayı dene. Sakin kalmak bağları sağlamlaştırır.",
+   "motivation": "Anlayış gerilimi şefkatle çözer.",
+   "basis": "Dördüncü evindeki Ay, yedinci evindeki Venüs ile kare açı kuruyor."
+  },
+  "ikizler": {
+   "focus": "İletişim ve Düzen",
+   "short": "Fikirlerini aktarırken günlük iş ortamındaki detayları gözden kaçırma.",
+   "text": "Yakın çevrenle yapacağın konuşmalarda hevesli bir tavır sergileyebilirsin. Ancak çalışma ortamındaki işlerin getirdiği yük veya iş arkadaşlarınla arandaki ufak sürtüşmeler zihnini dağıtabilir. Aceleyle verilmiş sözler sonradan günlük planını zorlaştırabilir; bu yüzden net ve uygulanabilir sözler vermeye özen göster. Evindeki düzeni korumak enerjini toparlar.",
+   "motivation": "Sözün sadeliği zihni rahatlatır.",
+   "basis": "Ay üçüncü evindeyken altıncı evindeki Venüs ile kare açı oluşturuyor."
+  },
+  "yengec": {
+   "focus": "Maddi Denge",
+   "short": "Kişisel isteklerinle bütçen arasında bir öncelik sıralaması yapmalısın.",
+   "text": "Sahip olduklarını güvenceye alma arzusu öne çıkarken, sanatsal ya da keyif verici harcamalar seni cezbedebilir. Duygusal tatmini alışverişle sağlamak yerine, uzun vadeli güvenliğini destekleyen seçimlere odaklanmalısın. Kardeşler veya yakın dostlarla yapacağın pratik bir sohbet, harcamalar konusunda sağduyulu bir bakış açısı kazanmanı sağlar.",
+   "motivation": "Tutumlu adımlar özgüven tazeler.",
+   "basis": "İkinci evindeki Ay, beşinci evindeki Venüs ile kare açıda bulunuyor."
+  },
+  "aslan": {
+   "focus": "Kişisel Duruş",
+   "short": "Kendi arzuların ile ailenin talepleri arasında bir uyum yakalamalısın.",
+   "text": "Kendini net biçimde ortaya koymak istediğin bir gündesin; ancak aile içi dinamikler veya evle ilgili sorumluluklar üzerinde baskı yaratabilir. Sevdiklerinle inatlaşmak yerine onların duygusal ihtiyaçlarını da hesaba katan bir yol izlemelisin. Günlük rutinlerini aksatmadan, sakin kalarak ilerlemek hem itibarını hem de iç huzurunu korur.",
+   "motivation": "Esnek tavır gücünü çoğaltır.",
+   "basis": "Burcundaki Ay, dördüncü evindeki Venüs ile kare açı yapıyor."
+  },
+  "basak": {
+   "focus": "İçsel Muhasebe",
+   "short": "Zihnindeki gizli kaygıları yakın çevrenle paylaşırken seçici ol.",
+   "text": "Dışarıdan sakin görünsen de iç dünyanda derin sorgulamalar yaşayabilirsin. Yakın çevrenle yapacağın diyaloglarda alınganlıklardan kaçınmalı ve her sözün altında özel bir niyet aramamaya çalışmalısın. Kendi başına kalıp kişisel hedeflerini gözden geçirmek ve bedenine özen göstermek, günün getirdiği gerilimi verimli bir dinginliğe çevirir.",
+   "motivation": "Sessiz sağduyu karmaşayı dağıtır.",
+   "basis": "On ikinci evindeki Ay, üçüncü evindeki Venüs ile kare açı kuruyor."
+  },
+  "terazi": {
+   "focus": "Sosyal Sınırlar",
+   "short": "Arkadaş ortamındaki beklentiler ile maddi imkanlarını tartmalısın.",
+   "text": "Grup etkinliklerinde yer almak ve dostlarınla vakit geçirmek isteyebilirsin. Ne var ki sosyal ortamlarda yapılacak harcamalar veya başkalarının talepleri bütçeni zorlayabilir. Değerini başkalarının onayına bağlamadan, sınırlarını kibarca çizmen gereken anlar olabilir. Kendi iç dünyana çekilip dinlenmek günün karmaşasını hafifletir.",
+   "motivation": "Öz saygın en büyük rehberindir.",
+   "basis": "On birinci evindeki Ay, ikinci evindeki Venüs ile kare açı gerçekleştiriyor."
+  },
+  "akrep": {
+   "focus": "Meslek ve Kimlik",
+   "short": "Kariyer hedeflerin ile kişisel isteklerin arasında denge kurmalısın.",
+   "text": "Toplum önündeki sorumlulukların ve iş hayatındaki görünürlüğün bugün yüksek bir tempo gerektirebilir. Ancak kendi isteklerinden taviz vermekte zorlanabilir, üstlerinle veya ortaklarınla güç dengesi içine girebilirsin. Profesyonel duruşunu korurken kişisel zarafetinden ödün vermemeli, meseleleri gurur meselesi haline getirmemelisin.",
+   "motivation": "Soğukkanlı duruş saygı uyandırır.",
+   "basis": "Onuncu evindeki Ay, burcundaki Venüs ile kare açı yapıyor."
+  },
+  "yay": {
+   "focus": "İnançlar ve Sezgiler",
+   "short": "Geleceğe dair vizyonunu gizli endişelerin gölgesinde bırakma.",
+   "text": "Uzak hedefler, eğitim veya yeni bakış açıları zihnini meşgul ederken, bilinçaltından yükselen bazı şüpheler adımlarını yavaşlatabilir. Geçmişe dayalı kırgınlıkların hevesini kırmasına izin vermemelisin. İş hayatındaki somut gerekliliklere odaklanmak, zihnindeki soyut çelişkileri yatıştırmanın en sağlam yoludur.",
+   "motivation": "Berrak niyet yolu netleştirir.",
+   "basis": "Dokuzuncu evindeki Ay, on ikinci evindeki Venüs ile kare açı oluşturuyor."
+  },
+  "oglak": {
+   "focus": "Paylaşımlar ve Güven",
+   "short": "Sosyal çevrendeki ilişkiler ile finansal ortaklıklarını birbirinden ayır.",
+   "text": "Ortak yürütülen bütçeler veya derin duygusal bağlar gündeminde ağırlık kazanabilir. Dostluklarla maddi konuların birbirine karışması bazı pürüzlere yol açabileceğinden, sınırları baştan net çizmelisin. Kendi hedeflerine odaklanırken, prensiplerinden taviz vermeden uzlaşmacı bir dil kullanmak çıkmazları kolayca aşmanı sağlar.",
+   "motivation": "Mesafe güvenin teminatıdır.",
+   "basis": "Sekizinci evindeki Ay, on birinci evindeki Venüs ile kare açı yapıyor."
+  },
+  "kova": {
+   "focus": "İlişki Dengeleri",
+   "short": "Özel hayatındaki talepler ile mesleki sorumluluklarını uzlaştır.",
+   "text": "İkili ilişkilerinde ilgi ve onay beklentisi artabilir; ancak kariyerindeki zorunluluklar dikkatini başka yöne çekebilir. Karşındaki kişiyi ihmal etmemek adına açık bir diyalog kurmalı, suçlayıcı tavırlardan uzak durmalısın. Kendi sınırlarını korurken başkalarının duygularını önemsemek ilişkilerindeki gerilimi azaltır.",
+   "motivation": "Dürüst paylaşım köprüleri onarır.",
+   "basis": "Yedinci evindeki Ay, onuncu evindeki Venüs ile kare açıda bulunuyor."
+  },
+  "balik": {
+   "focus": "Gündelik Düzen",
+   "short": "Rutin işlerini toparlarken uzak hedeflerin getirdiği dalgınlığa kapılma.",
+   "text": "Günlük işlerini rayına oturtmak ve sağlığına özen göstermek adına çaba sarf edebilirsin. Ancak zihninin uzak planlara veya felsefi konulara kayması, masandaki işlerin aksamasına neden olabilir. Yapılması gereken görevleri ertelemeden sırayla tamamlamalı, ikili ilişkilerinde yapıcı ve somut önerilerle ilerlemelisin.",
+   "motivation": "Küçük gayretler günü hafifletir.",
+   "basis": "Altıncı evindeki Ay, dokuzuncu evindeki Venüs ile kare açı kuruyor."
+  }
+ }
+}
