@@ -1,35 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-18T18:44:17+03:00",
+ "updated": "2026-12-19T03:36:36+03:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "focus": "Maddi Özgüven",
-   "short": "Duygusal dalgaları geride bırakıp somut güvencelere odaklan.",
-   "text": "Burcundaki yoğun duygusal dalgalanmalar yerini somut güvencelere ve kazanç planlarına bırakıyor. Kariyer hedeflerinle kişisel duruşun arasında gerilim yaratan İlk Dördün, artık kararsız kalmaman gerektiğini hatırlatıyor. Maddi konularda aceleci davranmak yerine sahip olduğun kaynakları sağlamlaştırmayı seçmelisin. Cüzdanını ya da masandaki evrakları düzenlemek iç huzurunu artıracaktır.",
-   "motivation": "Kendi değerine kararlılıkla sarıl.",
-   "basis": "Balık burcundaki İlk Dördün ve Ay'ın Koç'a geçişi.",
-   "sky_events": [
-    "Bugün İlk Dördün (Balık burcunda) gerçekleşiyor.",
-    "Ay bugün Koç'a geçiyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 25°25'",
-    "Ay Balık'ta 27°01'",
-    "Merkür Yay'da 16°54'",
-    "Venüs Akrep'te 9°50'",
-    "Mars Başak'ta 7°07'",
-    "Jüpiter Aslan'da 26°59' ℞",
-    "Satürn Koç'ta 7°57'",
-    "Uranüs İkizler'de 2°48' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°56'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-18",
    "focus": "Maddi İntizam",
@@ -236,6 +209,34 @@
     "Plüton Kova'da 4°09'"
    ],
    "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-26",
+   "focus": "Günlük Verim",
+   "short": "İşlerini sıraya koyarak zihnindeki karmaşayı kolayca giderebilirsin.",
+   "text": "Gündelik işlerini toparlamak ve bedenine özen göstermek adına uygun bir gün. Altıncı hanene adım atan Ay, ikinci alandaki Satürn uyumuyla bütçeni ve sağlığını disipline etmene destek oluyor. Sosyal ortamlarda sana iletilen her söze hemen inanmamalı, bilgi kirliliğine karşı tedbiri elden bırakmamalısın. Masanı düzenleyip yarım kalan işlerini bitirmek günün yükünü hafifletecektir.",
+   "motivation": "Küçük adımlar bütünü toparlar.",
+   "basis": "Ay 6. evinde ilerlerken 2. evdeki Satürn'e üçgen açı gönderiyor.",
+   "sky_events": [
+    "Ay bugün Aslan'a geçiyor.",
+    "Merkür ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 4°35'",
+    "Ay Aslan'da 7°21'",
+    "Merkür Oğlak'ta 0°57'",
+    "Venüs Akrep'te 17°59'",
+    "Mars Başak'ta 9°03'",
+    "Jüpiter Aslan'da 26°44' ℞",
+    "Satürn Koç'ta 8°08'",
+    "Uranüs İkizler'de 2°28' ℞",
+    "Neptün Koç'ta 1°40'",
+    "Plüton Kova'da 4°11'"
+   ],
+   "moon_phase": "Küçülen Ay"
   }
  ]
 }

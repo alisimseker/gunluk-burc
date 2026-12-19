@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-19T03:36:36+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 4°35'",
+   "Ay Aslan'da 7°21'",
+   "Merkür Oğlak'ta 0°57'",
+   "Venüs Akrep'te 17°59'",
+   "Mars Başak'ta 9°03'",
+   "Jüpiter Aslan'da 26°44' ℞",
+   "Satürn Koç'ta 8°08'",
+   "Uranüs İkizler'de 2°28' ℞",
+   "Neptün Koç'ta 1°40'",
+   "Plüton Kova'da 4°11'"
+  ],
+  "events": [
+   "Ay bugün Aslan'a geçiyor.",
+   "Merkür ile Neptün arasında kare açısı bugün tam oluyor.",
+   "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+   "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Küçülen Ay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Yaratıcı Cesaret",
+   "short": "Disiplinli adımlarla hevesini somut bir projeye dönüştürebilirsin.",
+   "text": "Günün ilerleyen saatlerinde içindeki üretken kıvılcımı ciddiyetle ele almak isteyebilirsin. Beşinci alanına adım atan Ay, burcunda yer alan Satürn desteğiyle hobilerine ya da sevdiklerine vakit ayırırken sınırlarını sağlam çizmeni kolaylaştırıyor. Mesleki konularda ise zihnin bulanıklaşabileceğinden fevri kararlardan kaçınmalısın. Sevdiğin bir uğraşa zaman ayırarak zihnini sakinleştir.",
+   "motivation": "Cesur adımlar emekle parlar.",
+   "basis": "Ay Aslan'da parıldarken burcundaki Satürn'e üçgen yapıyor."
+  },
+  "boga": {
+   "focus": "Yuva Dinginliği",
+   "short": "Kendi özel alanında toparlayıcı ve sakin anlar yaratabilirsin.",
+   "text": "Gündelik koşturmacanın ardından evinde sükunet bulmak sana çok iyi gelecektir. Dördüncü hanene yerleşen Ay, 12. alandaki Satürn desteğiyle zihnini toparlamana ve içsel bir dinginlik yakalamana imkan tanıyor. Uzak planlar veya eğitimle ilgili ayrıntılarda yanılgıya düşmemek adına aceleci davranmamalısın. Akşam saatlerini yaşam alanını düzenleyip dinlenmeye ayır.",
+   "motivation": "Dingin yuva ferahlık verir.",
+   "basis": "Ay 4. eve geçerken 12. evdeki Satürn'den üçgen destek alıyor."
+  },
+  "ikizler": {
+   "focus": "Yaratıcı İletişim",
+   "short": "Özgün fikirlerini çevrenle paylaşırken detayları gözden kaçırma.",
+   "text": "Zihnindeki parlak düşünceleri çevrene aktarma arzun belirginleşiyor. Sosyal çevrenden alacağın yapıcı geri bildirimler, aklındaki projeleri somutlaştırmana yardım edebilir. Ancak ortaklaşa maddi konularda veya verilen sözlerde detayları iki kez kontrol etmende fayda var; belirsiz ifadelere karşı uyanık ol. Bugün aklına gelen orijinal bir fikri hemen not et ve güvendiğin bir dostunla sakince müzakere et.",
+   "motivation": "Özgün düşünce netlikle parlar.",
+   "basis": "Ay 3. evinde ilerlerken 1. evindeki Uranüs ile sekstil, 11. evindeki Satürn ile üçgen açı yapıyor."
+  },
+  "yengec": {
+   "focus": "Kişisel Güvence",
+   "short": "Kaynaklarını korumak ve sağlam adımlar atmak bugün önceliğin olmalı.",
+   "text": "Bireysel ihtiyaçlarını ve bütçeni güvence altına alma isteğin bugün ağır basıyor. İkinci hanene geçen Ay, kariyer evindeki Satürn desteğiyle harcamalarında ölçüyü kaçırmamanı ve hedeflerine sadık kalmanı sağlıyor. İkili görüşmelerde yanlış anlamalara açık bir zemin olduğundan net konuşmaya dikkat etmelisin. Somut adımlar atarak elindeki imkanları akılcı bir planla koruyabilirsin.",
+   "motivation": "Sağduyulu plan güveni büyütür.",
+   "basis": "Ay 2. evine geçiş yapıp 10. evdeki Satürn'e üçgen açıyla bağlanıyor."
+  },
+  "aslan": {
+   "focus": "Özgüvenli Adımlar",
+   "short": "İsteklerini ön plana alıp kararlılıkla hareket edebileceğin bir gün.",
+   "text": "Günün getirdiği canlılık doğrudan kişisel duruşuna yansıyor. Burcuna yerleşen Ay, dokuzuncu alandaki Satürn desteğiyle ideallerine doğru daha sağlam adımlarla ilerlemeni kolaylaştırıyor. Çalışma ortamında iletişim kazalarına mahal vermemek için yazışmalarını dikkatle kontrol etmende fayda var. Kendine vakit ayırıp seni geliştiren hedeflere odaklanmak bugünün anahtarı.",
+   "motivation": "Kendi ışığına güvenle sarıl.",
+   "basis": "Ay burcuna geçip 9. evdeki Satürn'e üçgen oluşturuyor."
+  },
+  "basak": {
+   "focus": "İçsel Dinlenme",
+   "short": "Geri planda kalıp iç dünyanı toparlamak sana aradığın dinginliği sunar.",
+   "text": "Dış dünyanın temposundan bir adım geriye çekilip nefes almak isteyebilirsin. On ikinci hanene geçen Ay, sekizinci alandaki Satürn etkileşimi sayesinde içsel gerginlikleri yatıştırmana yardım ediyor. Sosyal ortamlarda ya da eğlenceli planlarda yanlış anlaşılmalar olabileceğinden sınırlarını net belirlemelisin. Kendinle baş başa kalacağın sessiz bir köşe yaratmak sana çok iyi gelecektir.",
+   "motivation": "İçsel sükunet gücünü tazeler.",
+   "basis": "Ay 12. evinde bulunup 8. evdeki Satürn'e üçgen açı gönderiyor."
+  },
+  "terazi": {
+   "focus": "Sosyal Dayanışma",
+   "short": "Dostlarınla bir araya gelmek geleceğe daha umutla bakmanı sağlayabilir.",
+   "text": "Sosyal çevrenle kurduğun bağların önem kazandığı bir zaman dilimindesin. On birinci hanene geçen Ay, yedinci alandaki Satürn desteğiyle güvenilir dostlukların kıymetini bir kez daha hatırlatıyor. Aile fertleriyle konuşurken dalgınlıktan kaynaklanan ufak pürüzlere karşı hoşgörülü olmaya çalışmalısın. Bir arkadaşınla geleceğe dair hedefleri masaya yatırmak sana moral kazandırabilir.",
+   "motivation": "Samimi dostluklar umut aşılar.",
+   "basis": "Ay 11. evine geçerken 7. evdeki Satürn'e üçgen açı kuruyor."
+  },
+  "akrep": {
+   "focus": "Mesleki Sorumluluk",
+   "short": "Kariyerinde üstlendiğin görevleri titizlikle tamamlayabileceğin bir gün.",
+   "text": "Hedeflerin ve toplum önündeki duruşun ön plana çıkıyor. Onuncu hanene ilerleyen Ay, altıncı alandaki Satürn uyumu sayesinde iş ortamındaki görevlerini ciddiyetle tamamlamana yardımcı oluyor. Günlük haberleşmelerde veya resmi işlerde detayları atlamamak için temkinli davranmanda yarar var. Önemli bir sorumluluğu üstlenerek işindeki yetkinliğini gösterebilirsin.",
+   "motivation": "Ciddiyetle yürütülen iş parıldar.",
+   "basis": "Ay 10. evinde, 6. evdeki Satürn'e üçgen yapıyor."
+  },
+  "yay": {
+   "focus": "Hayat Görüşü",
+   "short": "Yeni bakış açıları keşfetmek hevesini ve merakını canlandırabilir.",
+   "text": "Ufkunu açacak yeni bilgiler edinmek ve dünyayı daha geniş kavramak isteyebilirsin. Dokuzuncu hanene geçen Ay, beşinci alandaki Satürn etkisiyle sanatsal ya da felsefi heveslerini sağlam bir temele oturtmana imkan veriyor. Maddi konularda aceleci harcamalardan uzak durup bütçeni koruman gereken bir gündesin. Merak duyduğun bir konuda araştırma yaparak günün verimini artırabilirsin.",
+   "motivation": "Merakın peşinden kararlılıkla yürü.",
+   "basis": "Ay 9. evine geçip 5. evdeki Satürn'e üçgen açı gönderiyor."
+  },
+  "oglak": {
+   "focus": "Finansal Netlik",
+   "short": "Karar alırken belirsizlikleri ayıklayıp somut gerçeklere tutunmalısın.",
+   "text": "Ortaklaşa bütçeler ve duygusal paylaşımlar gündeminde ağırlık kazanabilir. Sekizinci hanene geçen Ay, dördüncü alandaki Satürn uyumuyla ailevi güvenceyi pekiştirmeni kolaylaştırıyor. Burcundaki Merkür ile dördüncü alandaki Neptün arasındaki kare açı ise ev konularında yanlış algılara açık olabileceğini gösteriyor. Önemli bir anlaşma yapmadan önce şartları dikkatle oku.",
+   "motivation": "Gerçeklere yaslanan adım sağlamdır.",
+   "basis": "Burcundaki Merkür ile 4. evindeki Neptün arasındaki kare açı kesinleşiyor."
+  },
+  "kova": {
+   "focus": "İkili Uzlaşma",
+   "short": "İlişkilerinde açık ve yapıcı bir tutum sergilemek uyumu güçlendirir.",
+   "text": "Karşındaki insanlarla kurduğun iletişim bugün belirleyici bir rol oynuyor. Yedinci hanene geçen Ay, üçüncü alandaki Satürn desteğiyle ciddi konuşmaları sağduyuyla yönetmene zemin hazırlıyor. Arka planda dönen dedikodulara veya teyit edilmemiş haberlere itibar etmemen zihnini berrak tutmanı sağlayacaktır. Karşılıklı empati kurarak anlaşmazlıkları tatlıya bağlayabilirsin.",
+   "motivation": "Sağduyulu diyalog köprüler kurar.",
+   "basis": "Ay 7. evine geçiş yaparak 3. evdeki Satürn'e üçgen açı yapıyor."
+  },
+  "balik": {
+   "focus": "Günlük Verim",
+   "short": "İşlerini sıraya koyarak zihnindeki karmaşayı kolayca giderebilirsin.",
+   "text": "Gündelik işlerini toparlamak ve bedenine özen göstermek adına uygun bir gün. Altıncı hanene adım atan Ay, ikinci alandaki Satürn uyumuyla bütçeni ve sağlığını disipline etmene destek oluyor. Sosyal ortamlarda sana iletilen her söze hemen inanmamalı, bilgi kirliliğine karşı tedbiri elden bırakmamalısın. Masanı düzenleyip yarım kalan işlerini bitirmek günün yükünü hafifletecektir.",
+   "motivation": "Küçük adımlar bütünü toparlar.",
+   "basis": "Ay 6. evinde ilerlerken 2. evdeki Satürn'e üçgen açı gönderiyor."
+  }
+ }
+}

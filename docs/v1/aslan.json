@@ -1,35 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-18T18:44:17+03:00",
+ "updated": "2026-12-19T03:36:36+03:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "focus": "Yeni Perspektifler",
-   "short": "Bunalatan iç muhasebeleri bırakıp yeni deneyimlere kanat aç.",
-   "text": "Derin sorgulamaların yükünü geride bırakıp daha geniş pencerelerden hayata bakma zamanı geldi. Maddi ve duygusal paylaşımlardaki pürüzleri çözmek için sakin ve dürüst kalmak sana avantaj sağlar. Gün ilerledikçe zihnindeki kısıtlayıcı kaygılar dağılıyor, yeni şeyler öğrenme hevesin canlanıyor. İlgi duyduğun bir konuda araştırma yapmak veya yeni bir rota planlamak modunu hızla yükseltecektir.",
-   "motivation": "Cesur bakış ufukları tazeler.",
-   "basis": "Ay'ın 8. evdeki İlk Dördün ardından 9. eve geçmesi.",
-   "sky_events": [
-    "Bugün İlk Dördün (Balık burcunda) gerçekleşiyor.",
-    "Ay bugün Koç'a geçiyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 25°25'",
-    "Ay Balık'ta 27°01'",
-    "Merkür Yay'da 16°54'",
-    "Venüs Akrep'te 9°50'",
-    "Mars Başak'ta 7°07'",
-    "Jüpiter Aslan'da 26°59' ℞",
-    "Satürn Koç'ta 7°57'",
-    "Uranüs İkizler'de 2°48' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°56'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-18",
    "focus": "Fikir Disiplini",
@@ -236,6 +209,34 @@
     "Plüton Kova'da 4°09'"
    ],
    "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-26",
+   "focus": "Özgüvenli Adımlar",
+   "short": "İsteklerini ön plana alıp kararlılıkla hareket edebileceğin bir gün.",
+   "text": "Günün getirdiği canlılık doğrudan kişisel duruşuna yansıyor. Burcuna yerleşen Ay, dokuzuncu alandaki Satürn desteğiyle ideallerine doğru daha sağlam adımlarla ilerlemeni kolaylaştırıyor. Çalışma ortamında iletişim kazalarına mahal vermemek için yazışmalarını dikkatle kontrol etmende fayda var. Kendine vakit ayırıp seni geliştiren hedeflere odaklanmak bugünün anahtarı.",
+   "motivation": "Kendi ışığına güvenle sarıl.",
+   "basis": "Ay burcuna geçip 9. evdeki Satürn'e üçgen oluşturuyor.",
+   "sky_events": [
+    "Ay bugün Aslan'a geçiyor.",
+    "Merkür ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 4°35'",
+    "Ay Aslan'da 7°21'",
+    "Merkür Oğlak'ta 0°57'",
+    "Venüs Akrep'te 17°59'",
+    "Mars Başak'ta 9°03'",
+    "Jüpiter Aslan'da 26°44' ℞",
+    "Satürn Koç'ta 8°08'",
+    "Uranüs İkizler'de 2°28' ℞",
+    "Neptün Koç'ta 1°40'",
+    "Plüton Kova'da 4°11'"
+   ],
+   "moon_phase": "Küçülen Ay"
   }
  ]
 }

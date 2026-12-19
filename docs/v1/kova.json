@@ -1,35 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-18T18:44:17+03:00",
+ "updated": "2026-12-19T03:36:36+03:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "focus": "Fikir Paylaşımı",
-   "short": "Bütçe planlarını tamamlayıp yeni fikirleri seslendirmeye başla.",
-   "text": "Maddi hesapları bir kenara bırakıp aklındaki yeni fikirleri yakın çevrene aktarmak isteyebilirsin. Sosyal çevrenle ilgili harcamalar ile kişisel birikimin arasında doğan gerilimi akılcı bir bütçeyle aşabilirsin. Uranüs ile kurulan destekleyici temas sayesinde yaratıcı projelerini ifade ederken alışılmışın dışında çözümler üretebilirsin. Zihnindeki taslakları yazıya dökerek somutlaştır.",
-   "motivation": "Diri zihin yeni yollar keşfeder.",
-   "basis": "Ay'ın 2. evden 3. eve geçmesi ve 5. evdeki Uranüs ile sekstili.",
-   "sky_events": [
-    "Bugün İlk Dördün (Balık burcunda) gerçekleşiyor.",
-    "Ay bugün Koç'a geçiyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 25°25'",
-    "Ay Balık'ta 27°01'",
-    "Merkür Yay'da 16°54'",
-    "Venüs Akrep'te 9°50'",
-    "Mars Başak'ta 7°07'",
-    "Jüpiter Aslan'da 26°59' ℞",
-    "Satürn Koç'ta 7°57'",
-    "Uranüs İkizler'de 2°48' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°56'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-18",
    "focus": "Sözlü Netlik",
@@ -236,6 +209,34 @@
     "Plüton Kova'da 4°09'"
    ],
    "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-26",
+   "focus": "İkili Uzlaşma",
+   "short": "İlişkilerinde açık ve yapıcı bir tutum sergilemek uyumu güçlendirir.",
+   "text": "Karşındaki insanlarla kurduğun iletişim bugün belirleyici bir rol oynuyor. Yedinci hanene geçen Ay, üçüncü alandaki Satürn desteğiyle ciddi konuşmaları sağduyuyla yönetmene zemin hazırlıyor. Arka planda dönen dedikodulara veya teyit edilmemiş haberlere itibar etmemen zihnini berrak tutmanı sağlayacaktır. Karşılıklı empati kurarak anlaşmazlıkları tatlıya bağlayabilirsin.",
+   "motivation": "Sağduyulu diyalog köprüler kurar.",
+   "basis": "Ay 7. evine geçiş yaparak 3. evdeki Satürn'e üçgen açı yapıyor.",
+   "sky_events": [
+    "Ay bugün Aslan'a geçiyor.",
+    "Merkür ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 4°35'",
+    "Ay Aslan'da 7°21'",
+    "Merkür Oğlak'ta 0°57'",
+    "Venüs Akrep'te 17°59'",
+    "Mars Başak'ta 9°03'",
+    "Jüpiter Aslan'da 26°44' ℞",
+    "Satürn Koç'ta 8°08'",
+    "Uranüs İkizler'de 2°28' ℞",
+    "Neptün Koç'ta 1°40'",
+    "Plüton Kova'da 4°11'"
+   ],
+   "moon_phase": "Küçülen Ay"
   }
  ]
 }

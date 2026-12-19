@@ -1,35 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-18T18:44:17+03:00",
+ "updated": "2026-12-19T03:36:36+03:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "focus": "Kişisel Uyanış",
-   "short": "İçindeki durgunluk yerini taptaze bir atılım hevesine bırakıyor.",
-   "text": "Uzun zamandır ertelediğin veya arka plana ittiğin düşünceler gün ortasında netleşmeye başlıyor. İnançlarınla sezgilerin arasında hissettiğin gerilim, seni hareketsiz bırakmak yerine neyi gerçekten istediğini görmeni sağlayacak. Kabuğundan sıyrılıp kendi isteklerine odaklanmak için iyi bir eşiktesin; bedensel canlılığını artıracak kısa bir yürüyüşle kafanı toparla ve ilk hamleni planla.",
-   "motivation": "Tereddüdü bırak, canlılıkla adım at.",
-   "basis": "İlk Dördün 12. evinde tamamlanırken Ay gün içinde senin burcuna geçiyor.",
-   "sky_events": [
-    "Bugün İlk Dördün (Balık burcunda) gerçekleşiyor.",
-    "Ay bugün Koç'a geçiyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 25°25'",
-    "Ay Balık'ta 27°01'",
-    "Merkür Yay'da 16°54'",
-    "Venüs Akrep'te 9°50'",
-    "Mars Başak'ta 7°07'",
-    "Jüpiter Aslan'da 26°59' ℞",
-    "Satürn Koç'ta 7°57'",
-    "Uranüs İkizler'de 2°48' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°56'"
-   ],
-   "moon_phase": "İlk Dördün"
-  },
   {
    "date": "2026-12-18",
    "focus": "Bireysel Sorumluluk",
@@ -236,6 +209,34 @@
     "Plüton Kova'da 4°09'"
    ],
    "moon_phase": "Dolunay"
+  },
+  {
+   "date": "2026-12-26",
+   "focus": "Yaratıcı Cesaret",
+   "short": "Disiplinli adımlarla hevesini somut bir projeye dönüştürebilirsin.",
+   "text": "Günün ilerleyen saatlerinde içindeki üretken kıvılcımı ciddiyetle ele almak isteyebilirsin. Beşinci alanına adım atan Ay, burcunda yer alan Satürn desteğiyle hobilerine ya da sevdiklerine vakit ayırırken sınırlarını sağlam çizmeni kolaylaştırıyor. Mesleki konularda ise zihnin bulanıklaşabileceğinden fevri kararlardan kaçınmalısın. Sevdiğin bir uğraşa zaman ayırarak zihnini sakinleştir.",
+   "motivation": "Cesur adımlar emekle parlar.",
+   "basis": "Ay Aslan'da parıldarken burcundaki Satürn'e üçgen yapıyor.",
+   "sky_events": [
+    "Ay bugün Aslan'a geçiyor.",
+    "Merkür ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 4°35'",
+    "Ay Aslan'da 7°21'",
+    "Merkür Oğlak'ta 0°57'",
+    "Venüs Akrep'te 17°59'",
+    "Mars Başak'ta 9°03'",
+    "Jüpiter Aslan'da 26°44' ℞",
+    "Satürn Koç'ta 8°08'",
+    "Uranüs İkizler'de 2°28' ℞",
+    "Neptün Koç'ta 1°40'",
+    "Plüton Kova'da 4°11'"
+   ],
+   "moon_phase": "Küçülen Ay"
   }
  ]
 }
