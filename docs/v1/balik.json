@@ -1,36 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-20T18:13:53+03:00",
+ "updated": "2026-12-21T03:30:19+03:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "focus": "Görünür Başarı",
-   "short": "Mesleki gayretlerinin karşılık bulduğu verimli bir akıştasın.",
-   "text": "Onuncu evindeki Güneş ile günlük emeklerini simgeleyen Jüpiter arasındaki uyum, kariyerinde saygınlık kazanmanı kolaylaştırıyor. Üstlendiğin sorumlulukları neşeyle yerine getirebilir, amirlerinden veya iş çevrenden destek görebilirsin. Detaylara gösterdiğin özen görünür hale geliyor. İsteklerini somutlaştıracak küçük ama etkili bir adım atmaktan çekinme.",
-   "motivation": "Kararlı emek itibarını sağlamlaştırır.",
-   "basis": "Onuncu evindeki Güneş ile altıncı evindeki Jüpiter arasında üçgen açı gerçekleşiyor.",
-   "sky_events": [
-    "Ay bugün Boğa'ya geçiyor.",
-    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 27°27'",
-    "Ay Koç'ta 23°23'",
-    "Merkür Yay'da 20°00'",
-    "Venüs Akrep'te 11°34'",
-    "Mars Başak'ta 7°36'",
-    "Jüpiter Aslan'da 26°57' ℞",
-    "Satürn Koç'ta 7°59'",
-    "Uranüs İkizler'de 2°43' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°59'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-20",
    "focus": "Fikir Birliği",
@@ -237,6 +209,33 @@
     "Uranüs İkizler'de 2°26' ℞",
     "Neptün Koç'ta 1°40'",
     "Plüton Kova'da 4°13'"
+   ],
+   "moon_phase": "Küçülen Ay"
+  },
+  {
+   "date": "2026-12-28",
+   "focus": "Ortaklık Dinamikleri",
+   "short": "Karşındaki insanı dikkatle dinleyerek ilişkini güçlendirebilirsin.",
+   "text": "Birebir ilişkilerinde yapıcı ve düzenleyici bir tutum sergilemek sana kapılar açabilir. Sosyal çevrenden gelen fikirleri partnerinle veya iş ortağınla paylaşarak uyum yakalayabilirsin. Ev ortamından kaynaklanan ani gerginliklere karşı sakinliğini koruman huzurunu güvenceye alır. İkili diyaloglarda net ve şeffaf olmak her iki tarafa da rahatlık verir.",
+   "motivation": "Özenli dinleyiş güven inşa eder.",
+   "basis": "7. eve geçen Ay'ın 11. evdeki Güneş ve Merkür ile üçgen açısı.",
+   "sky_events": [
+    "Ay bugün Başak'a geçiyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 6°37'",
+    "Ay Başak'ta 6°22'",
+    "Merkür Oğlak'ta 4°07'",
+    "Venüs Akrep'te 19°55'",
+    "Mars Başak'ta 9°23'",
+    "Jüpiter Aslan'da 26°38' ℞",
+    "Satürn Koç'ta 8°12'",
+    "Uranüs İkizler'de 2°24' ℞",
+    "Neptün Koç'ta 1°41'",
+    "Plüton Kova'da 4°14'"
    ],
    "moon_phase": "Küçülen Ay"
   }

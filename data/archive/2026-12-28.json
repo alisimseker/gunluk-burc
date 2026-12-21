@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-21T03:30:19+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 6°37'",
+   "Ay Başak'ta 6°22'",
+   "Merkür Oğlak'ta 4°07'",
+   "Venüs Akrep'te 19°55'",
+   "Mars Başak'ta 9°23'",
+   "Jüpiter Aslan'da 26°38' ℞",
+   "Satürn Koç'ta 8°12'",
+   "Uranüs İkizler'de 2°24' ℞",
+   "Neptün Koç'ta 1°41'",
+   "Plüton Kova'da 4°14'"
+  ],
+  "events": [
+   "Ay bugün Başak'a geçiyor.",
+   "Güneş ile Ay arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Küçülen Ay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Çalışma Temposu",
+   "short": "İş ortamındaki ayrıntıları pratik çözümlerle yoluna koyabilirsin.",
+   "text": "Masanın üzerindeki biriken işleri toparlamak için zihninin berrak olduğu saatlerdesin. Kariyerindeki üstlerinle görev dağılımı yaparken net ifadeler seçmen işleri oldukça hızlandırır. Ani gelişen haberler planını kısa süreliğine sarsabilir, ancak yöntemli ilerleyerek kontrolü elinde tutabilirsin. Detaylara gösterdiğin titizlik günün sonunda sana zaman kazandıracaktır.",
+   "motivation": "Yöntemli emek karmaşayı dağıtır.",
+   "basis": "6. eve geçen Ay'ın 10. evdeki Güneş ve Merkür ile üçgen açısı."
+  },
+  "boga": {
+   "focus": "Üretken İlham",
+   "short": "Yeteneklerini somut bir esere veya projeye dönüştürebilirsin.",
+   "text": "Sevdiğin uğraşlara odaklanmak hem zihnini dinlendirecek hem de pratik sonuçlar üretmeni sağlayacak. Uzun vadeli hedeflerine katkı sunacak bir fikri bugün rahatça projelendirebilirsin. Harcamalar konusunda ani kararlara kapılmadan, sadece ihtiyacın olan malzemelere yönelmen faydalı olur. Kendine ayırdığın vakti üretken bir disiplinle taçlandır.",
+   "motivation": "İlhamını sabırla yoğur.",
+   "basis": "5. eve geçen Ay'ın 9. evdeki Güneş ve Merkür ile kurduğu üçgen açı."
+  },
+  "ikizler": {
+   "focus": "Evdeki Sorumluluklar",
+   "short": "Yaşam alanındaki ani pürüzleri planlı adımlarla kolayca çözebilirsin.",
+   "text": "Hane içindeki işleri toparlamak ve kişisel alanını düzene sokmak bugün önceliğin haline gelebilir. Kendi içindeki huzursuz kıpırtılar ya da aniden değişen fikirler aile ortamında küçük sürtüşmelere yol açmasın. Maddi paylaşımlar veya ortak harcamalar konusunda net kararlar alarak gereksiz ayrıntıları ayıklayabilirsin. Fazlalıklardan kurtulmak zihnini de rahatlatacaktır.",
+   "motivation": "Düzenlenen mekan dinginlik aşılar.",
+   "basis": "Ay dördüncü evine geçerek birinci evindeki Uranüs ile kare açı yapıyor."
+  },
+  "yengec": {
+   "focus": "Anlaşılır İletişim",
+   "short": "Görüşmelerinde net ve yapıcı bir dil kullanarak uzlaşma sağlayabilirsin.",
+   "text": "Yazışmalarını toparlamak ve önemli telefonları aradan çıkarmak için günün akışı seni destekliyor. Birlikte hareket ettiğin kişilerle ortak kararlar alırken ayrıntıları atlamamak sana güven kazandırır. Zihnindeki arka plan gürültüsünü bir kenara bırakıp sadece önündeki konuya odaklanmalısın. Açık ve dolaysız cümleler olası yanlış anlamaları baştan önler.",
+   "motivation": "Açık fikir kolay uzlaştırır.",
+   "basis": "3. eve geçen Ay'ın 7. evdeki Güneş ve Merkür ile üçgen açısı."
+  },
+  "aslan": {
+   "focus": "Gelir Gider Dengesi",
+   "short": "Maddi konuları planlı yönetmek içsel güvenceni pekiştirir.",
+   "text": "Cüzdanını ve harcamalarını gözden geçirerek pratik bir bütçe oluşturabilirsin. Günlük işlerini aksatmadan sürdürürken gereksiz masrafları ayıklamak sana ferahlık sağlayacaktır. Sosyal ortamlarda aniden beliren harcama baskılarına karşı soğukkanlı duruşunu korumalısın. Emeğinin karşılığını korumak için bugün ölçülü adımlar atmayı tercih et.",
+   "motivation": "Hesaplı olmak özgürlük getirir.",
+   "basis": "2. eve geçen Ay'ın 6. evdeki Güneş ve Merkür ile kurduğu üçgen açı."
+  },
+  "basak": {
+   "focus": "Kişisel Netlik",
+   "short": "Kendi isteklerini merkeze alıp becerilerini ortaya koyma vaktindesin.",
+   "text": "Bugün kendi ihtiyaçlarına odaklanmak ve yarım kalan işleri sıraya koymak sana çok daha pratik bir güç katıyor. Sevdiğin uğraşlara vakit ayırmak, düşüncelerini net kelimelerle ifade etmek işlerini oldukça kolaylaştıracak. Kariyerindeki ani yön değişimleri karşısında telaş etmeden bildiğin yöntemlerle ilerle. Somut adımlarla kurduğun düzen hızla sonuç verecektir.",
+   "motivation": "Net tercihler yolu kısaltır.",
+   "basis": "Ay birinci evine geçerek beşinci evindeki Güneş ve Merkür ile üçgen açı kuruyor."
+  },
+  "terazi": {
+   "focus": "İçsel Sadeleşme",
+   "short": "Gürültüden uzaklaşarak zihnini dinlendirmek gününü hafifletir.",
+   "text": "Biraz yavaşlamak ve kafandaki düşünceleri sıraya koymak bugün sana çok iyi gelebilir. Evinde sakin vakit geçirip iç sesini dinlemek, son günlerin yorgunluğunu üzerinden atmana yardım eder. Uzaklarla veya resmi işlerle ilgili beklenmedik gelişmeleri sakince gözlemlemelisin. Kendine şefkatli bir alan tanıyıp gereksiz telaşlardan geri çekil.",
+   "motivation": "Sessizlik ruhu dinlendirir.",
+   "basis": "12. eve geçen Ay'ın 4. evdeki Güneş ve Merkür ile üçgen açısı."
+  },
+  "akrep": {
+   "focus": "Ortak Projeler",
+   "short": "Arkadaşlarınla ortak fikirler etrafında buluşup sonuç üretebilirsin.",
+   "text": "Grup çalışmalarında ya da sosyal planlarda yapıcı önerilerinle öne çıkabilirsin. İletişim trafiğinin yoğunlaştığı bu süreçte düşüncelerini net aktarman işleri hızlandıracaktır. Beklenmedik maddi pürüzler karşına çıkarsa aceleyle değil, akılcı bir planla yaklaşmayı dene. Çevrenden alacağın destekle hedeflerine yönelik adımları sağlamlaştır.",
+   "motivation": "Birlikte üretmek yolu kısaltır.",
+   "basis": "11. eve geçen Ay'ın 3. evdeki Güneş ve Merkür ile üçgen açısı."
+  },
+  "yay": {
+   "focus": "Kariyer Hedefleri",
+   "short": "Mesleki sorumluluklarını özenle yerine getirerek takdir toplayabilirsin.",
+   "text": "İşlerini toparlamak ve hedeflerine doğru yöntemli ilerlemek adına uygun bir gündesin. Bütçeni ve kaynaklarını göz önünde bulundurarak profesyonel adımlar atabilirsin. İkili görüşmelerde çıkabilecek ani fikir ayrılıklarında esnek kalarak ortamı yumuşatmalısın. Masandaki işleri sırayla bitirmek üzerindeki baskıyı tamamen ortadan kaldırır.",
+   "motivation": "İntizam başarıyı görünür kılar.",
+   "basis": "10. eve geçen Ay'ın 2. evdeki Güneş ve Merkür ile üçgen açısı."
+  },
+  "oglak": {
+   "focus": "Yeni Bakışlar",
+   "short": "Geleceğe dair vizyonunu somut detaylarla besleyebilirsin.",
+   "text": "Burcundaki Güneş ve Merkür ile uyumlanan gökyüzü, düşüncelerini netlikle ifade etmene olanak tanıyor. Eğitim, araştırma veya seyahat planlarında rasyonel ayrıntılara odaklanmak sana ivme kazandırır. Günlük koşturmacanın getirdiği ani aksaklıklara takılmadan genel tabloyu göz önünde tutmalısın. Edindiğin bilgileri pratiğe dökerek ilerle.",
+   "motivation": "Geniş ufuk somut adımlarla örülür.",
+   "basis": "9. eve geçen Ay'ın 1. evdeki Güneş ve Merkür ile üçgen açısı."
+  },
+  "kova": {
+   "focus": "Derin Paylaşımlar",
+   "short": "Ortak bütçeyi ve duygusal yükleri düzenlemek içini ferahlatır.",
+   "text": "Gözden kaçan borç, alacak veya ortak harcamaları bugün net bir şekilde masaya yatırabilirsin. Sessiz kalarak iç dünyanda yürüttüğün planlar pratik çözümlere dönüşebilir. Keyfi harcamalar konusunda anlık dürtülere kapılmamak maddi dengeni korumanı sağlar. Ayrıntıları titizlikle ele aldığında çözülmez görünen düğümler kendiliğinden açılır.",
+   "motivation": "Yüzleşilen detay yükü hafifletir.",
+   "basis": "8. eve geçen Ay'ın 12. evdeki Güneş ve Merkür ile üçgen açısı."
+  },
+  "balik": {
+   "focus": "Ortaklık Dinamikleri",
+   "short": "Karşındaki insanı dikkatle dinleyerek ilişkini güçlendirebilirsin.",
+   "text": "Birebir ilişkilerinde yapıcı ve düzenleyici bir tutum sergilemek sana kapılar açabilir. Sosyal çevrenden gelen fikirleri partnerinle veya iş ortağınla paylaşarak uyum yakalayabilirsin. Ev ortamından kaynaklanan ani gerginliklere karşı sakinliğini koruman huzurunu güvenceye alır. İkili diyaloglarda net ve şeffaf olmak her iki tarafa da rahatlık verir.",
+   "motivation": "Özenli dinleyiş güven inşa eder.",
+   "basis": "7. eve geçen Ay'ın 11. evdeki Güneş ve Merkür ile üçgen açısı."
+  }
+ }
+}

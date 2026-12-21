@@ -1,36 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-20T18:13:53+03:00",
+ "updated": "2026-12-21T03:30:19+03:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "focus": "Huzurlu Temeller",
-   "short": "Yaşam alanındaki sıcaklık zihnini dinlendirmene yardım ediyor.",
-   "text": "Ev ortamında aradığın dinginliği bulabileceğin, içsel olarak toparlanmaya elverişli bir gündesin. Dördüncü evindeki Güneş'in getirdiği aydınlık, geçmişten gelen kaygıları geride bırakmanı kolaylaştırıyor. Burcundaki Mars sana eyleme geçme gücü verirken, sakin bir ortamda plan yapmak verimini katlar. Kendi özel sığınağında küçük düzenlemeler yapmak iyi gelecektir.",
-   "motivation": "Sakin kökler sağlam kararlar doğurur.",
-   "basis": "Dördüncü evindeki Güneş ile on ikinci evindeki Jüpiter arasında üçgen açı oluşuyor.",
-   "sky_events": [
-    "Ay bugün Boğa'ya geçiyor.",
-    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 27°27'",
-    "Ay Koç'ta 23°23'",
-    "Merkür Yay'da 20°00'",
-    "Venüs Akrep'te 11°34'",
-    "Mars Başak'ta 7°36'",
-    "Jüpiter Aslan'da 26°57' ℞",
-    "Satürn Koç'ta 7°59'",
-    "Uranüs İkizler'de 2°43' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°59'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-20",
    "focus": "Ufuk Açıcı Adımlar",
@@ -237,6 +209,33 @@
     "Uranüs İkizler'de 2°26' ℞",
     "Neptün Koç'ta 1°40'",
     "Plüton Kova'da 4°13'"
+   ],
+   "moon_phase": "Küçülen Ay"
+  },
+  {
+   "date": "2026-12-28",
+   "focus": "Kişisel Netlik",
+   "short": "Kendi isteklerini merkeze alıp becerilerini ortaya koyma vaktindesin.",
+   "text": "Bugün kendi ihtiyaçlarına odaklanmak ve yarım kalan işleri sıraya koymak sana çok daha pratik bir güç katıyor. Sevdiğin uğraşlara vakit ayırmak, düşüncelerini net kelimelerle ifade etmek işlerini oldukça kolaylaştıracak. Kariyerindeki ani yön değişimleri karşısında telaş etmeden bildiğin yöntemlerle ilerle. Somut adımlarla kurduğun düzen hızla sonuç verecektir.",
+   "motivation": "Net tercihler yolu kısaltır.",
+   "basis": "Ay birinci evine geçerek beşinci evindeki Güneş ve Merkür ile üçgen açı kuruyor.",
+   "sky_events": [
+    "Ay bugün Başak'a geçiyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 6°37'",
+    "Ay Başak'ta 6°22'",
+    "Merkür Oğlak'ta 4°07'",
+    "Venüs Akrep'te 19°55'",
+    "Mars Başak'ta 9°23'",
+    "Jüpiter Aslan'da 26°38' ℞",
+    "Satürn Koç'ta 8°12'",
+    "Uranüs İkizler'de 2°24' ℞",
+    "Neptün Koç'ta 1°41'",
+    "Plüton Kova'da 4°14'"
    ],
    "moon_phase": "Küçülen Ay"
   }

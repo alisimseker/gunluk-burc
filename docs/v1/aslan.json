@@ -1,36 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-20T18:13:53+03:00",
+ "updated": "2026-12-21T03:30:19+03:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "focus": "Yaratıcı Girişimler",
-   "short": "Kişisel projelerinde özgün fikirlerini öne çıkarıp takdir toplayabilirsin.",
-   "text": "Burcunda geri hareketteki Jüpiter ile beşinci evindeki Güneş arasındaki uyumlu açı, kişisel yeteneklerini cesurca sahneye koyman için harika bir zemin hazırlıyor. Uzun süredir üzerinde düşündüğün sanatsal bir uğraşı ya da yaratıcı bir fikri bugün somutlaştırmaya başlayabilirsin. İçindeki heyecanı saklamak yerine projelerine yansıtman, etrafındakilerin de dikkatini çekecektir. Kendi tarzına sadık kalıp adımlarını içtenlikle at.",
-   "motivation": "İçindeki coşku rotanı aydınlatsın.",
-   "basis": "Güneş ile burcundaki Jüpiter arasındaki üçgen açı kesinleşiyor.",
-   "sky_events": [
-    "Ay bugün Boğa'ya geçiyor.",
-    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 27°27'",
-    "Ay Koç'ta 23°23'",
-    "Merkür Yay'da 20°00'",
-    "Venüs Akrep'te 11°34'",
-    "Mars Başak'ta 7°36'",
-    "Jüpiter Aslan'da 26°57' ℞",
-    "Satürn Koç'ta 7°59'",
-    "Uranüs İkizler'de 2°43' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°59'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-20",
    "focus": "Mesleki Değer",
@@ -237,6 +209,33 @@
     "Uranüs İkizler'de 2°26' ℞",
     "Neptün Koç'ta 1°40'",
     "Plüton Kova'da 4°13'"
+   ],
+   "moon_phase": "Küçülen Ay"
+  },
+  {
+   "date": "2026-12-28",
+   "focus": "Gelir Gider Dengesi",
+   "short": "Maddi konuları planlı yönetmek içsel güvenceni pekiştirir.",
+   "text": "Cüzdanını ve harcamalarını gözden geçirerek pratik bir bütçe oluşturabilirsin. Günlük işlerini aksatmadan sürdürürken gereksiz masrafları ayıklamak sana ferahlık sağlayacaktır. Sosyal ortamlarda aniden beliren harcama baskılarına karşı soğukkanlı duruşunu korumalısın. Emeğinin karşılığını korumak için bugün ölçülü adımlar atmayı tercih et.",
+   "motivation": "Hesaplı olmak özgürlük getirir.",
+   "basis": "2. eve geçen Ay'ın 6. evdeki Güneş ve Merkür ile kurduğu üçgen açı.",
+   "sky_events": [
+    "Ay bugün Başak'a geçiyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 6°37'",
+    "Ay Başak'ta 6°22'",
+    "Merkür Oğlak'ta 4°07'",
+    "Venüs Akrep'te 19°55'",
+    "Mars Başak'ta 9°23'",
+    "Jüpiter Aslan'da 26°38' ℞",
+    "Satürn Koç'ta 8°12'",
+    "Uranüs İkizler'de 2°24' ℞",
+    "Neptün Koç'ta 1°41'",
+    "Plüton Kova'da 4°14'"
    ],
    "moon_phase": "Küçülen Ay"
   }

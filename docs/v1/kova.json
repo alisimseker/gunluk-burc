@@ -1,36 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-20T18:13:53+03:00",
+ "updated": "2026-12-21T03:30:19+03:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "focus": "Dostluk Ağı",
-   "short": "Sosyal ortamlarda paylaştığın hedefler sana umut aşılayabilir.",
-   "text": "Arkadaş çevrenle bir araya gelmek ve ortak bir gaye etrafında toplanmak ruhunu besliyor. On birinci evindeki Güneş ile ilişkiler alanındaki Jüpiter arasındaki üçgen, yeni tanışıklıklardan doğacak fırsatlara işaret ediyor. Ekip çalışmalarında yapıcı tavrınla fark yaratabilirsin. Seni anlayan insanlarla vakit geçirerek gelecek tasarılarını zenginleştir.",
-   "motivation": "Gönülden kurulan bağlar geleceği aydınlatır.",
-   "basis": "On birinci evindeki Güneş ile yedinci evindeki Jüpiter üçgen açı oluşturuyor.",
-   "sky_events": [
-    "Ay bugün Boğa'ya geçiyor.",
-    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 27°27'",
-    "Ay Koç'ta 23°23'",
-    "Merkür Yay'da 20°00'",
-    "Venüs Akrep'te 11°34'",
-    "Mars Başak'ta 7°36'",
-    "Jüpiter Aslan'da 26°57' ℞",
-    "Satürn Koç'ta 7°59'",
-    "Uranüs İkizler'de 2°43' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°59'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-20",
    "focus": "İç Güvence",
@@ -237,6 +209,33 @@
     "Uranüs İkizler'de 2°26' ℞",
     "Neptün Koç'ta 1°40'",
     "Plüton Kova'da 4°13'"
+   ],
+   "moon_phase": "Küçülen Ay"
+  },
+  {
+   "date": "2026-12-28",
+   "focus": "Derin Paylaşımlar",
+   "short": "Ortak bütçeyi ve duygusal yükleri düzenlemek içini ferahlatır.",
+   "text": "Gözden kaçan borç, alacak veya ortak harcamaları bugün net bir şekilde masaya yatırabilirsin. Sessiz kalarak iç dünyanda yürüttüğün planlar pratik çözümlere dönüşebilir. Keyfi harcamalar konusunda anlık dürtülere kapılmamak maddi dengeni korumanı sağlar. Ayrıntıları titizlikle ele aldığında çözülmez görünen düğümler kendiliğinden açılır.",
+   "motivation": "Yüzleşilen detay yükü hafifletir.",
+   "basis": "8. eve geçen Ay'ın 12. evdeki Güneş ve Merkür ile üçgen açısı.",
+   "sky_events": [
+    "Ay bugün Başak'a geçiyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 6°37'",
+    "Ay Başak'ta 6°22'",
+    "Merkür Oğlak'ta 4°07'",
+    "Venüs Akrep'te 19°55'",
+    "Mars Başak'ta 9°23'",
+    "Jüpiter Aslan'da 26°38' ℞",
+    "Satürn Koç'ta 8°12'",
+    "Uranüs İkizler'de 2°24' ℞",
+    "Neptün Koç'ta 1°41'",
+    "Plüton Kova'da 4°14'"
    ],
    "moon_phase": "Küçülen Ay"
   }

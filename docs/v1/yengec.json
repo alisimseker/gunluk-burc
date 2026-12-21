@@ -1,36 +1,8 @@
 {
  "sign": "yengec",
  "name": "Yengeç",
- "updated": "2026-12-20T18:13:53+03:00",
+ "updated": "2026-12-21T03:30:19+03:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "focus": "Günlük Canlılık",
-   "short": "Rutin işlerini hallederken üretkenliğin getirdiği hafifliği tat.",
-   "text": "Günlük çalışma temponda karşına çıkan küçük kolaylıklar işlerini toparlamanı sağlıyor. Altıncı evindeki Güneş'in ikinci evdeki Jüpiter ile oluşturduğu temas, emeklerinin maddi veya manevi karşılığını hissettirebilir. Masandaki pürüzleri temizlemek için zihnini odaklaman yeterli. Sağlığına ve bedeninin ihtiyaçlarına kulak vererek dinlenme aralıkları yarat.",
-   "motivation": "Verimli emek iç huzurunu büyütür.",
-   "basis": "Altıncı evindeki Güneş ile ikinci evindeki Jüpiter arasındaki üçgen açı etkin.",
-   "sky_events": [
-    "Ay bugün Boğa'ya geçiyor.",
-    "Güneş ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 27°27'",
-    "Ay Koç'ta 23°23'",
-    "Merkür Yay'da 20°00'",
-    "Venüs Akrep'te 11°34'",
-    "Mars Başak'ta 7°36'",
-    "Jüpiter Aslan'da 26°57' ℞",
-    "Satürn Koç'ta 7°59'",
-    "Uranüs İkizler'de 2°43' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 3°59'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-20",
    "focus": "Sosyal İletişim",
@@ -237,6 +209,33 @@
     "Uranüs İkizler'de 2°26' ℞",
     "Neptün Koç'ta 1°40'",
     "Plüton Kova'da 4°13'"
+   ],
+   "moon_phase": "Küçülen Ay"
+  },
+  {
+   "date": "2026-12-28",
+   "focus": "Anlaşılır İletişim",
+   "short": "Görüşmelerinde net ve yapıcı bir dil kullanarak uzlaşma sağlayabilirsin.",
+   "text": "Yazışmalarını toparlamak ve önemli telefonları aradan çıkarmak için günün akışı seni destekliyor. Birlikte hareket ettiğin kişilerle ortak kararlar alırken ayrıntıları atlamamak sana güven kazandırır. Zihnindeki arka plan gürültüsünü bir kenara bırakıp sadece önündeki konuya odaklanmalısın. Açık ve dolaysız cümleler olası yanlış anlamaları baştan önler.",
+   "motivation": "Açık fikir kolay uzlaştırır.",
+   "basis": "3. eve geçen Ay'ın 7. evdeki Güneş ve Merkür ile üçgen açısı.",
+   "sky_events": [
+    "Ay bugün Başak'a geçiyor.",
+    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 6°37'",
+    "Ay Başak'ta 6°22'",
+    "Merkür Oğlak'ta 4°07'",
+    "Venüs Akrep'te 19°55'",
+    "Mars Başak'ta 9°23'",
+    "Jüpiter Aslan'da 26°38' ℞",
+    "Satürn Koç'ta 8°12'",
+    "Uranüs İkizler'de 2°24' ℞",
+    "Neptün Koç'ta 1°41'",
+    "Plüton Kova'da 4°14'"
    ],
    "moon_phase": "Küçülen Ay"
   }
