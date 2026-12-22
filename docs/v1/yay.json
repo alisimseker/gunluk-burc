@@ -1,33 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-21T21:54:28+03:00",
+ "updated": "2026-12-22T05:46:57+03:00",
  "days": [
-  {
-   "date": "2026-12-20",
-   "focus": "İş İntizamı",
-   "short": "Gündelik işlerine kattığın titizlik mesleki hedeflerini besler.",
-   "text": "Masandaki görevleri sıraya koyup çalışma rutinini düzenlemek, mesleki duruşunu daha görünür ve sağlam kılabilir. Detaylara gösterdiğin özen sayesinde işlerini zamanında yetiştirip rahatlayabilirsin. Yakın çevrenle yapacağın konuşmalarda kırıcı veya baskıcı ifadelerden uzak kalarak sadece işine konsantre olman faydalı olur. Günlük programına sadık kalıp bedenine de dinlenme molaları tanı.",
-   "motivation": "Düzenli emek başarının temelidir.",
-   "basis": "Boğa'daki Ay'ın 10. evdeki Mars ile üçgen ve Plüton ile kare açısı.",
-   "sky_events": [
-    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 28°28'",
-    "Ay Boğa'da 7°18'",
-    "Merkür Yay'da 21°33'",
-    "Venüs Akrep'te 12°27'",
-    "Mars Başak'ta 7°50'",
-    "Jüpiter Aslan'da 26°56' ℞",
-    "Satürn Koç'ta 8°00'",
-    "Uranüs İkizler'de 2°41' ℞",
-    "Neptün Koç'ta 1°37'",
-    "Plüton Kova'da 4°01'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-21",
    "focus": "Maddi Tedbir",
@@ -238,6 +213,30 @@
     "Plüton Kova'da 4°14'"
    ],
    "moon_phase": "Küçülen Ay"
+  },
+  {
+   "date": "2026-12-29",
+   "focus": "Mesleki Hedefler",
+   "short": "İş ortamında sergileyeceğin incelikli tutum dikkatleri üzerine çekecek.",
+   "text": "Sorumluluklarını titizlikle yerine getirmek, üstlerinin ve iş çevrenin takdirini kazanmanı sağlıyor. Arka planda yürüttüğün hazırlıklar ve içsel sezgilerin, kariyerinde karşılaşabileceğin engelleri önceden sezmene yardımcı olacak. Sessizce çalışıp neticeleri görünür kılmak itibarını pekiştirecektir. Yaptığın işin niteliğine odaklan.",
+   "motivation": "Sessiz emek değer üretir.",
+   "basis": "10. evindeki Ay ile 12. evindeki Venüs arasında altmışlık açı bulunuyor.",
+   "sky_events": [
+    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 7°38'",
+    "Ay Başak'ta 20°12'",
+    "Merkür Oğlak'ta 5°42'",
+    "Venüs Akrep'te 20°53'",
+    "Mars Başak'ta 9°31'",
+    "Jüpiter Aslan'da 26°35' ℞",
+    "Satürn Koç'ta 8°14'",
+    "Uranüs İkizler'de 2°23' ℞",
+    "Neptün Koç'ta 1°41'",
+    "Plüton Kova'da 4°16'"
+   ],
+   "moon_phase": "Son Dördün"
   }
  ]
 }

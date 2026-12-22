@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-22T05:46:57+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 7°38'",
+   "Ay Başak'ta 20°12'",
+   "Merkür Oğlak'ta 5°42'",
+   "Venüs Akrep'te 20°53'",
+   "Mars Başak'ta 9°31'",
+   "Jüpiter Aslan'da 26°35' ℞",
+   "Satürn Koç'ta 8°14'",
+   "Uranüs İkizler'de 2°23' ℞",
+   "Neptün Koç'ta 1°41'",
+   "Plüton Kova'da 4°16'"
+  ],
+  "events": [
+   "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Son Dördün"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Pratik Dayanışma",
+   "short": "İş yükünü paylaştıkça hem verimin artar hem de zihnin rahatlar.",
+   "text": "Gündelik akışında biriken pürüzleri çözerken başkalarından destek almak işlerini epey kolaylaştırabilir. Güvendiğin bir çalışma arkadaşınla ya da ortağınla iş bölümü yaparak sorumlulukları bölüşebilirsin. Detaylara boğulmak yerine kaynakları birleştirmek hem zihnini rahatlatır hem de süreci hızlandırır. Bugün tek başına yüklenmek yerine yardımlaşmaya açık olmayı dene.",
+   "motivation": "Zahmeti bölüşmek kolaylık sağlar.",
+   "basis": "Ay 6. evinde, 8. evdeki Venüs ile sekstil açıda."
+  },
+  "boga": {
+   "focus": "Gönül Bağı",
+   "short": "Sevdiğin uğraşlar ve ikili diyaloglar keyifli bir akış yakalıyor.",
+   "text": "Birlikte vakit geçirmekten hoşlandığın kişilerle planlar yapmak için oldukça elverişli bir gündesin. Yaratıcılık gerektiren bir projeyi partnerinle ya da güvendiğin biriyle paylaşmak aranızdaki bağı güçlendirebilir. Karşındakini incelikle dinlemek, dile getirilmemiş beklentileri anlamanı kolaylaştıracak. Sanatsal zevklerine vakit ayır.",
+   "motivation": "Gönülden nezaket bağı pekiştirir.",
+   "basis": "5. evindeki Ay ile 7. evindeki Venüs sekstil açı yapıyor."
+  },
+  "ikizler": {
+   "focus": "Yaşam Alanı",
+   "short": "Ev ortamındaki düzenlemeler günlük yükünü gözle görülür şekilde azaltacak.",
+   "text": "Hane içinde uzun süredir ihmal ettiğin küçük tadilat veya düzenleme işlerini ele alabilirsin. Yaşam alanını ferahlatmak, çalışma temponu doğrudan hafifleterek zihnine nefes aldıracak. Aile fertleriyle kuracağın sakin iletişim, gün içinde karşılaşabileceğin ufak aksilikleri büyümeden çözecektir. Temiz ve düzenli bir alan yaratmaya odaklan.",
+   "motivation": "Yalın ortam zihne dinginliktir.",
+   "basis": "4. evindeki Ay ile 6. evindeki Venüs arasında altmışlık açı oluşuyor."
+  },
+  "yengec": {
+   "focus": "Fikir Alışverişi",
+   "short": "Sözlerin ve hislerin uyumu, yakın çevrenle aranda köprüler kuruyor.",
+   "text": "Aklındaki tasarıları başkalarına aktarırken oldukça ikna edici ve zarif bir üslup yakalayabilirsin. Yakın çevrenden veya kardeşlerinden alacağın yapıcı geri bildirimler, hobilerini somut bir üretime dönüştürmene yardım edecek. Kısa bir seyahat ya da telefon trafiği seni zihnen canlandırabilir. Düşüncelerini samimiyetle paylaş.",
+   "motivation": "Zarif kelimeler kapıları açar.",
+   "basis": "3. evindeki Ay ile 5. evindeki Venüs sekstil açı kuruyor."
+  },
+  "aslan": {
+   "focus": "Maddi Güvenlik",
+   "short": "Kendi bütçeni düzenlerken ailenden gelebilecek yapıcı destekleri fark et.",
+   "text": "Harcamalarını somut verilere dayanarak gözden geçirmek sana belirgin bir güven hissi kazandıracak. Evine değer katacak pratik alışverişler yapabilir, bütçeni sarsmadan konforunu artırmanın yollarını bulabilirsin. Sahip olduğun yetenekleri gelire dönüştürmek adına temkinli ama sağlam adımlar atma zamanı. Kendi hesabını bilerek ilerle.",
+   "motivation": "Hesabını bilen zeminini sağlamlaştırır.",
+   "basis": "2. evindeki Ay ile 4. evindeki Venüs arasında altmışlık açı var."
+  },
+  "basak": {
+   "focus": "Kişisel Uyum",
+   "short": "Kendi isteklerini nazikçe ifade etmek çevrende kabul görmeni kolaylaştırıyor.",
+   "text": "Bugün kendi beklentilerine ve görünüşüne vakit ayırmak sana çok daha iyi gelecek. Yakın çevrenle geliştireceğin tatlı dilli temaslar, uzun süredir konuşulmayan bir konuyu barışçıl şekilde çözmene zemin hazırlayabilir. İhtiyaçlarını netleştirirken başkalarının sınırlarına da saygı göstermek ilişkilerini pürüzsüz kılacak. Kendine zaman tanı.",
+   "motivation": "Öz saygı zarafetle taçlanır.",
+   "basis": "Burcundaki Ay ile 3. evindeki Venüs sekstil açıda buluşuyor."
+  },
+  "terazi": {
+   "focus": "Ruhsal Dinlenme",
+   "short": "Geri planda kalıp iç huzurunu korumak sana maddi açıdan da berraklık sağlar.",
+   "text": "Bugün biraz kalabalıktan çekilerek kendi içine dönmek isteyebilirsin. Kendi değerini dış onaylara bağlamadan fark etmek, kazançlarını yönetirken daha sakin ve doğru kararlar almanı sağlayacak. Zihnini kurcalayan gizli endişeleri bir kenara bırakıp elindeki imkanların kıymetini bilmeye odaklan. Sakin kalmayı başar.",
+   "motivation": "İç sükunet bereketi çağırır.",
+   "basis": "12. evindeki Ay ile 2. evindeki Venüs arasında altmışlık açı tam orbla etkin."
+  },
+  "akrep": {
+   "focus": "Grup Dinamikleri",
+   "short": "Sosyal çevrenle kurduğun sıcak bağlar hedeflerine ulaşmanı kolaylaştırıyor.",
+   "text": "Dostlarınla bir araya gelmek ya da bir topluluk içinde görev almak sana moral verecek. Kendi duruşunu zarafetle sergilediğin için çevrendekilerin sana olan güveni ve sevgisi artıyor. Geleceğe dair tasarladığın planlarda arkadaşlarının desteğini arkana alabilirsin. İnsanlarla iş birliği kurmaktan çekinme.",
+   "motivation": "Birliktelik samimiyetle derinleşir.",
+   "basis": "11. evindeki Ay ile burcundaki Venüs sekstil açı oluşturuyor."
+  },
+  "yay": {
+   "focus": "Mesleki Hedefler",
+   "short": "İş ortamında sergileyeceğin incelikli tutum dikkatleri üzerine çekecek.",
+   "text": "Sorumluluklarını titizlikle yerine getirmek, üstlerinin ve iş çevrenin takdirini kazanmanı sağlıyor. Arka planda yürüttüğün hazırlıklar ve içsel sezgilerin, kariyerinde karşılaşabileceğin engelleri önceden sezmene yardımcı olacak. Sessizce çalışıp neticeleri görünür kılmak itibarını pekiştirecektir. Yaptığın işin niteliğine odaklan.",
+   "motivation": "Sessiz emek değer üretir.",
+   "basis": "10. evindeki Ay ile 12. evindeki Venüs arasında altmışlık açı bulunuyor."
+  },
+  "oglak": {
+   "focus": "Gelecek Vizyonu",
+   "short": "Farklı görüşlere açık olmak sosyal çevrende yeni kapılar aralayabilir.",
+   "text": "Ufkunu genişletecek bir araştırma ya da eğitim konusu bugün sana fazlasıyla cazip gelebilir. Arkadaş gruplarınla yapacağın derin ve anlamlı bir sohbet, uzun vadeli ideallerini daha somut bir çerçeveye oturtmana destek verecek. Bilgi birikimini başkalarıyla cömertçe paylaşmak saygınlığını artırır. Yeni bakış açılarını kucakla.",
+   "motivation": "Geniş fikirler sağlam köprüdür.",
+   "basis": "9. evindeki Ay ile 11. evindeki Venüs sekstil açı yapıyor."
+  },
+  "kova": {
+   "focus": "Ortak Kaynaklar",
+   "short": "Finansal iş birliklerinde sağlanacak uzlaşma iş hedeflerini rahatlatacak.",
+   "text": "Başkalarıyla paylaştığın bütçeyi ya da bekleyen borç alacak konularını ele almak için dengeli bir atmosfer var. Mesleki hedeflerine hizmet edecek bir anlaşma ya da kaynak arayışında olumlu dönüşler alman mümkün. Detaylara hakim oldukça üzerindeki yük hafifleyecek ve kariyerine daha rahat odaklanabileceksin. Bütçe dengelerini iyi gözet.",
+   "motivation": "Hakça paylaşım yükü hafifletir.",
+   "basis": "8. evindeki Ay ile 10. evindeki Venüs altmışlık açıda."
+  },
+  "balik": {
+   "focus": "İkili Dengeler",
+   "short": "Partnerinle arandaki anlayış ortak hedeflere doğru yürümeyi kolaylaştırıyor.",
+   "text": "İkili ilişkilerinde karşılıklı özveri ve şefkatin öne çıktığı bir gün yaşayabilirsin. Hayata dair paylaştığınız ortak inançlar ve idealler, olası fikir ayrılıklarını kolayca aşmanıza yardım edecek. Bir sözleşme ya da ortaklık konusu gündeme gelirse, detayları nazikçe tartışarak uzlaşma sağlamak senin elinde. Açık kalplilikle yaklaş.",
+   "motivation": "Karşılıklı hürmet ahenk yaratır.",
+   "basis": "7. evindeki Ay ile 9. evindeki Venüs arasında altmışlık açı gerçekleşiyor."
+  }
+ }
+}
