@@ -1,33 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-22T19:42:53+03:00",
+ "updated": "2026-12-23T04:30:00+03:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "focus": "Maddi Tedbir",
-   "short": "Kazançlarını artırma isteğin yükselirken iş yükünü abartma.",
-   "text": "Maddi kazanımlarını ve sahip olduğun değerleri koruma isteğin belirginleşiyor; Güneş 2. evine geçiş yapıyor. Çalışma alanındaki Ay'ın Jüpiter ile oluşturduğu kare açı, gündelik işlerde her şeye yetişme hevesiyle sınırlarını zorlamana yol açabilir. Gerçekçi olmayan projelere kalkışmak yerine bütçeni ve mevcut görevlerini sağlama al. Pratik adımlarla ilerlemek telaşı ortadan kaldırır.",
-   "motivation": "Basiretli yaklaşım emeği korur.",
-   "basis": "Güneş 2. evine adım atarken 6. evindeki Ay, Jüpiter ile dik açı kuruyor.",
-   "sky_events": [
-    "Güneş bugün Oğlak'a geçiyor.",
-    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 29°29'",
-    "Ay Boğa'da 21°43'",
-    "Merkür Yay'da 23°07'",
-    "Venüs Akrep'te 13°21'",
-    "Mars Başak'ta 8°04'",
-    "Jüpiter Aslan'da 26°54' ℞",
-    "Satürn Koç'ta 8°01'",
-    "Uranüs İkizler'de 2°39' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°02'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-22",
    "focus": "Ortaklık Dengesi",
@@ -235,6 +210,36 @@
     "Uranüs İkizler'de 2°23' ℞",
     "Neptün Koç'ta 1°41'",
     "Plüton Kova'da 4°16'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2026-12-30",
+   "focus": "Sosyal Seçicilik",
+   "short": "Arkadaş çevrende seni yoran beklentileri ayıklayabilirsin.",
+   "text": "Dostluk ilişkilerinde adalet ve denge arayışın bugün belirginleşiyor. Sosyal planlarla maddi durumun arasındaki dengeyi kaçırmamak için ölçülü hareket etmende yarar var. Terazi burcundaki Son Dördün, enerjini tüketen ortamlardan uzaklaşman adına iyi bir fırsattır. Gerçekten yanında olmasını istediğin kişilere odaklanmak sana zaman kazandırır.",
+   "motivation": "Seçici dostluk güven inşa eder.",
+   "basis": "Ay 11. evinde Terazi Son Dördün fazında bulunuyor.",
+   "sky_events": [
+    "Bugün Son Dördün (Terazi burcunda) gerçekleşiyor.",
+    "Ay bugün Terazi'ye geçiyor.",
+    "Güneş ile Satürn arasında kare açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+    "Güneş ile Ay arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 8°39'",
+    "Ay Terazi'de 3°37'",
+    "Merkür Oğlak'ta 7°18'",
+    "Venüs Akrep'te 21°52'",
+    "Mars Başak'ta 9°40'",
+    "Jüpiter Aslan'da 26°32' ℞",
+    "Satürn Koç'ta 8°16'",
+    "Uranüs İkizler'de 2°21' ℞",
+    "Neptün Koç'ta 1°42'",
+    "Plüton Kova'da 4°18'"
    ],
    "moon_phase": "Son Dördün"
   }

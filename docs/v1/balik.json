@@ -1,33 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-22T19:42:53+03:00",
+ "updated": "2026-12-23T04:30:00+03:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "focus": "Gelecek Planları",
-   "short": "Dostlarınla hedeflerini konuşurken günlük işlerini aksatma.",
-   "text": "Geleceğe dair umutlarını ve arkadaş gruplarındaki bağlarını güçlendireceğin bir döneme adım atıyorsun; Güneş 11. evine geçiyor. İletişim alanındaki Ay'ın Jüpiter ile kurduğu kare açı, rutin işlerin getirdiği yükler yüzünden fikirlerinde abartılı çıkışlara yol açabilir. Büyük sözler vermeden önce ajandandaki görevleri bitirmeye özen göster. Paylaşımlarında yapıcı ve gerçekçi kalarak dostluklarını sağlam temellere taşıyabilirsin.",
-   "motivation": "Ortak niyet yolları açar.",
-   "basis": "Güneş 11. evine geçerken 3. evindeki Ay, Jüpiter ile kare açı yapıyor.",
-   "sky_events": [
-    "Güneş bugün Oğlak'a geçiyor.",
-    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 29°29'",
-    "Ay Boğa'da 21°43'",
-    "Merkür Yay'da 23°07'",
-    "Venüs Akrep'te 13°21'",
-    "Mars Başak'ta 8°04'",
-    "Jüpiter Aslan'da 26°54' ℞",
-    "Satürn Koç'ta 8°01'",
-    "Uranüs İkizler'de 2°39' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°02'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-22",
    "focus": "Yuva Temelleri",
@@ -235,6 +210,36 @@
     "Uranüs İkizler'de 2°23' ℞",
     "Neptün Koç'ta 1°41'",
     "Plüton Kova'da 4°16'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2026-12-30",
+   "focus": "Paylaşım Dengesi",
+   "short": "Maddi ve manevi paylaşımlarda adil olmak içini rahatlatacaktır.",
+   "text": "Başkalarıyla ortak yürüttüğün işlerde ya da duygusal bağlarda sınırları netleştirmek isteyebilirsin. Sosyal çevrenin baskısı ile kendi güvenliğin arasında bir orta yol bulman şart. Terazi burcundaki Son Dördün, gereksiz borçlanmaları ve manevi külfetleri geride bırakman için uygun bir zemin açıyor. İkili ilişkilerinde dürüst bir diyalog kurarak yükünü hafiflet.",
+   "motivation": "Adil paylaşım huzuru büyütür.",
+   "basis": "Ay 8. evinde ilerlerken 11. evdeki Güneş ve Merkür ile kare açı kuruyor.",
+   "sky_events": [
+    "Bugün Son Dördün (Terazi burcunda) gerçekleşiyor.",
+    "Ay bugün Terazi'ye geçiyor.",
+    "Güneş ile Satürn arasında kare açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+    "Güneş ile Ay arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 8°39'",
+    "Ay Terazi'de 3°37'",
+    "Merkür Oğlak'ta 7°18'",
+    "Venüs Akrep'te 21°52'",
+    "Mars Başak'ta 9°40'",
+    "Jüpiter Aslan'da 26°32' ℞",
+    "Satürn Koç'ta 8°16'",
+    "Uranüs İkizler'de 2°21' ℞",
+    "Neptün Koç'ta 1°42'",
+    "Plüton Kova'da 4°18'"
    ],
    "moon_phase": "Son Dördün"
   }

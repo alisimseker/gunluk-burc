@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-23T04:30:00+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 8°39'",
+   "Ay Terazi'de 3°37'",
+   "Merkür Oğlak'ta 7°18'",
+   "Venüs Akrep'te 21°52'",
+   "Mars Başak'ta 9°40'",
+   "Jüpiter Aslan'da 26°32' ℞",
+   "Satürn Koç'ta 8°16'",
+   "Uranüs İkizler'de 2°21' ℞",
+   "Neptün Koç'ta 1°42'",
+   "Plüton Kova'da 4°18'"
+  ],
+  "events": [
+   "Bugün Son Dördün (Terazi burcunda) gerçekleşiyor.",
+   "Ay bugün Terazi'ye geçiyor.",
+   "Güneş ile Satürn arasında kare açısı bugün tam oluyor.",
+   "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+   "Güneş ile Ay arasında kare açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Son Dördün"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Karşılıklı Beklentiler",
+   "short": "İkili ilişkilerinde adil bir denge kurmak işlerini kolaylaştıracak.",
+   "text": "Karşındaki insanlarla uzlaşmaya varmak bugün önceliğin haline gelebilir. Kariyerindeki yoğun sorumluluklar ile bireysel hedeflerin arasında sıkışmış hissettiğinde, ortak bir dille konuşmayı dene. Terazi burcundaki Son Dördün, gereksiz iddialaşmaları bırakıp uzlaşma zemini araman gerektiğini fısıldıyor. Profesyonel talepleri karşılarken nezaketi elden bırakmamak sana alan kazandıracaktır.",
+   "motivation": "Dengeyi gözeten bağlar güçlenir.",
+   "basis": "Terazi burcundaki Son Dördün 7. evinde gerçekleşirken Güneş ve Satürn karesi devrede."
+  },
+  "boga": {
+   "focus": "Çalışma Temposu",
+   "short": "Gündelik işlerinde sadeleşmeye giderek zihnini toparlayabilirsin.",
+   "text": "Çalışma ortamındaki detayları toparlamak ve ertelediğin işleri bitirmek için uygun bir gün. Uzun vadeli tasarılarınla gündelik görevlerin çatıştığı anlarda adımlarını bölerek ilerle. Terazi burcuna geçen Ay, iş arkadaşlarınla arandaki pürüzleri diplomatik bir tavırla çözmene imkan tanıyor. Sağlığını ve dinlenme saatlerini ihmal etmeden programına sadık kal.",
+   "motivation": "Ölçülü adımlar yükü hafifletir.",
+   "basis": "Ay 6. evinde ilerlerken 9. evdeki Merkür ile kare açı yapıyor."
+  },
+  "ikizler": {
+   "focus": "Yaratıcı Öncelikler",
+   "short": "Kendine keyif veren konulara odaklanarak zihnini ferahlatabilirsin.",
+   "text": "Sosyal hedeflerin ve mali sorumlulukların getirdiği ağırlığı, keyif aldığın uğraşlara vakit ayırarak dengeleyebilirsin. Terazi burcundaki Son Dördün, duygusal beklentilerini sadeleştirmen için bir fırsat sunuyor. Burcundaki Uranüs ile Ay arasındaki uyum, beklenmedik yaratıcı çözümler üretmeni kolaylaştıracak. Maddi planlarını gözden geçirirken sezgilerine de kulak ver.",
+   "motivation": "Ferah zihin doğruyu tartar.",
+   "basis": "Ay 5. evinde yer alırken 1. evindeki Uranüs ile üçgen açı kuruyor."
+  },
+  "yengec": {
+   "focus": "İçsel Huzur",
+   "short": "Özel alanındaki gereksiz gerilimleri dindirip rahatlayabilirsin.",
+   "text": "Ev ortamındaki ilişkilerde anlayışı elden bırakmamak bugün seni rahatlatacaktır. İkili temaslarda karşı tarafın beklentileriyle kendi iç dünyan arasında bir denge tutturmaya çalış. Terazi burcundaki Son Dördün, geçmişten gelen kırgınlıkları ayıklaman adına yapıcı bir zemin hazırlıyor. Sorumlulukların getirdiği yorgunluğu sevdiklerinle sakin kalarak aşabilirsin.",
+   "motivation": "Huzur paylaştıkça derinlik kazanır.",
+   "basis": "Ay 4. evinde Terazi burcunda Son Dördün evresinde bulunuyor."
+  },
+  "aslan": {
+   "focus": "Fikir Dengesi",
+   "short": "Görüşmelerinde sakin ve adil kalarak işleri yoluna koyabilirsin.",
+   "text": "Günlük koşturmaca sırasında çevrendekilerle kurduğun diyaloglarda dengeyi korumaya gayret et. Üzerindeki iş yükü konuşmalarına gerginlik yansıtmasın; kelimelerini özenle seçmek fayda sağlar. Terazi burcuna geçen Ay, yakınlarınla arandaki iletişimi yumuşatman için destek veriyor. Önemli bir karara varmadan önce farklı fikirleri tarafsızca dinlemeyi dene.",
+   "motivation": "Yumuşak üslup mesafeleri kısaltır.",
+   "basis": "Ay 3. evinde ilerlerken 6. evdeki Merkür ile kare açı yapıyor."
+  },
+  "basak": {
+   "focus": "Maddi Ölçü",
+   "short": "Bütçendeki harcamaları düzenleyerek rahat bir nefes alabilirsin.",
+   "text": "Kişisel heveslerinle bütçenin gerçekleri arasında makul bir sınır çizmen gerekebilir. Terazi burcundaki Son Dördün, gereksiz tüketim alışkanlıklarını geride bırakman için seni teşvik ediyor. Burcundaki Mars sana hareket kazandırsa da harcamalarda aceleci olmamak kazandırır. Elindeki imkanları koruyup verimli kullanarak zeminini sağlamlaştır.",
+   "motivation": "Tutarlı hesap ferahlık getirir.",
+   "basis": "Ay 2. evinde yer alırken 5. evdeki Güneş ve Merkür ile kare açı kuruyor."
+  },
+  "terazi": {
+   "focus": "Kişisel Sadeleşme",
+   "short": "Kendi isteklerinle başkalarının talepleri arasında sınır çizmelisin.",
+   "text": "Burcunda gerçekleşen Son Dördün, omuzlarındaki fazla yükleri silkip atmak için net bir çağrı yapıyor. Ailevi sorumluluklar veya geçmiş meseleler seni yorsa da kendi merkezinde kalmayı başarabilirsin. Plüton ve Uranüs ile Ay'ın kurduğu uyumlu açılar, yenilikçi kararlar almanı destekliyor. İkili temaslarda sınırlarını kibarca belirlemek iç huzurunu koruyacaktır.",
+   "motivation": "Kendi dengen en kıymetli hazinendir.",
+   "basis": "Ay burcunda Son Dördün fazında olup 4. evdeki Güneş ile kare açı yapıyor."
+  },
+  "akrep": {
+   "focus": "Ruhsal Arınma",
+   "short": "Zihnini dinlendirip içsel karmaşadan uzaklaşmayı tercih edebilirsin.",
+   "text": "Bugün olayların perde arkasını kurcalamak yerine biraz geri çekilip dinlenmek ruhuna iyi gelecektir. Terazi burcuna geçen Ay, iç dünyanda biriken endişeleri yatıştırman için zemin sunuyor. İletişim trafiğindeki aksaklıklara takılmadan kendi sessizliğini korumaya çalış. Burcundaki Venüs'ün getirdiği zarafeti, kendine şefkat göstererek kullanabilirsin.",
+   "motivation": "Sessizlik doğru cevabı fısıldar.",
+   "basis": "Ay 12. evinde ilerlerken 3. evdeki Merkür ile kare açı yapıyor."
+  },
+  "yay": {
+   "focus": "Sosyal Seçicilik",
+   "short": "Arkadaş çevrende seni yoran beklentileri ayıklayabilirsin.",
+   "text": "Dostluk ilişkilerinde adalet ve denge arayışın bugün belirginleşiyor. Sosyal planlarla maddi durumun arasındaki dengeyi kaçırmamak için ölçülü hareket etmende yarar var. Terazi burcundaki Son Dördün, enerjini tüketen ortamlardan uzaklaşman adına iyi bir fırsattır. Gerçekten yanında olmasını istediğin kişilere odaklanmak sana zaman kazandırır.",
+   "motivation": "Seçici dostluk güven inşa eder.",
+   "basis": "Ay 11. evinde Terazi Son Dördün fazında bulunuyor."
+  },
+  "oglak": {
+   "focus": "Mesleki Sınırlar",
+   "short": "Kariyer hedeflerinde soğukkanlı kalarak dengeni korumalısın.",
+   "text": "İş hayatındaki taleplerle kişisel duruşun arasında hassas bir denge kurman gerekebilir. Burcundaki Güneş ve Satürn arasındaki kare açı, yetkilerini kullanırken temkinli olmanı hatırlatıyor. Terazi burcundaki Son Dördün, mesleki ilişkilerde uzlaşmacı davranmanın önemini vurguluyor. Otorite figürleriyle iletişiminde yapıcı ve sakin kalarak durumu yönet.",
+   "motivation": "Sağduyulu tavır engeli aşar.",
+   "basis": "1. evindeki Güneş ile 4. evindeki Satürn arasındaki kare açı bugün tam."
+  },
+  "kova": {
+   "focus": "Zihinsel Ufuklar",
+   "short": "Fikirlerini savunurken esnek kalarak yeni bakışlar yakalayabilirsin.",
+   "text": "İnançların ve benimsediğin görüşler konusunda aşırı ısrarcı olmadan çevreni dinlemek sana kazandırır. Terazi burcundaki Ay, burcundaki Plüton ile üçgen açı yaparak düşüncelerine derinlik katıyor. Gizli kalmış kaygılarının kararlarını gölgelemesine izin vermeden adımlarını planla. Yeni şeyler öğrenirken önyargılarını bir kenara bırakmayı başarabilirsin.",
+   "motivation": "Açık fikir ufku genişletir.",
+   "basis": "Ay 9. evinde yer alırken 1. evindeki Plüton ile üçgen açı yapıyor."
+  },
+  "balik": {
+   "focus": "Paylaşım Dengesi",
+   "short": "Maddi ve manevi paylaşımlarda adil olmak içini rahatlatacaktır.",
+   "text": "Başkalarıyla ortak yürüttüğün işlerde ya da duygusal bağlarda sınırları netleştirmek isteyebilirsin. Sosyal çevrenin baskısı ile kendi güvenliğin arasında bir orta yol bulman şart. Terazi burcundaki Son Dördün, gereksiz borçlanmaları ve manevi külfetleri geride bırakman için uygun bir zemin açıyor. İkili ilişkilerinde dürüst bir diyalog kurarak yükünü hafiflet.",
+   "motivation": "Adil paylaşım huzuru büyütür.",
+   "basis": "Ay 8. evinde ilerlerken 11. evdeki Güneş ve Merkür ile kare açı kuruyor."
+  }
+ }
+}

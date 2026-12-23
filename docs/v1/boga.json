@@ -1,33 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-22T19:42:53+03:00",
+ "updated": "2026-12-23T04:30:00+03:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "focus": "Ufuk Tazelemek",
-   "short": "Kendi isteklerini savunurken abartılı beklentilerden uzak kal.",
-   "text": "Yeni bilgiler edinmek ve hayata daha geniş bir pencereden bakmak isteyeceğin bir gün; Güneş bugün 9. evine adım atıyor. Burcundaki Ay'ın Jüpiter ile yaptığı kare, ailevi beklentilerle kendi arzuların arasında tepkilerini büyütmene yol açabilir. Haklılığını kanıtlamak yerine olaylara sağduyuyla yaklaşmayı seç. Kısa bir yürüyüşle zihnini toparlamak bakışını rahatlatacaktır.",
-   "motivation": "Ölçülü bakış ufku berraklaştırır.",
-   "basis": "Güneş 9. evine geçerken burcundaki Ay, Jüpiter ile kare açı yapıyor.",
-   "sky_events": [
-    "Güneş bugün Oğlak'a geçiyor.",
-    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Yay'da 29°29'",
-    "Ay Boğa'da 21°43'",
-    "Merkür Yay'da 23°07'",
-    "Venüs Akrep'te 13°21'",
-    "Mars Başak'ta 8°04'",
-    "Jüpiter Aslan'da 26°54' ℞",
-    "Satürn Koç'ta 8°01'",
-    "Uranüs İkizler'de 2°39' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°02'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-22",
    "focus": "Değer Bilinci",
@@ -235,6 +210,36 @@
     "Uranüs İkizler'de 2°23' ℞",
     "Neptün Koç'ta 1°41'",
     "Plüton Kova'da 4°16'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2026-12-30",
+   "focus": "Çalışma Temposu",
+   "short": "Gündelik işlerinde sadeleşmeye giderek zihnini toparlayabilirsin.",
+   "text": "Çalışma ortamındaki detayları toparlamak ve ertelediğin işleri bitirmek için uygun bir gün. Uzun vadeli tasarılarınla gündelik görevlerin çatıştığı anlarda adımlarını bölerek ilerle. Terazi burcuna geçen Ay, iş arkadaşlarınla arandaki pürüzleri diplomatik bir tavırla çözmene imkan tanıyor. Sağlığını ve dinlenme saatlerini ihmal etmeden programına sadık kal.",
+   "motivation": "Ölçülü adımlar yükü hafifletir.",
+   "basis": "Ay 6. evinde ilerlerken 9. evdeki Merkür ile kare açı yapıyor.",
+   "sky_events": [
+    "Bugün Son Dördün (Terazi burcunda) gerçekleşiyor.",
+    "Ay bugün Terazi'ye geçiyor.",
+    "Güneş ile Satürn arasında kare açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
+    "Güneş ile Ay arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 8°39'",
+    "Ay Terazi'de 3°37'",
+    "Merkür Oğlak'ta 7°18'",
+    "Venüs Akrep'te 21°52'",
+    "Mars Başak'ta 9°40'",
+    "Jüpiter Aslan'da 26°32' ℞",
+    "Satürn Koç'ta 8°16'",
+    "Uranüs İkizler'de 2°21' ℞",
+    "Neptün Koç'ta 1°42'",
+    "Plüton Kova'da 4°18'"
    ],
    "moon_phase": "Son Dördün"
   }
