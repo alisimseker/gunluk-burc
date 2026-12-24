@@ -1,36 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-23T19:34:53+03:00",
+ "updated": "2026-12-24T04:37:21+03:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "focus": "Yuva Temelleri",
-   "short": "Yaşam alanında sağlayacağın dinginlik sana içsel bir güven verecektir.",
-   "text": "Yaşam alanın, ailen ve içsel huzurun bugün ön planda duruyor. Finansal konularda edindiğin disiplinli tutum, evindeki güven duygusunu pekiştirmene yardım edecek. İkili ilişkilerde karşı tarafın sabırsız çıkışlarına karşı sakin kalarak dengeyi korumalısın. Evinde huzurlu bir ortam yaratmak için ufak bir düzenleme yapabilirsin.",
-   "motivation": "Kendi alanında sağlamlık oluştur.",
-   "basis": "Ay 4. evinde, Satürn ile altmışlık açıda.",
-   "sky_events": [
-    "Ay bugün İkizler'e geçiyor.",
-    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 0°30'",
-    "Ay İkizler'de 6°34'",
-    "Merkür Yay'da 24°40'",
-    "Venüs Akrep'te 14°15'",
-    "Mars Başak'ta 8°17'",
-    "Jüpiter Aslan'da 26°52' ℞",
-    "Satürn Koç'ta 8°02'",
-    "Uranüs İkizler'de 2°37' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°04'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-23",
    "focus": "Mesleki Fırsatlar",
@@ -240,6 +212,31 @@
     "Uranüs İkizler'de 2°21' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°18'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2026-12-31",
+   "focus": "Ortak Amaçlar",
+   "short": "Karşındaki insanla güçlerini birleştirmek gelecek hedeflerini besliyor.",
+   "text": "İş birliği yaptığın kişiyle ya da hayatındaki insanla kurduğun uyum, ideallerini hayata geçirmene destek oluyor. 7. evindeki Mars'ın çalışkan tavrı, 11. evindeki Güneş ile kurduğu üçgen açıyla projelerine sağlam bir rota kazandırıyor. Buna karşın 2. evindeki Satürn'ün Merkür'e yaptığı kare açı, bütçeni kontrol altında tutman gerektiğini fısıldıyor. Parasal kaygılara kapılmadan ortak gayrete odaklan.",
+   "motivation": "El ele veriş yolu kolaylaştırır.",
+   "basis": "11. evdeki Güneş ile 7. evdeki Mars üçgen açısı bugün tam oluyor.",
+   "sky_events": [
+    "Güneş ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Merkür ile Satürn arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 9°41'",
+    "Ay Terazi'de 16°38'",
+    "Merkür Oğlak'ta 8°54'",
+    "Venüs Akrep'te 22°51'",
+    "Mars Başak'ta 9°47'",
+    "Jüpiter Aslan'da 26°28' ℞",
+    "Satürn Koç'ta 8°18'",
+    "Uranüs İkizler'de 2°19' ℞",
+    "Neptün Koç'ta 1°42'",
+    "Plüton Kova'da 4°19'"
    ],
    "moon_phase": "Son Dördün"
   }

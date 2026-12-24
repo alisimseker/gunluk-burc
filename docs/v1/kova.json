@@ -1,36 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-23T19:34:53+03:00",
+ "updated": "2026-12-24T04:37:21+03:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "focus": "Yaratıcı İfade",
-   "short": "Yaratıcı enerjini özgüvenle ortaya koyarak günü renklendirebilirsin.",
-   "text": "Kendini gösterme, hobilerine vakit ayırma ve neşeyle üretme arzun yükseliyor. Kendi kişisel duruşunda yaşadığın güçlü dönüşüm, sanatsal veya yaratıcı uğraşlarına özgün bir derinlik katabilir. Ortak bütçe konularında ani kararlar almaktan ve riskli işlere girmekten sakınmalısın. Sevdiğin bir uğraşa zaman ayırıp içindeki coşkuyu dışarı yansıtabilirsin.",
-   "motivation": "Kendi özgünlüğüne cesaretle sarıl.",
-   "basis": "Ay 5. evinde, Plüton ile üçgen açıda.",
-   "sky_events": [
-    "Ay bugün İkizler'e geçiyor.",
-    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 0°30'",
-    "Ay İkizler'de 6°34'",
-    "Merkür Yay'da 24°40'",
-    "Venüs Akrep'te 14°15'",
-    "Mars Başak'ta 8°17'",
-    "Jüpiter Aslan'da 26°52' ℞",
-    "Satürn Koç'ta 8°02'",
-    "Uranüs İkizler'de 2°37' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°04'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-23",
    "focus": "Çevreyle Güç Birliği",
@@ -240,6 +212,31 @@
     "Uranüs İkizler'de 2°21' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°18'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2026-12-31",
+   "focus": "Bilinçaltı Dönüşümü",
+   "short": "Gözden ırak yürüttüğün işleri toparlamak içsel yüklerinden arındırıyor.",
+   "text": "Maddi ya da manevi borçları kapatmak, arka planda biriken pürüzleri temizlemek adına güçlü bir iradeye sahipsin. 8. evindeki Mars'ın dönüştürücü kuvveti, 12. evindeki Güneş ile kenetlenerek seni içsel bir arınmaya ve rahatlamaya götürüyor. Yakın çevrenle iletişimde çıkabilecek sert ifadelere karşı 3. evindeki Satürn uyarıda bulunuyor. Yanlış anlamalara mahal vermemek için sözlerini berrak tut.",
+   "motivation": "İçsel arınış berraklık kazandırır.",
+   "basis": "12. evdeki Güneş ile 8. evdeki Mars üçgen açısı tam olarak bağlanıyor.",
+   "sky_events": [
+    "Güneş ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Merkür ile Satürn arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 9°41'",
+    "Ay Terazi'de 16°38'",
+    "Merkür Oğlak'ta 8°54'",
+    "Venüs Akrep'te 22°51'",
+    "Mars Başak'ta 9°47'",
+    "Jüpiter Aslan'da 26°28' ℞",
+    "Satürn Koç'ta 8°18'",
+    "Uranüs İkizler'de 2°19' ℞",
+    "Neptün Koç'ta 1°42'",
+    "Plüton Kova'da 4°19'"
    ],
    "moon_phase": "Son Dördün"
   }

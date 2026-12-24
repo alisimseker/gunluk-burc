@@ -1,36 +1,8 @@
 {
  "sign": "akrep",
  "name": "Akrep",
- "updated": "2026-12-23T19:34:53+03:00",
+ "updated": "2026-12-24T04:37:21+03:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "focus": "Derin Dönüşüm",
-   "short": "İçsel gücünü fark ederek finansal paylaşımları netleştirebilirsin.",
-   "text": "Paylaşımlı kaynaklar ve içsel dönüşüm süreçleri gündemine oturabilir. Ailevi konulardan veya geçmişten gelen güçlü bir destekle psikolojik olarak yenilenme hissi yaşayabilirsin. Sosyal çevrendeki tartışmalara çekilmemek adına sınırlarını koruman yararlı olur. Ertelenmiş bir borç veya finansal başlığı bugün netleştirmeyi deneyebilirsin.",
-   "motivation": "Kendi derinliğinden güç al.",
-   "basis": "Ay 8. evinde, Plüton ile üçgen açıda.",
-   "sky_events": [
-    "Ay bugün İkizler'e geçiyor.",
-    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 0°30'",
-    "Ay İkizler'de 6°34'",
-    "Merkür Yay'da 24°40'",
-    "Venüs Akrep'te 14°15'",
-    "Mars Başak'ta 8°17'",
-    "Jüpiter Aslan'da 26°52' ℞",
-    "Satürn Koç'ta 8°02'",
-    "Uranüs İkizler'de 2°37' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°04'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-23",
    "focus": "Kazanç Stratejisi",
@@ -240,6 +212,31 @@
     "Uranüs İkizler'de 2°21' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°18'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2026-12-31",
+   "focus": "Çevreyle Eşgüdüm",
+   "short": "Sosyal hedeflerini pratik planlarla beslemek net sonuçlar almanı sağlıyor.",
+   "text": "Geleceğe dair tasarılarını arkadaşlarınla paylaşmak ve ortak bir amaca yönelik çalışmak adına çok uygun bir zemin var. 11. evindeki Mars'ın iş bitirici tutumu, 3. evindeki Güneş ile tam bir uyum yakalayarak seni sonuca götürüyor. Günlük iş temposunun getirdiği yorgunluk ve Satürn karesi zihnini dağıtmaya kalkabilir. Sağlığına ve dinlenme aralıklarına özen göstererek temposunu koru.",
+   "motivation": "Hedefli birlik engelleri unutturur.",
+   "basis": "3. evdeki Güneş ile 11. evdeki Mars arasındaki üçgen açı kesinleşiyor.",
+   "sky_events": [
+    "Güneş ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Merkür ile Satürn arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 9°41'",
+    "Ay Terazi'de 16°38'",
+    "Merkür Oğlak'ta 8°54'",
+    "Venüs Akrep'te 22°51'",
+    "Mars Başak'ta 9°47'",
+    "Jüpiter Aslan'da 26°28' ℞",
+    "Satürn Koç'ta 8°18'",
+    "Uranüs İkizler'de 2°19' ℞",
+    "Neptün Koç'ta 1°42'",
+    "Plüton Kova'da 4°19'"
    ],
    "moon_phase": "Son Dördün"
   }

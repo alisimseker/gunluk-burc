@@ -1,36 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-23T19:34:53+03:00",
+ "updated": "2026-12-24T04:37:21+03:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "focus": "Değer Bilinci",
-   "short": "Öz kaynaklarını düzenlerken uzun vadeli hedeflerine odaklanabilirsin.",
-   "text": "Kendi imkanlarını ve yeteneklerini değerlendirme arzusu öne çıkıyor. İş hayatındaki bir hedefini destekleyecek dönüşümleri daha derinden hissetmen mümkün. Keyfi harcamalar konusunda dürtüsel davranmamaya dikkat etmen yararlı olur. Bütçeni gözden geçirip küçük ama sağlam bir düzenleme yapabilirsin.",
-   "motivation": "Kaynaklarını doğru odakla buluştur.",
-   "basis": "Ay 2. evinde, Plüton ile üçgen açıda.",
-   "sky_events": [
-    "Ay bugün İkizler'e geçiyor.",
-    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 0°30'",
-    "Ay İkizler'de 6°34'",
-    "Merkür Yay'da 24°40'",
-    "Venüs Akrep'te 14°15'",
-    "Mars Başak'ta 8°17'",
-    "Jüpiter Aslan'da 26°52' ℞",
-    "Satürn Koç'ta 8°02'",
-    "Uranüs İkizler'de 2°37' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°04'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-23",
    "focus": "Aile İçi Anlaşmalar",
@@ -240,6 +212,31 @@
     "Uranüs İkizler'de 2°21' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°18'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2026-12-31",
+   "focus": "Zihinsel Projeler",
+   "short": "Yeteneğini somutlaştırırken içindeki şüphelerin hızını kesmesine izin verme.",
+   "text": "Yaratıcı projelerini ve kişisel heveslerini geliştirmek adına elinde kuvvetli bir odaklanma gücü var. 5. evindeki Mars'ın üretkenliği, 9. evindeki Güneş ile birleşerek sana uzun vadeli bir çalışma disiplini sunuyor. Buna karşın 12. evindeki Satürn zihninde bazı görünmez engeller yaratabilir; kendine haksızlık etmekten kaçın. Pratik ayrıntıları tek tek çözerek adımlarını sağlamlaştır.",
+   "motivation": "Üretken sabır kuşkuya galebe çalar.",
+   "basis": "9. evdeki Güneş ile 5. evdeki Mars üçgen açı yapıyor.",
+   "sky_events": [
+    "Güneş ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Merkür ile Satürn arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 9°41'",
+    "Ay Terazi'de 16°38'",
+    "Merkür Oğlak'ta 8°54'",
+    "Venüs Akrep'te 22°51'",
+    "Mars Başak'ta 9°47'",
+    "Jüpiter Aslan'da 26°28' ℞",
+    "Satürn Koç'ta 8°18'",
+    "Uranüs İkizler'de 2°19' ℞",
+    "Neptün Koç'ta 1°42'",
+    "Plüton Kova'da 4°19'"
    ],
    "moon_phase": "Son Dördün"
   }

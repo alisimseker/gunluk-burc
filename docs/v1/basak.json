@@ -1,36 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-23T19:34:53+03:00",
+ "updated": "2026-12-24T04:37:21+03:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "focus": "Toplumsal Duruş",
-   "short": "Kariyerinde öne çıkarken sabırsız tutumlardan uzak durmaya çalış.",
-   "text": "Kariyerinde ve görünür hedeflerinde dikkatleri üzerine çekiyorsun. Kendi kişisel arzularınla iş hayatının gerekleri arasında ani gerilimler doğabilir, tepkilerini kontrol etmelisin. Finansal yükümlülükleri ciddiyetle ele alarak itibarını koruyabilirsin. Gün bitmeden tamamlaman gereken bir işi bitirip rahat bir nefes alabilirsin.",
-   "motivation": "Dengeli tavrınla farkını göster.",
-   "basis": "Ay 10. evinde, Mars ile kare açıda.",
-   "sky_events": [
-    "Ay bugün İkizler'e geçiyor.",
-    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 0°30'",
-    "Ay İkizler'de 6°34'",
-    "Merkür Yay'da 24°40'",
-    "Venüs Akrep'te 14°15'",
-    "Mars Başak'ta 8°17'",
-    "Jüpiter Aslan'da 26°52' ℞",
-    "Satürn Koç'ta 8°02'",
-    "Uranüs İkizler'de 2°37' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°04'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-23",
    "focus": "Yuva İçi Barış",
@@ -240,6 +212,31 @@
     "Uranüs İkizler'de 2°21' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°18'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2026-12-31",
+   "focus": "Kişisel Hevesler",
+   "short": "Kendi yeteneklerine güvenerek sergilediğin duruş takdir toplamaya yetiyor.",
+   "text": "Kişisel becerilerini ve yaratıcı fikirlerini görünür kılmak için son derece kuvvetli bir ivme taşıyorsun. Burcundaki Mars'ın enerjisi, 5. evindeki Güneş ile uyumlu açı yaparak içindeki üretme şevkini somut bir neticeye dönüştürüyor. Ancak ortaklaşa paylaşımlar veya borç konularındaki Merkür-Satürn karesi, mali konularda temkini elden bırakmaman gerektiğini hatırlatıyor. Kendi gücünü ortaya koy.",
+   "motivation": "Özündeki dirayet hedefine ulaştırır.",
+   "basis": "1. evindeki Mars ile 5. evdeki Güneş tam üçgen açı yapıyor.",
+   "sky_events": [
+    "Güneş ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Merkür ile Satürn arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 9°41'",
+    "Ay Terazi'de 16°38'",
+    "Merkür Oğlak'ta 8°54'",
+    "Venüs Akrep'te 22°51'",
+    "Mars Başak'ta 9°47'",
+    "Jüpiter Aslan'da 26°28' ℞",
+    "Satürn Koç'ta 8°18'",
+    "Uranüs İkizler'de 2°19' ℞",
+    "Neptün Koç'ta 1°42'",
+    "Plüton Kova'da 4°19'"
    ],
    "moon_phase": "Son Dördün"
   }

@@ -1,36 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-23T19:34:53+03:00",
+ "updated": "2026-12-24T04:37:21+03:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "focus": "Taze Başlangıç",
-   "short": "Burcuna geçen Ay ile kişisel niyetlerini cesaretle ön plana alabilirsin.",
-   "text": "Kabuğundan çıkıp öne atılma isteğin bugün daha görünür hale geliyor. Geleceğe dair niyetlerini arkadaş çevrenle paylaşmak ve somut adımlarla desteklemek isteyebilirsin. Ev içindeki ufak gerilimlere kapılmadan kişisel kararlarına odaklanmalısın. Gün içinde kendine özel bir zaman ayırıp hedeflerini listeleyebilirsin.",
-   "motivation": "Adımlarını kendi ritminle at.",
-   "basis": "Ay bugün İkizler'e geçerek Satürn ile altmışlık açı yapıyor.",
-   "sky_events": [
-    "Ay bugün İkizler'e geçiyor.",
-    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 0°30'",
-    "Ay İkizler'de 6°34'",
-    "Merkür Yay'da 24°40'",
-    "Venüs Akrep'te 14°15'",
-    "Mars Başak'ta 8°17'",
-    "Jüpiter Aslan'da 26°52' ℞",
-    "Satürn Koç'ta 8°02'",
-    "Uranüs İkizler'de 2°37' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°04'"
-   ],
-   "moon_phase": "Büyüyen Ay"
-  },
   {
    "date": "2026-12-23",
    "focus": "Açık Diyalog",
@@ -240,6 +212,31 @@
     "Uranüs İkizler'de 2°21' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°18'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2026-12-31",
+   "focus": "Hane Düzenlemesi",
+   "short": "Evin içindeki pratik çözümler ortak bütçeni rahatça yönetmeni sağlıyor.",
+   "text": "Yaşam alanındaki düzenlemeleri tamamlamak ve ailenle ilgili maddi meseleleri netleştirmek adına kuvvetli bir güce sahipsin. 4. evindeki Mars'ın getirdiği ayrıntıcı enerji, 8. evindeki Güneş ile bağ kurarak hane masraflarını akıllıca yönetmene imkan tanıyor. Sosyal çevrende oluşabilecek fikir ayrılıklarında ise Merkür-Satürn karesi nedeniyle peşin hüküm vermekten sakın. Kendi sınırlarına sadık kal.",
+   "motivation": "Evdeki sükunet zihne kaledir.",
+   "basis": "8. evdeki Güneş ile 4. evdeki Mars arasındaki üçgen açı tamamlanıyor.",
+   "sky_events": [
+    "Güneş ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Merkür ile Satürn arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 9°41'",
+    "Ay Terazi'de 16°38'",
+    "Merkür Oğlak'ta 8°54'",
+    "Venüs Akrep'te 22°51'",
+    "Mars Başak'ta 9°47'",
+    "Jüpiter Aslan'da 26°28' ℞",
+    "Satürn Koç'ta 8°18'",
+    "Uranüs İkizler'de 2°19' ℞",
+    "Neptün Koç'ta 1°42'",
+    "Plüton Kova'da 4°19'"
    ],
    "moon_phase": "Son Dördün"
   }

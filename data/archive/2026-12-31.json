@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-24T04:37:21+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 9°41'",
+   "Ay Terazi'de 16°38'",
+   "Merkür Oğlak'ta 8°54'",
+   "Venüs Akrep'te 22°51'",
+   "Mars Başak'ta 9°47'",
+   "Jüpiter Aslan'da 26°28' ℞",
+   "Satürn Koç'ta 8°18'",
+   "Uranüs İkizler'de 2°19' ℞",
+   "Neptün Koç'ta 1°42'",
+   "Plüton Kova'da 4°19'"
+  ],
+  "events": [
+   "Güneş ile Mars arasında üçgen açısı bugün tam oluyor.",
+   "Merkür ile Satürn arasında kare açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Son Dördün"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Görev Dağılımı",
+   "short": "İş ortamındaki pratik adımların mesleki hedeflerine ivme kazandırıyor.",
+   "text": "Mesleki alanda aldığın sorumluluklar ile rutin işlerin kusursuz bir uyum yakalıyor. 6. evindeki Mars'ın getirdiği titizlik, üstlendiğin projeleri hızla toparlamana yardım edecek. Ancak kendi burcundaki Satürn ile Merkür arasındaki sert açı, üstlerinle konuşurken aceleci çıkışlardan kaçınman gerektiğini gösteriyor. Fikirlerini savunurken sabırlı ve somut verilere dayalı bir tutum sergile.",
+   "motivation": "Sakin duruş engeli eritmeye yeter.",
+   "basis": "10. evdeki Güneş ile 6. evdeki Mars arasındaki üçgen açı kesinleşiyor."
+  },
+  "boga": {
+   "focus": "Zihinsel Projeler",
+   "short": "Yeteneğini somutlaştırırken içindeki şüphelerin hızını kesmesine izin verme.",
+   "text": "Yaratıcı projelerini ve kişisel heveslerini geliştirmek adına elinde kuvvetli bir odaklanma gücü var. 5. evindeki Mars'ın üretkenliği, 9. evindeki Güneş ile birleşerek sana uzun vadeli bir çalışma disiplini sunuyor. Buna karşın 12. evindeki Satürn zihninde bazı görünmez engeller yaratabilir; kendine haksızlık etmekten kaçın. Pratik ayrıntıları tek tek çözerek adımlarını sağlamlaştır.",
+   "motivation": "Üretken sabır kuşkuya galebe çalar.",
+   "basis": "9. evdeki Güneş ile 5. evdeki Mars üçgen açı yapıyor."
+  },
+  "ikizler": {
+   "focus": "Hane Düzenlemesi",
+   "short": "Evin içindeki pratik çözümler ortak bütçeni rahatça yönetmeni sağlıyor.",
+   "text": "Yaşam alanındaki düzenlemeleri tamamlamak ve ailenle ilgili maddi meseleleri netleştirmek adına kuvvetli bir güce sahipsin. 4. evindeki Mars'ın getirdiği ayrıntıcı enerji, 8. evindeki Güneş ile bağ kurarak hane masraflarını akıllıca yönetmene imkan tanıyor. Sosyal çevrende oluşabilecek fikir ayrılıklarında ise Merkür-Satürn karesi nedeniyle peşin hüküm vermekten sakın. Kendi sınırlarına sadık kal.",
+   "motivation": "Evdeki sükunet zihne kaledir.",
+   "basis": "8. evdeki Güneş ile 4. evdeki Mars arasındaki üçgen açı tamamlanıyor."
+  },
+  "yengec": {
+   "focus": "Net İfadeler",
+   "short": "Muhatabınla kurduğun yapıcı diyalog aradaki soru işaretlerini hızla siliyor.",
+   "text": "İkili ilişkilerinde zihnindeki planları sarih biçimde dile getirmek için oldukça verimli bir akış var. 3. evindeki Mars'ın netliği, 7. evindeki Güneş ile birleşerek karşı tarafı ikna etmeni ve ortak bir zeminde buluşmanı kolaylaştırıyor. Mesleki hedeflerin veya kariyer baskın nedeniyle sözlerinde sertleşme meylini Satürn karesi hatırlatıyor. Soğukkanlılığını koruyarak sözcüklerini tartarak seç.",
+   "motivation": "Yalın kelam doğruyu buldurur.",
+   "basis": "7. evdeki Güneş ile 3. evdeki Mars üçgeni kesinleşiyor."
+  },
+  "aslan": {
+   "focus": "Bütçe ve Emek",
+   "short": "Günlük emeğinin somut kazanca dönüşmesi motivasyonunu yukarılara taşıyor.",
+   "text": "Çalışma hayatında sergilediğin özen ve dikkat, doğrudan maddi kazanımlarına yansıyor. 2. evindeki Mars'ın ayrıntıcı hesabı, 6. evindeki Güneş'in aydınlığıyla birleşip kaynaklarını çok daha verimli değerlendirmene zemin hazırlıyor. Uzak planlar veya resmi evraklarla ilgili Satürn karesi bazı gecikmelere işaret edebilir. Ayrıntıları aceleye getirmeden kontrol etmen olası aksaklıkları peşinen önler.",
+   "motivation": "Sorumlu adımlar bereketi çağırır.",
+   "basis": "6. evdeki Güneş ile 2. evdeki Mars arasındaki üçgen açı gerçekleşiyor."
+  },
+  "basak": {
+   "focus": "Kişisel Hevesler",
+   "short": "Kendi yeteneklerine güvenerek sergilediğin duruş takdir toplamaya yetiyor.",
+   "text": "Kişisel becerilerini ve yaratıcı fikirlerini görünür kılmak için son derece kuvvetli bir ivme taşıyorsun. Burcundaki Mars'ın enerjisi, 5. evindeki Güneş ile uyumlu açı yaparak içindeki üretme şevkini somut bir neticeye dönüştürüyor. Ancak ortaklaşa paylaşımlar veya borç konularındaki Merkür-Satürn karesi, mali konularda temkini elden bırakmaman gerektiğini hatırlatıyor. Kendi gücünü ortaya koy.",
+   "motivation": "Özündeki dirayet hedefine ulaştırır.",
+   "basis": "1. evindeki Mars ile 5. evdeki Güneş tam üçgen açı yapıyor."
+  },
+  "terazi": {
+   "focus": "İçsel Toparlanma",
+   "short": "Kendi içine dönüp sadeleşmek, evdeki karmaşayı sakince çözmeni sağlıyor.",
+   "text": "Burcunda ilerleyen Ay sana duygusal bir farkındalık sunarken, iç dünyanda başlattığın temizlik hanene huzur veriyor. 12. evindeki Mars ile 4. evindeki Güneş arasındaki üçgen açı, geri planda kalarak evindeki sorumlulukları zahmetsizce düzenlemeni sağlayacak. İkili temaslarda karşılaştığın katı tavırları ise Satürn karesinin bir sınavı bil; tartışmalara çekilmeden kendi alanını korumayı sürdür.",
+   "motivation": "Huzurlu mesafe dinginliği büyütür.",
+   "basis": "4. evdeki Güneş ile 12. evdeki Mars arasındaki üçgen açı kesinleşiyor."
+  },
+  "akrep": {
+   "focus": "Çevreyle Eşgüdüm",
+   "short": "Sosyal hedeflerini pratik planlarla beslemek net sonuçlar almanı sağlıyor.",
+   "text": "Geleceğe dair tasarılarını arkadaşlarınla paylaşmak ve ortak bir amaca yönelik çalışmak adına çok uygun bir zemin var. 11. evindeki Mars'ın iş bitirici tutumu, 3. evindeki Güneş ile tam bir uyum yakalayarak seni sonuca götürüyor. Günlük iş temposunun getirdiği yorgunluk ve Satürn karesi zihnini dağıtmaya kalkabilir. Sağlığına ve dinlenme aralıklarına özen göstererek temposunu koru.",
+   "motivation": "Hedefli birlik engelleri unutturur.",
+   "basis": "3. evdeki Güneş ile 11. evdeki Mars arasındaki üçgen açı kesinleşiyor."
+  },
+  "yay": {
+   "focus": "Kariyer Kazanımları",
+   "short": "Mesleğinde gösterdiğin özenli tutum maddi gücünü sağlamlaştırmaya yarıyor.",
+   "text": "Kariyerinde sergilediğin disiplinli çalışma, gelirlerini ve özgüvenini gözle görülür biçimde güçlendiriyor. 10. evindeki Mars'ın getirdiği ayrıntılı çalışma azmi, 2. evindeki Güneş ile üçgen açı oluşturarak emeklerinin karşılığını somutlaştırmana yardım ediyor. Keyfi harcamalar veya hobiler konusundaki Satürn karesi ise bütçeni sınayabilir. Hesabını bilerek ilerlemek sana büyük bir güvence kazandırır.",
+   "motivation": "Sebatla işlenen emek değerlenir.",
+   "basis": "2. evdeki Güneş ile 10. evdeki Mars arasındaki üçgen açı tam oluyor."
+  },
+  "oglak": {
+   "focus": "Yeni Vizyonlar",
+   "short": "Kararlı adımların uzun vadeli hedeflerine doğru kararlılıkla yol açıyor.",
+   "text": "Burcunda parlayan Güneş, 9. evindeki Mars ile kurduğu tam üçgen açıyla ufkunu genişletme ve hedeflerine kararlılıkla yürüme gücü veriyor. Yeni bir araştırma, akademik girişim veya hukuki süreçte pratik kabiliyetinle öne çıkabilirsin. Ev içi sorumlulukların getirdiği yükü işaret eden Merkür-Satürn karesi ise zihnini biraz ağırlaştırabilir. Ailevi talepleri soğukkanlı bir planlamayla düzene koy.",
+   "motivation": "Kararlı istikamet menzile ulaştırır.",
+   "basis": "1. evindeki Güneş ile 9. evdeki Mars arasındaki üçgen açı kesinleşiyor."
+  },
+  "kova": {
+   "focus": "Bilinçaltı Dönüşümü",
+   "short": "Gözden ırak yürüttüğün işleri toparlamak içsel yüklerinden arındırıyor.",
+   "text": "Maddi ya da manevi borçları kapatmak, arka planda biriken pürüzleri temizlemek adına güçlü bir iradeye sahipsin. 8. evindeki Mars'ın dönüştürücü kuvveti, 12. evindeki Güneş ile kenetlenerek seni içsel bir arınmaya ve rahatlamaya götürüyor. Yakın çevrenle iletişimde çıkabilecek sert ifadelere karşı 3. evindeki Satürn uyarıda bulunuyor. Yanlış anlamalara mahal vermemek için sözlerini berrak tut.",
+   "motivation": "İçsel arınış berraklık kazandırır.",
+   "basis": "12. evdeki Güneş ile 8. evdeki Mars üçgen açısı tam olarak bağlanıyor."
+  },
+  "balik": {
+   "focus": "Ortak Amaçlar",
+   "short": "Karşındaki insanla güçlerini birleştirmek gelecek hedeflerini besliyor.",
+   "text": "İş birliği yaptığın kişiyle ya da hayatındaki insanla kurduğun uyum, ideallerini hayata geçirmene destek oluyor. 7. evindeki Mars'ın çalışkan tavrı, 11. evindeki Güneş ile kurduğu üçgen açıyla projelerine sağlam bir rota kazandırıyor. Buna karşın 2. evindeki Satürn'ün Merkür'e yaptığı kare açı, bütçeni kontrol altında tutman gerektiğini fısıldıyor. Parasal kaygılara kapılmadan ortak gayrete odaklan.",
+   "motivation": "El ele veriş yolu kolaylaştırır.",
+   "basis": "11. evdeki Güneş ile 7. evdeki Mars üçgen açısı bugün tam oluyor."
+  }
+ }
+}
