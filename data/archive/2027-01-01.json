@@ -1,0 +1,112 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2026-12-25T04:23:55+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 10°42'",
+   "Ay Terazi'de 29°20'",
+   "Merkür Oğlak'ta 10°30'",
+   "Venüs Akrep'te 23°51'",
+   "Mars Başak'ta 9°54'",
+   "Jüpiter Aslan'da 26°25' ℞",
+   "Satürn Koç'ta 8°20'",
+   "Uranüs İkizler'de 2°17' ℞",
+   "Neptün Koç'ta 1°43'",
+   "Plüton Kova'da 4°21'"
+  ],
+  "events": [
+   "Ay bugün Akrep'e geçiyor.",
+   "Merkür ile Mars arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+   "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Son Dördün"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Kariyer Stratejisi",
+   "short": "İş hedeflerini pratik adımlarla birleştirip hız kazanabilirsin.",
+   "text": "Üstlerinle yapacağın görüşmelerde ya da yürüttüğün mesleki projelerde detayları kaçırmadan ilerlemen kolaylaşıyor. Günlük çalışma akışındaki düzenlemeler, uzun vadeli hedeflerine doğrudan hizmet edebilir. Fikirlerini net bir plan dahilinde sunmak hem ikna kabiliyetini artıracak hem de zaman kazandıracaktır. Küçük görevleri ertelemeden sıraya koy.",
+   "motivation": "Detaydaki ustalık zirveyi belirler.",
+   "basis": "Merkür ile Mars arasındaki üçgen açı 10. ve 6. evlerini birleştiriyor."
+  },
+  "boga": {
+   "focus": "Ufuk Açıcı Fikirler",
+   "short": "Zihnindeki tasarıları becerinle birleştirip somuta dökebilirsin.",
+   "text": "Merkür ile Mars arasındaki üçgen açı, zihnini canlandırarak teoride kalan tasarılarını uygulamaya dökmeni kolaylaştırıyor. Merak duyduğun bir konuyu etraflıca araştırmak ya da sanatsal uğraşlarına odaklanmak sana fazlasıyla iyi gelebilir. Günün ilerleyen saatlerinde Ay Akrep burcuna adım atarken, çevrendekilerle yapacağın diyaloglar ufkunu tazeleyecektir. Aklındaki planları bir kağıda döküp netleştirmeyi dene.",
+   "motivation": "Kavrayış emekle somutlaşır.",
+   "basis": "Merkür ile Mars arasındaki üçgen açı."
+  },
+  "ikizler": {
+   "focus": "Ev İçi Paylaşım",
+   "short": "Aileni ilgilendiren maddi mevzularda net ve çözüm odaklı konuşabilirsin.",
+   "text": "Hane içindeki ortak bütçe veya evle ilgili masraflar gündeme geldiğinde soğukkanlı davranmak sana avantaj sağlayacak. Gereksiz harcamaları ayıklamak ve düzen oluşturmak için zihinsel enerjin oldukça yerinde. Aile fertleriyle açıkça konuşarak görev paylaşımı yapabilir, evindeki fazlalıklardan arınmayı deneyebilirsin.",
+   "motivation": "Sadelik yükü hafifletir.",
+   "basis": "8. evindeki Merkür ile 4. evindeki Mars arasındaki üçgen açı kesinleşiyor."
+  },
+  "yengec": {
+   "focus": "Açık Diyalog",
+   "short": "İkili görüşmelerde sözlerinle net çözümler üretebilirsin.",
+   "text": "Birlikte hareket ettiğin insanlarla fikir alışverişi yaparken anlaşılır olmak işlerini hızlandıracak. Karşılıklı beklentileri somut detaylar üzerinden konuşmak aradaki belirsizlikleri ortadan kaldırır. Yakın çevrenden alacağın pratik bir öneri, önemli bir anlaşmayı veya ortak bir kararı kolayca sonuca bağlamana yardım edebilir.",
+   "motivation": "Net ifade pürüzü siler.",
+   "basis": "7. evindeki Merkür ile 3. evindeki Mars arasındaki üçgen açı devrede."
+  },
+  "aslan": {
+   "focus": "Emek ve Değer",
+   "short": "Çalışma düzenine getirdiğin titizlik bütçeni doğrudan koruyor.",
+   "text": "Günlük işlerini toparlarken sergilediğin analitik yaklaşım, mali konularda da doğru kararlar almanı sağlıyor. Neye ne kadar emek verdiğini ve bunun karşılığını nasıl aldığını nesnel biçimde değerlendirebilirsin. Masraflarını kısmak yerine mevcut kaynaklarını daha akılcı yönetmeyi seç; bugün atacağın düzenleyici adımlar kazandırır.",
+   "motivation": "Hünerli hesap bereketi korur.",
+   "basis": "6. evindeki Merkür ile 2. evindeki Mars arasındaki üçgen açı etkinleşiyor."
+  },
+  "basak": {
+   "focus": "Kararlı Girişim",
+   "short": "Yeteneklerini somut bir plana dökerek sahaya sürme zamanı.",
+   "text": "Kişisel heveslerini ciddiyetle ele aldığında ortaya çok verimli işler çıkarabilirsin. Zihnindeki fikirler ile uygulama becerin bugün kusursuz bir uyum içinde çalışıyor. Eğlenceli gibi görünen bir hobini geliştirebilir ya da kendi adını öne çıkaracak bir projede inisiyatif alabilirsin; kendine güvenerek harekete geç.",
+   "motivation": "Yetenek disiplinle değerlenir.",
+   "basis": "Burcundaki Mars ile 5. evindeki Merkür arasındaki üçgen açı netleşiyor."
+  },
+  "terazi": {
+   "focus": "Kaynak Yönetimi",
+   "short": "Günün ikinci yarısında harcamalarına ve kazancına odaklanabilirsin.",
+   "text": "Öğleden sonra duygusal olarak daha kararlı ve sahiplenici bir ruh haline bürünebilirsin. Maddi güvenliğini sağlamlaştırmak adına elindeki imkanları gözden geçirmen gerekebilir. İç dünyanda biriktirdiğin endişeleri bir kenara bırakıp kendi konforunu ve bütçeni sağlama alacak pratik adımlara yönelmen gününü rahatlatacaktır.",
+   "motivation": "Sahip çıkmak güven verir.",
+   "basis": "Ay gün içinde burcundan çıkıp 2. evine, Akrep'e geçiyor."
+  },
+  "akrep": {
+   "focus": "Grup İletişimi",
+   "short": "Arkadaş çevrenle yürüttüğün işlerde net konuşmalar sonuç getirecek.",
+   "text": "Sosyal çevrende organize edilmesi gereken bir konu varsa ipleri eline alabilirsin. Düşüncelerini mantıklı ve ayakları yere basan argümanlarla dile getirmen herkesin desteğini almanı sağlar. Birlikte çalıştığın insanlarla görevleri net şekilde paylaştır; sözlerini kısa ve öz tutarak karmaşanın önüne geç.",
+   "motivation": "Birlikte hedefe odaklan.",
+   "basis": "3. evindeki Merkür ile 11. evindeki Mars arasındaki üçgen açı kesinleşiyor."
+  },
+  "yay": {
+   "focus": "Mesleki Kazanç",
+   "short": "Mesleki çabanın maddi karşılığını planlamak için verimli bir gün.",
+   "text": "İş ortamında ortaya koyduğun pratik beceriler, mali hedeflerini yeniden şekillendirmene yardımcı oluyor. Ne yöne gitmek istediğini belirlerken gerçekçi verilere dayanmak sana güç katacaktır. Somut adımlar atmaktan çekinme; mesleki sorumluluklarını yerine getirirken kendi gelirini büyütecek fırsatları dikkatle takip et.",
+   "motivation": "Emek kazanca rehberdir.",
+   "basis": "2. evindeki Merkür ile 10. evindeki Mars arasındaki üçgen açı etkin."
+  },
+  "oglak": {
+   "focus": "Görüş Netliği",
+   "short": "Fikirlerini açıkça savunurken yeni yollar keşfedebilirsin.",
+   "text": "Kendini ifade ederken kullandığın dil son derece ikna edici ve yapıcı bir tonda ilerliyor. Uzun vadeli hedeflerine yönelik araştırmalar yapmak veya uzaklarla olan bağlantılarını yönetmek için harika bir akıl açıklığına sahipsin. İnandığın prensipleri uygulamaya dökerek çevrene de doğru bir çalışma disiplini örneği sunabilirsin.",
+   "motivation": "İlkeli duruş yolu açar.",
+   "basis": "Burcundaki Merkür ile 9. evindeki Mars arasındaki üçgen açı tam açıda."
+  },
+  "kova": {
+   "focus": "İçsel Muhasebe",
+   "short": "Gözden kaçan ayrıntıları perde arkasından yönetip çözebilirsin.",
+   "text": "Kendi başına kalarak çözmek istediğin mali veya duygusal bir meseleyi bugün netleştirebilirsin. Stratejik kararlar almak ve başkalarının fark etmediği detayları yakalamak adına zihnin oldukça keskin. Sessizce ilerleyip planlarını kimseye açmadan önce sağlam bir zemin hazırlamak, seni olası risklerden koruyacaktır.",
+   "motivation": "Gizli sabır başarı örer.",
+   "basis": "12. evindeki Merkür ile 8. evindeki Mars arasındaki üçgen açı devrede."
+  },
+  "balik": {
+   "focus": "İş Birliği",
+   "short": "Ortaklıklarda geleceğe dönük planları netleştirmek kolaylaşıyor.",
+   "text": "Sosyal ideallerini veya ekip projelerini ortak çalıştığın kişiyle uyum içinde ele alabilirsin. Karşılıklı olarak kimin hangi görevi üstleneceğini netleştirmek, işlerin pürüzsüz akmasını sağlar. Birlikte bir amaç için adım atarken açık sözlülükten taviz verme; açık diyalog iş birliğini daha sağlam temellere oturtacaktır.",
+   "motivation": "Uyumlu akıl engeli aşar.",
+   "basis": "11. evindeki Merkür ile 7. evindeki Mars arasındaki üçgen açı kesinleşiyor."
+  }
+ }
+}

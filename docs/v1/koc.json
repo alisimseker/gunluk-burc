@@ -1,34 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-24T19:27:22+03:00",
+ "updated": "2026-12-25T04:23:55+03:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "focus": "Vizyoner Fikirler",
-   "short": "Yeni fikirlerini paylaşırken aşırı beklentilere girmeden somut adımlar at.",
-   "text": "Uzak hedeflerin ya da eğitim planların konusunda zihnin bugün oldukça hevesli çalışıyor. Aklına gelen heyecan verici projeleri hemen uygulamaya koymak isteyebilirsin; fakat kariyerindeki sorumluluklarınla kişisel beklentilerin çatışabilir. Gerçekçi kalıp adımlarını aceleye getirmemek işlerini kolaylaştırır. İlham veren fikirlerini bir kenara not et ve gün içinde güvendiğin biriyle paylaşarak netleştir.",
-   "motivation": "Fikrini tart, hevesini diri tut.",
-   "basis": "9. evindeki Merkür ile 5. evindeki Jüpiter arasındaki üçgen açı.",
-   "sky_events": [
-    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 1°32'",
-    "Ay İkizler'de 21°43'",
-    "Merkür Yay'da 26°14'",
-    "Venüs Akrep'te 15°10'",
-    "Mars Başak'ta 8°29'",
-    "Jüpiter Aslan'da 26°50' ℞",
-    "Satürn Koç'ta 8°04'",
-    "Uranüs İkizler'de 2°35' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°06'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-24",
    "focus": "Hane Sınırları",
@@ -237,6 +211,33 @@
     "Uranüs İkizler'de 2°19' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°19'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-01",
+   "focus": "Kariyer Stratejisi",
+   "short": "İş hedeflerini pratik adımlarla birleştirip hız kazanabilirsin.",
+   "text": "Üstlerinle yapacağın görüşmelerde ya da yürüttüğün mesleki projelerde detayları kaçırmadan ilerlemen kolaylaşıyor. Günlük çalışma akışındaki düzenlemeler, uzun vadeli hedeflerine doğrudan hizmet edebilir. Fikirlerini net bir plan dahilinde sunmak hem ikna kabiliyetini artıracak hem de zaman kazandıracaktır. Küçük görevleri ertelemeden sıraya koy.",
+   "motivation": "Detaydaki ustalık zirveyi belirler.",
+   "basis": "Merkür ile Mars arasındaki üçgen açı 10. ve 6. evlerini birleştiriyor.",
+   "sky_events": [
+    "Ay bugün Akrep'e geçiyor.",
+    "Merkür ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 10°42'",
+    "Ay Terazi'de 29°20'",
+    "Merkür Oğlak'ta 10°30'",
+    "Venüs Akrep'te 23°51'",
+    "Mars Başak'ta 9°54'",
+    "Jüpiter Aslan'da 26°25' ℞",
+    "Satürn Koç'ta 8°20'",
+    "Uranüs İkizler'de 2°17' ℞",
+    "Neptün Koç'ta 1°43'",
+    "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
   }

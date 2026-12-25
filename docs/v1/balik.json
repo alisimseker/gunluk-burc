@@ -1,34 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-24T19:27:22+03:00",
+ "updated": "2026-12-25T04:23:55+03:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "focus": "Mesleki Fırsatlar",
-   "short": "İş ortamında sergileyeceğin yapıcı tavır yeni kapıları aralar.",
-   "text": "Mesleki hedeflerin doğrultusunda üstlerinle ya da çalışma arkadaşlarınla kuracağın temaslar oldukça verimli geçebilir. Rutinlerini organize etmek ve işleri kolaylaştıran yöntemler bulmak elini güçlendirecektir. Ancak arkadaş ortamlarında maddi konularla ilgili belirsiz durumlara karşı uyanık olmalı, hesapsız sözler vermemelisin. Evine döndüğünde huzurlu bir ortam yaratarak günün zihinsel yükünü hafiflet.",
-   "motivation": "Özenli çaba takdir toplar.",
-   "basis": "10. evindeki Merkür ile 6. evindeki Jüpiter arasındaki üçgen açı.",
-   "sky_events": [
-    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 1°32'",
-    "Ay İkizler'de 21°43'",
-    "Merkür Yay'da 26°14'",
-    "Venüs Akrep'te 15°10'",
-    "Mars Başak'ta 8°29'",
-    "Jüpiter Aslan'da 26°50' ℞",
-    "Satürn Koç'ta 8°04'",
-    "Uranüs İkizler'de 2°35' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°06'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-24",
    "focus": "Yaratıcı Coşku",
@@ -237,6 +211,33 @@
     "Uranüs İkizler'de 2°19' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°19'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-01",
+   "focus": "İş Birliği",
+   "short": "Ortaklıklarda geleceğe dönük planları netleştirmek kolaylaşıyor.",
+   "text": "Sosyal ideallerini veya ekip projelerini ortak çalıştığın kişiyle uyum içinde ele alabilirsin. Karşılıklı olarak kimin hangi görevi üstleneceğini netleştirmek, işlerin pürüzsüz akmasını sağlar. Birlikte bir amaç için adım atarken açık sözlülükten taviz verme; açık diyalog iş birliğini daha sağlam temellere oturtacaktır.",
+   "motivation": "Uyumlu akıl engeli aşar.",
+   "basis": "11. evindeki Merkür ile 7. evindeki Mars arasındaki üçgen açı kesinleşiyor.",
+   "sky_events": [
+    "Ay bugün Akrep'e geçiyor.",
+    "Merkür ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 10°42'",
+    "Ay Terazi'de 29°20'",
+    "Merkür Oğlak'ta 10°30'",
+    "Venüs Akrep'te 23°51'",
+    "Mars Başak'ta 9°54'",
+    "Jüpiter Aslan'da 26°25' ℞",
+    "Satürn Koç'ta 8°20'",
+    "Uranüs İkizler'de 2°17' ℞",
+    "Neptün Koç'ta 1°43'",
+    "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
   }

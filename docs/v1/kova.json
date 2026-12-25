@@ -1,34 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-24T19:27:22+03:00",
+ "updated": "2026-12-25T04:23:55+03:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "focus": "Çevreyle Güç Birliği",
-   "short": "Ortak idealleri paylaştığın insanlarla samimi bağlar kurabilirsin.",
-   "text": "Arkadaş grupların veya dahil olduğun topluluklar içinde yapıcı konuşmalar gerçekleştirmek için harika bir akış var. İkili ilişkilerinde karşılıklı güveni tazeleyen sohbetler geleceğe dönük planlarını güçlendirebilir. Fakat arka planda dönen dedikodulara ya da belirsiz söylentilere prim vermemelisin. Sezgilerini pratik mantığınla dengelediğinde zihinsel netliğini çok daha kolay korursun.",
-   "motivation": "Birlikte konuşulan söz yol açar.",
-   "basis": "11. evindeki Merkür ile 7. evindeki Jüpiter arasındaki üçgen açı.",
-   "sky_events": [
-    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 1°32'",
-    "Ay İkizler'de 21°43'",
-    "Merkür Yay'da 26°14'",
-    "Venüs Akrep'te 15°10'",
-    "Mars Başak'ta 8°29'",
-    "Jüpiter Aslan'da 26°50' ℞",
-    "Satürn Koç'ta 8°04'",
-    "Uranüs İkizler'de 2°35' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°06'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-24",
    "focus": "Çalışma Düzeni",
@@ -237,6 +211,33 @@
     "Uranüs İkizler'de 2°19' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°19'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-01",
+   "focus": "İçsel Muhasebe",
+   "short": "Gözden kaçan ayrıntıları perde arkasından yönetip çözebilirsin.",
+   "text": "Kendi başına kalarak çözmek istediğin mali veya duygusal bir meseleyi bugün netleştirebilirsin. Stratejik kararlar almak ve başkalarının fark etmediği detayları yakalamak adına zihnin oldukça keskin. Sessizce ilerleyip planlarını kimseye açmadan önce sağlam bir zemin hazırlamak, seni olası risklerden koruyacaktır.",
+   "motivation": "Gizli sabır başarı örer.",
+   "basis": "12. evindeki Merkür ile 8. evindeki Mars arasındaki üçgen açı devrede.",
+   "sky_events": [
+    "Ay bugün Akrep'e geçiyor.",
+    "Merkür ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 10°42'",
+    "Ay Terazi'de 29°20'",
+    "Merkür Oğlak'ta 10°30'",
+    "Venüs Akrep'te 23°51'",
+    "Mars Başak'ta 9°54'",
+    "Jüpiter Aslan'da 26°25' ℞",
+    "Satürn Koç'ta 8°20'",
+    "Uranüs İkizler'de 2°17' ℞",
+    "Neptün Koç'ta 1°43'",
+    "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
   }

@@ -1,34 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-24T19:27:22+03:00",
+ "updated": "2026-12-25T04:23:55+03:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "focus": "Neşeli İlham",
-   "short": "İçindeki yaratıcı coşkuyu paylaşırken günlük rutinlerini ihmal etme.",
-   "text": "Kendini ortaya koyma isteğin ve yaşama duyduğun şevk bugün belirgin şekilde öne çıkıyor. Sanatsal bir hobiye ya da seni mutlu eden bir projeye zaman ayırmak zihnini hafifletecektir. Yine de günlük angaryaların yarattığı dağınıklık konsantrasyonunu bozmasın; görevlerini ertelemeden halletmeye çalış. Sosyal çevrenden alacağın yapıcı geri bildirimler ufkunu tazeleyebilir.",
-   "motivation": "İçindeki şevk emekle taçlansın.",
-   "basis": "5. evindeki Merkür ile burcundaki Jüpiter arasındaki üçgen açı.",
-   "sky_events": [
-    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 1°32'",
-    "Ay İkizler'de 21°43'",
-    "Merkür Yay'da 26°14'",
-    "Venüs Akrep'te 15°10'",
-    "Mars Başak'ta 8°29'",
-    "Jüpiter Aslan'da 26°50' ℞",
-    "Satürn Koç'ta 8°04'",
-    "Uranüs İkizler'de 2°35' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°06'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-24",
    "focus": "Zihinsel Arınma",
@@ -237,6 +211,33 @@
     "Uranüs İkizler'de 2°19' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°19'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-01",
+   "focus": "Emek ve Değer",
+   "short": "Çalışma düzenine getirdiğin titizlik bütçeni doğrudan koruyor.",
+   "text": "Günlük işlerini toparlarken sergilediğin analitik yaklaşım, mali konularda da doğru kararlar almanı sağlıyor. Neye ne kadar emek verdiğini ve bunun karşılığını nasıl aldığını nesnel biçimde değerlendirebilirsin. Masraflarını kısmak yerine mevcut kaynaklarını daha akılcı yönetmeyi seç; bugün atacağın düzenleyici adımlar kazandırır.",
+   "motivation": "Hünerli hesap bereketi korur.",
+   "basis": "6. evindeki Merkür ile 2. evindeki Mars arasındaki üçgen açı etkinleşiyor.",
+   "sky_events": [
+    "Ay bugün Akrep'e geçiyor.",
+    "Merkür ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 10°42'",
+    "Ay Terazi'de 29°20'",
+    "Merkür Oğlak'ta 10°30'",
+    "Venüs Akrep'te 23°51'",
+    "Mars Başak'ta 9°54'",
+    "Jüpiter Aslan'da 26°25' ℞",
+    "Satürn Koç'ta 8°20'",
+    "Uranüs İkizler'de 2°17' ℞",
+    "Neptün Koç'ta 1°43'",
+    "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
   }

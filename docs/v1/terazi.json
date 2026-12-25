@@ -1,34 +1,8 @@
 {
  "sign": "terazi",
  "name": "Terazi",
- "updated": "2026-12-24T19:27:22+03:00",
+ "updated": "2026-12-25T04:23:55+03:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "focus": "Zihinsel Paylaşım",
-   "short": "Arkadaşlarınla kurduğun samimi temaslar zihnindeki projeleri canlandırır.",
-   "text": "Yakın çevrenle geliştireceğin sohbetler bugün sana taptaze hevesler aşılayabilir. Bir ekip çalışmasında ya da grup mesajlaşmasında arabulucu ve birleştirici rolünle dikkat çekebilirsin. Ancak aile ortamında ya da evle ilgili konularda bazı belirsizlikler kafanı karıştırabilir; hemen tepki vermek yerine akışı izle. Gün içinde yapacağın kısa bir yürüyüş zihnini hızla toparlayacaktır.",
-   "motivation": "Taze niyetler taze kapılar açar.",
-   "basis": "3. evindeki Merkür ile 11. evindeki Jüpiter arasındaki üçgen açı.",
-   "sky_events": [
-    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 1°32'",
-    "Ay İkizler'de 21°43'",
-    "Merkür Yay'da 26°14'",
-    "Venüs Akrep'te 15°10'",
-    "Mars Başak'ta 8°29'",
-    "Jüpiter Aslan'da 26°50' ℞",
-    "Satürn Koç'ta 8°04'",
-    "Uranüs İkizler'de 2°35' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°06'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-24",
    "focus": "Kariyer Dengesi",
@@ -237,6 +211,33 @@
     "Uranüs İkizler'de 2°19' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°19'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-01",
+   "focus": "Kaynak Yönetimi",
+   "short": "Günün ikinci yarısında harcamalarına ve kazancına odaklanabilirsin.",
+   "text": "Öğleden sonra duygusal olarak daha kararlı ve sahiplenici bir ruh haline bürünebilirsin. Maddi güvenliğini sağlamlaştırmak adına elindeki imkanları gözden geçirmen gerekebilir. İç dünyanda biriktirdiğin endişeleri bir kenara bırakıp kendi konforunu ve bütçeni sağlama alacak pratik adımlara yönelmen gününü rahatlatacaktır.",
+   "motivation": "Sahip çıkmak güven verir.",
+   "basis": "Ay gün içinde burcundan çıkıp 2. evine, Akrep'e geçiyor.",
+   "sky_events": [
+    "Ay bugün Akrep'e geçiyor.",
+    "Merkür ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 10°42'",
+    "Ay Terazi'de 29°20'",
+    "Merkür Oğlak'ta 10°30'",
+    "Venüs Akrep'te 23°51'",
+    "Mars Başak'ta 9°54'",
+    "Jüpiter Aslan'da 26°25' ℞",
+    "Satürn Koç'ta 8°20'",
+    "Uranüs İkizler'de 2°17' ℞",
+    "Neptün Koç'ta 1°43'",
+    "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
   }

@@ -1,34 +1,8 @@
 {
  "sign": "yengec",
  "name": "Yengeç",
- "updated": "2026-12-24T19:27:22+03:00",
+ "updated": "2026-12-25T04:23:55+03:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "focus": "Pratik Çözümler",
-   "short": "Günlük işleri toparlarken zihnini gereksiz kuruntulardan arındır.",
-   "text": "Çalışma ortamındaki pürüzleri çözmek için zihnin oldukça pratik ve çözüm odaklı işliyor. Kazançlarını destekleyecek küçük ama etkili yöntemler geliştirebilirsin. Ancak ortaklıklarda ya da ikili görüşmelerde her duyduğuna hemen inanmaman, sınırlarını koruman önemli. Gün sonunda kendine sakin bir mola verip zihnini dinlendirmek günün yorgunluğunu silip atar.",
-   "motivation": "Zihnini sadeleştir, verimini koru.",
-   "basis": "6. evindeki Merkür ile 2. evindeki Jüpiter arasındaki üçgen açı.",
-   "sky_events": [
-    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 1°32'",
-    "Ay İkizler'de 21°43'",
-    "Merkür Yay'da 26°14'",
-    "Venüs Akrep'te 15°10'",
-    "Mars Başak'ta 8°29'",
-    "Jüpiter Aslan'da 26°50' ℞",
-    "Satürn Koç'ta 8°04'",
-    "Uranüs İkizler'de 2°35' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°06'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-24",
    "focus": "Bireysel Farkındalık",
@@ -237,6 +211,33 @@
     "Uranüs İkizler'de 2°19' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°19'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-01",
+   "focus": "Açık Diyalog",
+   "short": "İkili görüşmelerde sözlerinle net çözümler üretebilirsin.",
+   "text": "Birlikte hareket ettiğin insanlarla fikir alışverişi yaparken anlaşılır olmak işlerini hızlandıracak. Karşılıklı beklentileri somut detaylar üzerinden konuşmak aradaki belirsizlikleri ortadan kaldırır. Yakın çevrenden alacağın pratik bir öneri, önemli bir anlaşmayı veya ortak bir kararı kolayca sonuca bağlamana yardım edebilir.",
+   "motivation": "Net ifade pürüzü siler.",
+   "basis": "7. evindeki Merkür ile 3. evindeki Mars arasındaki üçgen açı devrede.",
+   "sky_events": [
+    "Ay bugün Akrep'e geçiyor.",
+    "Merkür ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 10°42'",
+    "Ay Terazi'de 29°20'",
+    "Merkür Oğlak'ta 10°30'",
+    "Venüs Akrep'te 23°51'",
+    "Mars Başak'ta 9°54'",
+    "Jüpiter Aslan'da 26°25' ℞",
+    "Satürn Koç'ta 8°20'",
+    "Uranüs İkizler'de 2°17' ℞",
+    "Neptün Koç'ta 1°43'",
+    "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
   }

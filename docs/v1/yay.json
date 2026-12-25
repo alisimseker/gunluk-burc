@@ -1,34 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-24T19:27:22+03:00",
+ "updated": "2026-12-25T04:23:55+03:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "focus": "Cesur İfade",
-   "short": "Sözlerindeki samimiyet ufkunu açacak yeni kapıları aralar.",
-   "text": "Zihninin son derece canlı ve öğrenmeye hevesli olduğu bir gündesin. Fikirlerini dile getirirken yaydığın pozitif hava, çevrendekileri de peşinden sürükleyebilir. Yine de maddi harcamalar veya spekülatif girişimler konusunda temkini elden bırakmamalısın; gerçekçi sınırları gözet. İkili ilişkilerinde dinlemeyi de konuşmak kadar önceliklendirirsen çok daha dengeli sonuçlar elde edersin.",
-   "motivation": "Geniş yürek doğruyu fısıldar.",
-   "basis": "Burcundaki Merkür ile 9. evindeki Jüpiter arasındaki üçgen açı.",
-   "sky_events": [
-    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 1°32'",
-    "Ay İkizler'de 21°43'",
-    "Merkür Yay'da 26°14'",
-    "Venüs Akrep'te 15°10'",
-    "Mars Başak'ta 8°29'",
-    "Jüpiter Aslan'da 26°50' ℞",
-    "Satürn Koç'ta 8°04'",
-    "Uranüs İkizler'de 2°35' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°06'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-24",
    "focus": "Ortak Kaynaklar",
@@ -237,6 +211,33 @@
     "Uranüs İkizler'de 2°19' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°19'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-01",
+   "focus": "Mesleki Kazanç",
+   "short": "Mesleki çabanın maddi karşılığını planlamak için verimli bir gün.",
+   "text": "İş ortamında ortaya koyduğun pratik beceriler, mali hedeflerini yeniden şekillendirmene yardımcı oluyor. Ne yöne gitmek istediğini belirlerken gerçekçi verilere dayanmak sana güç katacaktır. Somut adımlar atmaktan çekinme; mesleki sorumluluklarını yerine getirirken kendi gelirini büyütecek fırsatları dikkatle takip et.",
+   "motivation": "Emek kazanca rehberdir.",
+   "basis": "2. evindeki Merkür ile 10. evindeki Mars arasındaki üçgen açı etkin.",
+   "sky_events": [
+    "Ay bugün Akrep'e geçiyor.",
+    "Merkür ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 10°42'",
+    "Ay Terazi'de 29°20'",
+    "Merkür Oğlak'ta 10°30'",
+    "Venüs Akrep'te 23°51'",
+    "Mars Başak'ta 9°54'",
+    "Jüpiter Aslan'da 26°25' ℞",
+    "Satürn Koç'ta 8°20'",
+    "Uranüs İkizler'de 2°17' ℞",
+    "Neptün Koç'ta 1°43'",
+    "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
   }

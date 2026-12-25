@@ -1,34 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-24T19:27:22+03:00",
+ "updated": "2026-12-25T04:23:55+03:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "focus": "Aile İçi Anlaşmalar",
-   "short": "Ortak bütçelerde iyimserliği elden bırakmadan detayları net konuş.",
-   "text": "Hane içindeki ortak bütçe ya da borç-alacak konularında çözümsüz gibi duran meseleleri tatlıya bağlayabileceğin bir akış var. Konuşurken iyi niyetli yaklaşımlar kapıları aralar, ancak geleceğe dair varsayımlarla hareket etmek yanıltıcı olabilir. Elindeki somut verilere sadık kalarak harcamalarını planla. Akşam saatlerinde gereksiz masrafları gözden geçirmek sana ferahlık sağlayacaktır.",
-   "motivation": "Açık söz gerçek güven yaratır.",
-   "basis": "8. evindeki Merkür ile 4. evindeki Jüpiter arasındaki üçgen açı.",
-   "sky_events": [
-    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 1°32'",
-    "Ay İkizler'de 21°43'",
-    "Merkür Yay'da 26°14'",
-    "Venüs Akrep'te 15°10'",
-    "Mars Başak'ta 8°29'",
-    "Jüpiter Aslan'da 26°50' ℞",
-    "Satürn Koç'ta 8°04'",
-    "Uranüs İkizler'de 2°35' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°06'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-24",
    "focus": "Yapıcı İfadeler",
@@ -237,6 +211,33 @@
     "Uranüs İkizler'de 2°19' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°19'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-01",
+   "focus": "Ufuk Açıcı Fikirler",
+   "short": "Zihnindeki tasarıları becerinle birleştirip somuta dökebilirsin.",
+   "text": "Merkür ile Mars arasındaki üçgen açı, zihnini canlandırarak teoride kalan tasarılarını uygulamaya dökmeni kolaylaştırıyor. Merak duyduğun bir konuyu etraflıca araştırmak ya da sanatsal uğraşlarına odaklanmak sana fazlasıyla iyi gelebilir. Günün ilerleyen saatlerinde Ay Akrep burcuna adım atarken, çevrendekilerle yapacağın diyaloglar ufkunu tazeleyecektir. Aklındaki planları bir kağıda döküp netleştirmeyi dene.",
+   "motivation": "Kavrayış emekle somutlaşır.",
+   "basis": "Merkür ile Mars arasındaki üçgen açı.",
+   "sky_events": [
+    "Ay bugün Akrep'e geçiyor.",
+    "Merkür ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 10°42'",
+    "Ay Terazi'de 29°20'",
+    "Merkür Oğlak'ta 10°30'",
+    "Venüs Akrep'te 23°51'",
+    "Mars Başak'ta 9°54'",
+    "Jüpiter Aslan'da 26°25' ℞",
+    "Satürn Koç'ta 8°20'",
+    "Uranüs İkizler'de 2°17' ℞",
+    "Neptün Koç'ta 1°43'",
+    "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
   }

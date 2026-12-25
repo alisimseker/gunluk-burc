@@ -1,34 +1,8 @@
 {
  "sign": "akrep",
  "name": "Akrep",
- "updated": "2026-12-24T19:27:22+03:00",
+ "updated": "2026-12-25T04:23:55+03:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "focus": "Kazanç Stratejisi",
-   "short": "Emeklerinin karşılığını talep ederken sağlam verilerle ilerle.",
-   "text": "Bütçeni ilgilendiren konularda mesleki üstlerinle ya da müşterilerinle yapıcı görüşmeler gerçekleştirebilirsin. Kendine olan inancın, iş anlaşmalarında elini kuvvetlendiriyor; fakat iletişimde netliği koruman ve varsayımlara güvenmemen şart. Günlük temponun getirdiği dalgınlıkları önlemek için yapacaklarını listeleyerek hareket et. Akşamı kendi sessizliğinde planlarına odaklanarak değerlendir.",
-   "motivation": "Sağlam duruş değerini görünür kılar.",
-   "basis": "2. evindeki Merkür ile 10. evindeki Jüpiter arasındaki üçgen açı.",
-   "sky_events": [
-    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 1°32'",
-    "Ay İkizler'de 21°43'",
-    "Merkür Yay'da 26°14'",
-    "Venüs Akrep'te 15°10'",
-    "Mars Başak'ta 8°29'",
-    "Jüpiter Aslan'da 26°50' ℞",
-    "Satürn Koç'ta 8°04'",
-    "Uranüs İkizler'de 2°35' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°06'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-24",
    "focus": "Vizyon Genişletme",
@@ -237,6 +211,33 @@
     "Uranüs İkizler'de 2°19' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°19'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-01",
+   "focus": "Grup İletişimi",
+   "short": "Arkadaş çevrenle yürüttüğün işlerde net konuşmalar sonuç getirecek.",
+   "text": "Sosyal çevrende organize edilmesi gereken bir konu varsa ipleri eline alabilirsin. Düşüncelerini mantıklı ve ayakları yere basan argümanlarla dile getirmen herkesin desteğini almanı sağlar. Birlikte çalıştığın insanlarla görevleri net şekilde paylaştır; sözlerini kısa ve öz tutarak karmaşanın önüne geç.",
+   "motivation": "Birlikte hedefe odaklan.",
+   "basis": "3. evindeki Merkür ile 11. evindeki Mars arasındaki üçgen açı kesinleşiyor.",
+   "sky_events": [
+    "Ay bugün Akrep'e geçiyor.",
+    "Merkür ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 10°42'",
+    "Ay Terazi'de 29°20'",
+    "Merkür Oğlak'ta 10°30'",
+    "Venüs Akrep'te 23°51'",
+    "Mars Başak'ta 9°54'",
+    "Jüpiter Aslan'da 26°25' ℞",
+    "Satürn Koç'ta 8°20'",
+    "Uranüs İkizler'de 2°17' ℞",
+    "Neptün Koç'ta 1°43'",
+    "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
   }

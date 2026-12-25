@@ -1,34 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-24T19:27:22+03:00",
+ "updated": "2026-12-25T04:23:55+03:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "focus": "Zihinsel Arınma",
-   "short": "Beklentilerini sadeleştirip gerçeklere odaklanmak içini ferahlatır.",
-   "text": "Kendine dair koyduğun hedeflerde ya da aile içindeki beklentilerde bir sis perdesi hissedebilirsin. Hayal kırıklığına uğramamak adına olayları olduğu gibi kabullenmek ve büyük adımları ertelemek en sağlıklısı. Perde arkasında yürüttüğün hazırlıklar veya finansal düzenlemeler ise zihnini oldukça rahatlatacak bir seyirde ilerliyor. Günlük işlerini sırayla bitirip akşamı sakin bir köşede dinlenmeye ayır.",
-   "motivation": "Sadeleşen bakış gerçeği berraklaştırır.",
-   "basis": "1. evindeki Güneş ile 4. evindeki Neptün arasındaki kare açı.",
-   "sky_events": [
-    "Güneş ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Merkür ile Jüpiter arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 1°32'",
-    "Ay İkizler'de 21°43'",
-    "Merkür Yay'da 26°14'",
-    "Venüs Akrep'te 15°10'",
-    "Mars Başak'ta 8°29'",
-    "Jüpiter Aslan'da 26°50' ℞",
-    "Satürn Koç'ta 8°04'",
-    "Uranüs İkizler'de 2°35' ℞",
-    "Neptün Koç'ta 1°38'",
-    "Plüton Kova'da 4°06'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-24",
    "focus": "İkili İlişkiler",
@@ -237,6 +211,33 @@
     "Uranüs İkizler'de 2°19' ℞",
     "Neptün Koç'ta 1°42'",
     "Plüton Kova'da 4°19'"
+   ],
+   "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-01",
+   "focus": "Görüş Netliği",
+   "short": "Fikirlerini açıkça savunurken yeni yollar keşfedebilirsin.",
+   "text": "Kendini ifade ederken kullandığın dil son derece ikna edici ve yapıcı bir tonda ilerliyor. Uzun vadeli hedeflerine yönelik araştırmalar yapmak veya uzaklarla olan bağlantılarını yönetmek için harika bir akıl açıklığına sahipsin. İnandığın prensipleri uygulamaya dökerek çevrene de doğru bir çalışma disiplini örneği sunabilirsin.",
+   "motivation": "İlkeli duruş yolu açar.",
+   "basis": "Burcundaki Merkür ile 9. evindeki Mars arasındaki üçgen açı tam açıda.",
+   "sky_events": [
+    "Ay bugün Akrep'e geçiyor.",
+    "Merkür ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Plüton arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 10°42'",
+    "Ay Terazi'de 29°20'",
+    "Merkür Oğlak'ta 10°30'",
+    "Venüs Akrep'te 23°51'",
+    "Mars Başak'ta 9°54'",
+    "Jüpiter Aslan'da 26°25' ℞",
+    "Satürn Koç'ta 8°20'",
+    "Uranüs İkizler'de 2°17' ℞",
+    "Neptün Koç'ta 1°43'",
+    "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
   }
