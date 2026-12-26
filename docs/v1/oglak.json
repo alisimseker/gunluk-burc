@@ -1,36 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-25T19:32:14+03:00",
+ "updated": "2026-12-26T04:16:59+03:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "focus": "İkili İlişkiler",
-   "short": "Karşılıklı beklentileri netleştirirken evdeki sorumlulukları da gözet.",
-   "text": "Karşıt burcunda parlayan Dolunay, evlilik ve ortaklık bağlarında önemli bir dönüm noktasına işaret ediyor. Ailevi yükümlülükler veya geçmişten gelen sorumluluklar ilişkilerinde baskı yaratabilir; ancak olaylara geniş bir perspektiften bakmak çözüm getirecektir. Savunmaya geçmek yerine karşındakinin duygusal ihtiyaçlarına kulak ver. Uzlaşmacı ve gerçekçi bir tutum pürüzleri giderir.",
-   "motivation": "Anlayışla örülen bağ sağlamlaşır.",
-   "basis": "Yedinci evindeki Dolunay, dördüncü evdeki Satürn ile kare açı oluşturuyor.",
-   "sky_events": [
-    "Bugün Dolunay (Yengeç burcunda) gerçekleşiyor.",
-    "Ay bugün Yengeç'e geçiyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 2°33'",
-    "Ay Yengeç'te 7°02'",
-    "Merkür Yay'da 27°48'",
-    "Venüs Akrep'te 16°06'",
-    "Mars Başak'ta 8°41'",
-    "Jüpiter Aslan'da 26°48' ℞",
-    "Satürn Koç'ta 8°05'",
-    "Uranüs İkizler'de 2°33' ℞",
-    "Neptün Koç'ta 1°39'",
-    "Plüton Kova'da 4°07'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-25",
    "focus": "Kişisel Kararlar",
@@ -240,6 +212,32 @@
     "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-02",
+   "focus": "Sosyal Paylaşım",
+   "short": "Dost meclislerinde fikirlerini netlikle paylaşacağın bir gün.",
+   "text": "Çevrendeki insanlarla ortak idealler etrafında toplanmak ve deneyimlerini aktarmak sana moral verecektir. Yurt dışı, eğitim veya dünya görüşünü ilgilendiren konularda aldığın kararları arkadaşlarınla istişare edebilirsin. Kendini ifade ederken sergilediğin olgun ve net tutum saygı uyandırıyor. Gerçekçi hedefler peşinde koşan insanlarla temas kurmak ufkunu aydınlatacaktır.",
+   "motivation": "Bilinçli duruş saygınlığı besler.",
+   "basis": "On birinci evindeki Ay, burcundaki Güneş ve dokuzuncu evindeki Mars ile altmışlık açıda.",
+   "sky_events": [
+    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 11°43'",
+    "Ay Akrep'te 11°45'",
+    "Merkür Oğlak'ta 12°06'",
+    "Venüs Akrep'te 24°52'",
+    "Mars Başak'ta 10°01'",
+    "Jüpiter Aslan'da 26°21' ℞",
+    "Satürn Koç'ta 8°22'",
+    "Uranüs İkizler'de 2°15' ℞",
+    "Neptün Koç'ta 1°44'",
+    "Plüton Kova'da 4°23'"
+   ],
+   "moon_phase": "Küçülen Hilal"
   }
  ]
 }

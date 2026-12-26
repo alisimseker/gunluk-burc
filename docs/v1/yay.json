@@ -1,36 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-25T19:32:14+03:00",
+ "updated": "2026-12-26T04:16:59+03:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "focus": "Ortak Kaynaklar",
-   "short": "Finansal paylaşımları ve bütçe dengeni profesyonel bir dikkatle ele al.",
-   "text": "Mali yükümlülükler ve paylaşımlı kaynaklar bu Dolunay ile önemli bir sonuca ulaşıyor. Riskli harcamalardan ya da spekülatif adımlardan uzak durarak kariyerindeki çalışkanlığına güvenmelisin. İşindeki üretken tavrın maddi kaygılarını hafifletmeye yardımcı olacak. Karşılıklı yükümlülükleri masaya yatırıp dürüst bir değerlendirme yapman yararına olur.",
-   "motivation": "Emeğine güven, dengeni kur.",
-   "basis": "Yengeç Dolunayı 8. evinde gerçekleşirken onuncu evdeki Mars ile altmışlık açı yapıyor.",
-   "sky_events": [
-    "Bugün Dolunay (Yengeç burcunda) gerçekleşiyor.",
-    "Ay bugün Yengeç'e geçiyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 2°33'",
-    "Ay Yengeç'te 7°02'",
-    "Merkür Yay'da 27°48'",
-    "Venüs Akrep'te 16°06'",
-    "Mars Başak'ta 8°41'",
-    "Jüpiter Aslan'da 26°48' ℞",
-    "Satürn Koç'ta 8°05'",
-    "Uranüs İkizler'de 2°33' ℞",
-    "Neptün Koç'ta 1°39'",
-    "Plüton Kova'da 4°07'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-25",
    "focus": "Finansal Planlama",
@@ -240,6 +212,32 @@
     "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-02",
+   "focus": "İçsel Muhakeme",
+   "short": "Kendi kabuğuna çekilip planlarını tartmak sana güç kazandıracak.",
+   "text": "Yoğun çalışma temposunun ortasında biraz durup perde arkasındaki detayları süzmek isteyebilirsin. Mesleki hedeflerine ulaşırken bütçeni ve kaynaklarını koruyacak gizli stratejiler geliştirmek için elverişli bir zemin var. Acele kararlar vermek yerine zihnini dinlendirip olayları dışarıdan gözlemlemeyi dene. Sessizlikte fark ettiğin ayrıntılar ileride en büyük dayanağın olacak.",
+   "motivation": "Sakin gözlem gerçeği gösterir.",
+   "basis": "On ikinci evindeki Ay, ikinci evindeki Merkür ve onuncu evindeki Mars ile altmışlık açıda.",
+   "sky_events": [
+    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 11°43'",
+    "Ay Akrep'te 11°45'",
+    "Merkür Oğlak'ta 12°06'",
+    "Venüs Akrep'te 24°52'",
+    "Mars Başak'ta 10°01'",
+    "Jüpiter Aslan'da 26°21' ℞",
+    "Satürn Koç'ta 8°22'",
+    "Uranüs İkizler'de 2°15' ℞",
+    "Neptün Koç'ta 1°44'",
+    "Plüton Kova'da 4°23'"
+   ],
+   "moon_phase": "Küçülen Hilal"
   }
  ]
 }

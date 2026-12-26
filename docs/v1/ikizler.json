@@ -1,36 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-25T19:32:14+03:00",
+ "updated": "2026-12-26T04:16:59+03:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "focus": "Maddi Muhasebe",
-   "short": "Bütçeni gözden geçirmek ve evdeki gereksinimleri planlamak güven verir.",
-   "text": "Bireysel bütçen ve kişisel birikimlerin bu Dolunay ile birlikte mercek altına alınıyor. Geleceğe dair grup projeleri veya sosyal harcamalar kaygı yaratsa da hane içindeki düzeni sağlama isteğin sana pratik çözümler sunacak. Harcamalarını gözden geçirip gereksiz masrafları elemeyi dene. Somut ihtiyaçlarına odaklandığında belirsizlik hissinin dağıldığını göreceksin.",
-   "motivation": "Güvenceni sağduyulu kararlarla pekiştir.",
-   "basis": "İkinci evindeki Yengeç Dolunayı dördüncü evdeki Mars ile sekstil açı kuruyor.",
-   "sky_events": [
-    "Bugün Dolunay (Yengeç burcunda) gerçekleşiyor.",
-    "Ay bugün Yengeç'e geçiyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 2°33'",
-    "Ay Yengeç'te 7°02'",
-    "Merkür Yay'da 27°48'",
-    "Venüs Akrep'te 16°06'",
-    "Mars Başak'ta 8°41'",
-    "Jüpiter Aslan'da 26°48' ℞",
-    "Satürn Koç'ta 8°05'",
-    "Uranüs İkizler'de 2°33' ℞",
-    "Neptün Koç'ta 1°39'",
-    "Plüton Kova'da 4°07'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-25",
    "focus": "Bütçe Disiplini",
@@ -240,6 +212,32 @@
     "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-02",
+   "focus": "Rutin İşler",
+   "short": "Günlük akışını toparlamak ve evi sadeleştirmek kafanı ferahlatacak.",
+   "text": "Masandaki yarım kalmış evrakları ve hane içi tamirat gibi ertelediğin işleri sıraya koyabilirsin. Ortak harcamalar konusunda aklını kurcalayan pürüzleri çözmek için sakin bir değerlendirme yapman yetecek. Fiziksel sağlığına özen göstermek ve yaşam alanında pratik adımlar atmak enerjini dengeler. Ufak tefek aksaklıkları büyütmeden, adım adım ilerlemeyi seç.",
+   "motivation": "Sıralı gayret zihni ferahlatır.",
+   "basis": "Altıncı evindeki Ay, sekizinci evindeki Güneş ve dördüncü evindeki Mars ile altmışlık açıda.",
+   "sky_events": [
+    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 11°43'",
+    "Ay Akrep'te 11°45'",
+    "Merkür Oğlak'ta 12°06'",
+    "Venüs Akrep'te 24°52'",
+    "Mars Başak'ta 10°01'",
+    "Jüpiter Aslan'da 26°21' ℞",
+    "Satürn Koç'ta 8°22'",
+    "Uranüs İkizler'de 2°15' ℞",
+    "Neptün Koç'ta 1°44'",
+    "Plüton Kova'da 4°23'"
+   ],
+   "moon_phase": "Küçülen Hilal"
   }
  ]
 }

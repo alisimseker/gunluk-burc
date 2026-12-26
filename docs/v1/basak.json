@@ -1,36 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-25T19:32:14+03:00",
+ "updated": "2026-12-26T04:16:59+03:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "focus": "Sosyal Hedefler",
-   "short": "Gelecek ideallerin için harekete geçerken grup ilişkilerini dengede tut.",
-   "text": "Geleceğe dair beklentilerin ve sosyal bağların bu Dolunay ile daha belirgin bir hal alıyor. Ortak paylaşımlar veya mali pürüzler canını sıkmaya meyilli olsa da burcundaki Mars’ın verdiği çalışma azmiyle inisiyatif alabilirsin. Topluluklar içinde sorumluluk alırken kendi sınırlarını da korumayı unutma. Uzun vadeli bir tasarın için bugün ilk somut adımı planla.",
-   "motivation": "İdeallerine dirayetle yönel.",
-   "basis": "Yengeç Dolunayı 11. evinde gerçekleşirken birinci evdeki Mars ile sekstil açı kuruyor.",
-   "sky_events": [
-    "Bugün Dolunay (Yengeç burcunda) gerçekleşiyor.",
-    "Ay bugün Yengeç'e geçiyor.",
-    "Ay ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 2°33'",
-    "Ay Yengeç'te 7°02'",
-    "Merkür Yay'da 27°48'",
-    "Venüs Akrep'te 16°06'",
-    "Mars Başak'ta 8°41'",
-    "Jüpiter Aslan'da 26°48' ℞",
-    "Satürn Koç'ta 8°05'",
-    "Uranüs İkizler'de 2°33' ℞",
-    "Neptün Koç'ta 1°39'",
-    "Plüton Kova'da 4°07'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-25",
    "focus": "Yaratıcı Disiplin",
@@ -240,6 +212,32 @@
     "Plüton Kova'da 4°21'"
    ],
    "moon_phase": "Son Dördün"
+  },
+  {
+   "date": "2027-01-02",
+   "focus": "Zihinsel Netlik",
+   "short": "Fikirlerini somut ve etkili biçimde aktarabileceğin bir gündesin.",
+   "text": "Aklından geçen projeleri veya çalışma notlarını düzenlemek adına belirgin bir kararlılık hissedebilirsin. Yakın çevrenle yapacağın yazışmalarda ayrıntıları hızla fark edip pratik çözümler üretebileceksin. Keyif aldığın konulara zaman ayırırken kendini açıkça ortaya koymaktan geri durma. Sözlerin ve eylemlerin arasındaki tutarlılık çevrende derin bir saygı uyandırır.",
+   "motivation": "Tereddütsüz adım yolu berraklaştırır.",
+   "basis": "Üçüncü evindeki Ay, burcundaki Mars ve beşinci evindeki Güneş ile altmışlık açıda.",
+   "sky_events": [
+    "Güneş ile Ay arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Merkür arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Mars arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 11°43'",
+    "Ay Akrep'te 11°45'",
+    "Merkür Oğlak'ta 12°06'",
+    "Venüs Akrep'te 24°52'",
+    "Mars Başak'ta 10°01'",
+    "Jüpiter Aslan'da 26°21' ℞",
+    "Satürn Koç'ta 8°22'",
+    "Uranüs İkizler'de 2°15' ℞",
+    "Neptün Koç'ta 1°44'",
+    "Plüton Kova'da 4°23'"
+   ],
+   "moon_phase": "Küçülen Hilal"
   }
  ]
 }
