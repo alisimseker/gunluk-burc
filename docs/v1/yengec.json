@@ -1,33 +1,8 @@
 {
  "sign": "yengec",
  "name": "Yengeç",
- "updated": "2026-12-26T18:40:15+03:00",
+ "updated": "2026-12-27T03:54:48+03:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "focus": "İlişkilerde Netlik",
-   "short": "Karşındaki insanlarla kurduğun dürüst bağlar yeni bir denge getiriyor.",
-   "text": "Bugün burcundaki Ay ile Venüs arasındaki üçgen açı, yaratıcı yönlerini ve hayattan aldığın keyfi görünür kılıyor. Karşıt alanına geçen Merkür ise ikili temaslarında daha ölçülü ve ciddi diyaloglar kurmanı talep ediyor. Duygusal derinliğini korurken karşındakinin sınırlarına da saygı duymak bağlarını güçlendirecektir. İş ortaklıklarında veya birlikteliklerinde açık kurallar belirlemek sana iyi gelebilir.",
-   "motivation": "Şefkatli dürüstlük güven tazeler.",
-   "basis": "Merkür 7. evine geçiyor ve burcundaki Ay Venüs ile üçgen açı yapıyor.",
-   "sky_events": [
-    "Merkür bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 3°34'",
-    "Ay Yengeç'te 22°18'",
-    "Merkür Yay'da 29°23'",
-    "Venüs Akrep'te 17°02'",
-    "Mars Başak'ta 8°52'",
-    "Jüpiter Aslan'da 26°46' ℞",
-    "Satürn Koç'ta 8°07'",
-    "Uranüs İkizler'de 2°30' ℞",
-    "Neptün Koç'ta 1°39'",
-    "Plüton Kova'da 4°09'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-26",
    "focus": "Kişisel Güvence",
@@ -236,6 +211,32 @@
     "Uranüs İkizler'de 2°15' ℞",
     "Neptün Koç'ta 1°44'",
     "Plüton Kova'da 4°23'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-03",
+   "focus": "Yaratıcı İfade",
+   "short": "Keyif aldığın alanlarda aşırıya kaçmamaya özen göster.",
+   "text": "Gün boyunca yaratıcılığını ve kişisel zevklerini ön plana çıkaran enerjiler var. Akşam saatlerinde Ay'ın çalışma alanına geçmesiyle birlikte günlük işlere ve sağlığına yönelmen gerekebilir. Gökyüzündeki sert açılar, keyfi harcamalar veya eğlence arayışında ölçüyü kaçırma ihtimaline işaret ediyor. Önceliklerini mantık süzgecinden geçirerek belirle.",
+   "motivation": "Keyifte ölçüyü elden bırakma.",
+   "basis": "Ay 5. evden 6. evine geçerken Jüpiter ile sert açı oluşturuyor.",
+   "sky_events": [
+    "Ay bugün Yay'a geçiyor.",
+    "Venüs ile Jüpiter arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 12°44'",
+    "Ay Akrep'te 23°58'",
+    "Merkür Oğlak'ta 13°43'",
+    "Venüs Akrep'te 25°53'",
+    "Mars Başak'ta 10°06'",
+    "Jüpiter Aslan'da 26°17' ℞",
+    "Satürn Koç'ta 8°25'",
+    "Uranüs İkizler'de 2°13' ℞",
+    "Neptün Koç'ta 1°44'",
+    "Plüton Kova'da 4°25'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

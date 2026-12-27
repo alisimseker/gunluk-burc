@@ -1,33 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-26T18:40:15+03:00",
+ "updated": "2026-12-27T03:54:48+03:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "focus": "Uzak Planlar",
-   "short": "İlişkindeki samimi uyum, geleceğe dönük fikirlerini somutlaştırıyor.",
-   "text": "Ay ile Venüs arasındaki ahenkli açı, özel bağlarında derin bir anlayış ve zarafet yakalamanı sağlıyor. Düşüncelerini uzak hedeflerine ve eğitim planlarına yöneltirken daha disiplinli bir bakış açısı geliştirebilirsin. Partnerinle yapacağın samimi bir sohbet, kafandaki soru işaretlerini giderebilir. Yeni bir seyahat veya öğrenme süreci planlıyorsan takvimini bugünden netleştirmeyi dene.",
-   "motivation": "İncelikle paylaşılan fikir çoğalır.",
-   "basis": "Ay 3. evinde ve 7. evindeki Venüs ile tam üçgen açı kuruyor.",
-   "sky_events": [
-    "Merkür bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 3°34'",
-    "Ay Yengeç'te 22°18'",
-    "Merkür Yay'da 29°23'",
-    "Venüs Akrep'te 17°02'",
-    "Mars Başak'ta 8°52'",
-    "Jüpiter Aslan'da 26°46' ℞",
-    "Satürn Koç'ta 8°07'",
-    "Uranüs İkizler'de 2°30' ℞",
-    "Neptün Koç'ta 1°39'",
-    "Plüton Kova'da 4°09'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-26",
    "focus": "Yuva Dinginliği",
@@ -236,6 +211,32 @@
     "Uranüs İkizler'de 2°15' ℞",
     "Neptün Koç'ta 1°44'",
     "Plüton Kova'da 4°23'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-03",
+   "focus": "İkili Anlayış",
+   "short": "İlişkilerde esnek olmak ve beklentileri dengelemek gerekebilir.",
+   "text": "Karşılıklı ilişkilerde ve ortaklık alanında hareketli saatler yaşanabilir. Venüs ve Jüpiter'in sert etkileşimi, yakın ilişkilerde beklentilerin abartılmasına zemin hazırlayabilir. Ay'ın Yay burcuna geçişiyle odağın ortak finansal konulara veya paylaşımlara kayacak. İletişimde fevri tavırlardan uzak durarak olayları sükûnetle ele almalısın.",
+   "motivation": "Sakin tavır bağı korur.",
+   "basis": "Ay 7. evden 8. ev geçişinde Jüpiter ile kare açı yapıyor.",
+   "sky_events": [
+    "Ay bugün Yay'a geçiyor.",
+    "Venüs ile Jüpiter arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 12°44'",
+    "Ay Akrep'te 23°58'",
+    "Merkür Oğlak'ta 13°43'",
+    "Venüs Akrep'te 25°53'",
+    "Mars Başak'ta 10°06'",
+    "Jüpiter Aslan'da 26°17' ℞",
+    "Satürn Koç'ta 8°25'",
+    "Uranüs İkizler'de 2°13' ℞",
+    "Neptün Koç'ta 1°44'",
+    "Plüton Kova'da 4°25'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

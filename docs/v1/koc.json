@@ -1,33 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-26T18:40:15+03:00",
+ "updated": "2026-12-27T03:54:48+03:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "focus": "Kariyer Konuşmaları",
-   "short": "Hedeflerini ciddiyetle dile getirerek iş ortamında güven sağlayabilirsin.",
-   "text": "Merkür'ün mesleki alanına adım atmasıyla birlikte üstlerinle yapacağın görüşmelerde daha net ve somut bir tavır sergilemeye başlıyorsun. Aile içinde paylaşılan derin bir duygu ya da finansal rahatlama, sorumluluklarına odaklanmanı kolaylaştırıyor. Geleceğe dair adımlarını netleştirirken aceleci davranmak yerine sözlerini tartarak ilerlemelisin. İş görüşmelerinde yazılı detaylara dikkat etmen fayda sağlar.",
-   "motivation": "Net sözler saygınlığı pekiştirir.",
-   "basis": "Merkür bugün Oğlak burcuna ve 10. evine geçiş yapıyor.",
-   "sky_events": [
-    "Merkür bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 3°34'",
-    "Ay Yengeç'te 22°18'",
-    "Merkür Yay'da 29°23'",
-    "Venüs Akrep'te 17°02'",
-    "Mars Başak'ta 8°52'",
-    "Jüpiter Aslan'da 26°46' ℞",
-    "Satürn Koç'ta 8°07'",
-    "Uranüs İkizler'de 2°30' ℞",
-    "Neptün Koç'ta 1°39'",
-    "Plüton Kova'da 4°09'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-26",
    "focus": "Yaratıcı Cesaret",
@@ -236,6 +211,32 @@
     "Uranüs İkizler'de 2°15' ℞",
     "Neptün Koç'ta 1°44'",
     "Plüton Kova'da 4°23'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-03",
+   "focus": "Mali Düzenlemeler",
+   "short": "Ortak harcamalar ve bütçe planlamasında temkinli olmalısın.",
+   "text": "Günün ilk yarısında finansal konular ve ortak kaynaklar zihnini meşgul edebilir. Akşama doğru Ay'ın Yay burcuna geçişiyle birlikte daha iyimser ve geniş bir bakış açısı kazanacaksın. Venüs ile Jüpiter arasındaki sert açı, harcamalarda aşırıya kaçma riskine karşı uyarıyor. Bütçeni gözden geçirmek ve dürtüsel adımlardan kaçınmak bugün sana kazandıracaktır.",
+   "motivation": "Ölçülü adımlar bütçeni korur.",
+   "basis": "Ay Akrep'ten Yay'a geçerken Venüs ile Jüpiter karesi kesinleşiyor.",
+   "sky_events": [
+    "Ay bugün Yay'a geçiyor.",
+    "Venüs ile Jüpiter arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 12°44'",
+    "Ay Akrep'te 23°58'",
+    "Merkür Oğlak'ta 13°43'",
+    "Venüs Akrep'te 25°53'",
+    "Mars Başak'ta 10°06'",
+    "Jüpiter Aslan'da 26°17' ℞",
+    "Satürn Koç'ta 8°25'",
+    "Uranüs İkizler'de 2°13' ℞",
+    "Neptün Koç'ta 1°44'",
+    "Plüton Kova'da 4°25'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

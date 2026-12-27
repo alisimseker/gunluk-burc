@@ -1,0 +1,111 @@
+{
+ "date": "2027-01-03",
+ "generated_at": "2026-12-27T03:54:48+03:00",
+ "model": "gemini-3.5-flash-lite",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 12°44'",
+   "Ay Akrep'te 23°58'",
+   "Merkür Oğlak'ta 13°43'",
+   "Venüs Akrep'te 25°53'",
+   "Mars Başak'ta 10°06'",
+   "Jüpiter Aslan'da 26°17' ℞",
+   "Satürn Koç'ta 8°25'",
+   "Uranüs İkizler'de 2°13' ℞",
+   "Neptün Koç'ta 1°44'",
+   "Plüton Kova'da 4°25'"
+  ],
+  "events": [
+   "Ay bugün Yay'a geçiyor.",
+   "Venüs ile Jüpiter arasında kare açısı bugün tam oluyor.",
+   "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Küçülen Hilal"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Mali Düzenlemeler",
+   "short": "Ortak harcamalar ve bütçe planlamasında temkinli olmalısın.",
+   "text": "Günün ilk yarısında finansal konular ve ortak kaynaklar zihnini meşgul edebilir. Akşama doğru Ay'ın Yay burcuna geçişiyle birlikte daha iyimser ve geniş bir bakış açısı kazanacaksın. Venüs ile Jüpiter arasındaki sert açı, harcamalarda aşırıya kaçma riskine karşı uyarıyor. Bütçeni gözden geçirmek ve dürtüsel adımlardan kaçınmak bugün sana kazandıracaktır.",
+   "motivation": "Ölçülü adımlar bütçeni korur.",
+   "basis": "Ay Akrep'ten Yay'a geçerken Venüs ile Jüpiter karesi kesinleşiyor."
+  },
+  "boga": {
+   "focus": "İkili Anlayış",
+   "short": "İlişkilerde esnek olmak ve beklentileri dengelemek gerekebilir.",
+   "text": "Karşılıklı ilişkilerde ve ortaklık alanında hareketli saatler yaşanabilir. Venüs ve Jüpiter'in sert etkileşimi, yakın ilişkilerde beklentilerin abartılmasına zemin hazırlayabilir. Ay'ın Yay burcuna geçişiyle odağın ortak finansal konulara veya paylaşımlara kayacak. İletişimde fevri tavırlardan uzak durarak olayları sükûnetle ele almalısın.",
+   "motivation": "Sakin tavır bağı korur.",
+   "basis": "Ay 7. evden 8. ev geçişinde Jüpiter ile kare açı yapıyor."
+  },
+  "ikizler": {
+   "focus": "Rutin İşler",
+   "short": "Günlük sorumlulukları yönetirken tempo artışına dikkat et.",
+   "text": "Çalışma ortamında ve günlük işlerde koşturmacalı bir gün seni bekliyor. Ay'ın 6. evden 7. evdeki ortaklık alanına ilerlemesiyle birlikte başkalarıyla yürütülen işler önem kazanıyor. Venüs-Jüpiter karesi, iş ve günlük akış arasında denge kurmayı zorlaştırabilir. Küçük detaylarda kaybolmak yerine ana hedefe odaklanarak ilerlemen faydalı olacaktır.",
+   "motivation": "Dağınık zihni işle toparla.",
+   "basis": "Ay 6. evden 7. evine geçerken Venüs ile kareleşiyor."
+  },
+  "yengec": {
+   "focus": "Yaratıcı İfade",
+   "short": "Keyif aldığın alanlarda aşırıya kaçmamaya özen göster.",
+   "text": "Gün boyunca yaratıcılığını ve kişisel zevklerini ön plana çıkaran enerjiler var. Akşam saatlerinde Ay'ın çalışma alanına geçmesiyle birlikte günlük işlere ve sağlığına yönelmen gerekebilir. Gökyüzündeki sert açılar, keyfi harcamalar veya eğlence arayışında ölçüyü kaçırma ihtimaline işaret ediyor. Önceliklerini mantık süzgecinden geçirerek belirle.",
+   "motivation": "Keyifte ölçüyü elden bırakma.",
+   "basis": "Ay 5. evden 6. evine geçerken Jüpiter ile sert açı oluşturuyor."
+  },
+  "aslan": {
+   "focus": "Hane Düzeni",
+   "short": "Ev ve aile içindeki dengeleri korumak için esnek ol.",
+   "text": "İç dünyanı ve yuvanı ilgilendiren konular günün ilk bölümünde ağırlık taşıyor. Akşamüstü Ay'ın neşeli bir burca geçmesiyle birlikte enerjini sosyal konulara ve sevdiklerine akıtabilirsin. Ev ve dış hayat arasındaki dengeyi kurarken aşırı tepkilerden kaçınmalısın. Beklentilerini gerçekçi bir zemine oturtmak huzurunu artıracaktır.",
+   "motivation": "Huzurlu yuva dengede kalır.",
+   "basis": "Ay 4. evden 5. evine geçerken Jüpiter karesi etkili oluyor."
+  },
+  "basak": {
+   "focus": "Zihinsel Netlik",
+   "short": "Yakın çevreyle iletişimde sabırlı ve ölçülü olmalısın.",
+   "text": "İletişim trafiğinin yoğun olduğu bir gün seni karşılıyor; kısa yolculuklar ve zihinsel projeler gündeminde yer bulabilir. Ay'ın gün içinde 3. evden 4. evine geçişi, odağı hızla ev ve aile meselelerine çevirecek. Venüs ve Jüpiter'in konumu, yakın ilişkilerde abartılı vaatlere veya yanlış anlamalara açık bir zemin yaratıyor. Sözlerini tartarak konuşmak en iyisidir.",
+   "motivation": "Sözü tartarak huzur bul.",
+   "basis": "Ay 3. evden 4. evine geçerken Venüs ile kavuşumda."
+  },
+  "terazi": {
+   "focus": "Maddi Dengeler",
+   "short": "Bütçe planlamasında ve harcamalarda temkinli davran.",
+   "text": "Maddi kaynakların ve kazançların günün ana gündemini oluşturuyor. Gün ilerledikçe Ay'ın iletişim evine geçmesiyle hareketli bir diyalog trafiği seni bekliyor. Gökyüzündeki sert açılar, finansal konularda anlık heveslerle karar verme eğilimini artırabilir. Bütçeni korumak adına gereksiz risklerden uzak durmalısın.",
+   "motivation": "Hesaplı adım güven verir.",
+   "basis": "Ay 2. evden 3. evine geçerken Jüpiter ile kare açı yapıyor."
+  },
+  "akrep": {
+   "focus": "Kişisel İrade",
+   "short": "Kendi isteklerinle çevrenin beklentilerini dengede tut.",
+   "text": "Güne kendi kararların ve dış görünümünle ilgili taze başlangıç enerjisiyle başlıyorsun. Akşam saatlerine doğru Ay finansal alanına geçiş yaparak kaynaklarını gözden geçirmeni isteyecek. Venüs burcundayken Jüpiter'den aldığı sert açı, ilişkilerde veya harcamalarda aşırıya kaçma riskini tetikleyebilir. Duygusal tepkilerini kontrol altında tutmak faydalı olacaktır.",
+   "motivation": "İçsel gücünü sükûnetle kullan.",
+   "basis": "Ay 1. evden 2. evine geçiyor, Venüs Jüpiter'le karede."
+  },
+  "yay": {
+   "focus": "İçsel Muhakeme",
+   "short": "Günün ilk yarısındaki dinlenme ihtiyacını ihmal etme.",
+   "text": "Zamanın bir kısmını kendi iç dünyana ayırmak ve arka plandaki işleri tamamlamak iyi gelecektir. Akşam saatlerinde Ay'ın senin burcuna geçmesiyle birlikte enerjin hızla yükseliyor ve kişisel ön plana çıkıyorsun. Gökyüzündeki açılar, içsel huzur ile dışarıya yansıttığın coşku arasında köprü kurmanı gerektiriyor. Kendine karşı dürüst ve net ol.",
+   "motivation": "Taze enerjiyle yola devam.",
+   "basis": "Ay 12. evden 1. evine geçiş yapıyor, Jüpiter ile karede."
+  },
+  "oglak": {
+   "focus": "Sosyal Paylaşım",
+   "short": "Sosyal çevreyle ilişkilerde gerçekçi sınırları koru.",
+   "text": "Günün ilk saatlerinde arkadaş grupları ve geleceğe yönelik umutlar öne çıkıyor. Ay'ın ilerleyen saatlerde dinlenme alanına geçmesi, biraz kabuğuna çekilip zihnini dinlendirmeni sağlayacak. Venüs'ün sosyal alandaki konumu ve Jüpiter'le sert açısı, beklentilerinde hayal kırıklığı yaratabilecek durumlara işaret edebilir. Somut adımlarla ilerlemek en güvenlisidir.",
+   "motivation": "Sakin alan zihni dinlendirir.",
+   "basis": "Ay 11. evden 12. evine geçiyor, Venüs karesi aktif."
+  },
+  "kova": {
+   "focus": "Mesleki Sorumluluk",
+   "short": "Kariyer hedeflerinde ve sosyal çevrede dengeli ol.",
+   "text": "İş hayatın, kariyer planların ve toplumsal duruşun günün odak noktasını oluşturuyor. Ay'ın gün içinde sosyal çevre alanına geçişi, arkadaşlarınla daha fazla vakit geçirmeni sağlayabilir. Gökyüzündeki sert açılar, iş ve sosyal hayat arasındaki dengeyi sarsabilir; bu nedenle sorumluluklarını ihmal etmeden hareket etmelisin. Planlı olmak işini kolaylaştıracaktır.",
+   "motivation": "Rotanı sağduyuyla çiz.",
+   "basis": "Ay 10. evden 11. evine geçerken Jüpiter ile kareleşiyor."
+  },
+  "balik": {
+   "focus": "Ortak Fikirler",
+   "short": "Uzaklar, eğitim veya inançlarla ilgili konularda esnek ol.",
+   "text": "Ufukunu genişletecek konular, yeni fikirler ve seyahat planları zihnini meşgul edebilir. Ay'ın kariyer alanına geçişiyle birlikte profesyonel hedeflerin ve otorite figürleriyle olan diyalogların hız kazanıyor. Sert açılar, abartılı beklentilere kapılma riskini artırdığı için adımlarını dikkatli atmalısın. Sezgilerini pratik akılla birleştir.",
+   "motivation": "Yolunu sağduyuyla belirle.",
+   "basis": "Ay 9. evden 10. evine geçiyor, Jüpiter karesi kesinleşiyor."
+  }
+ }
+}

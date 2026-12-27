@@ -1,33 +1,8 @@
 {
  "sign": "akrep",
  "name": "Akrep",
- "updated": "2026-12-26T18:40:15+03:00",
+ "updated": "2026-12-27T03:54:48+03:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "focus": "Zihinsel Konsantrasyon",
-   "short": "Kişisel cazibenle sözlerinin ciddiyeti birleşerek ikna gücünü artırıyor.",
-   "text": "Burcundaki Venüs ile Ay arasındaki tatlı uyum, vizyonunu genişletirken çevrene karşı daha anlayışlı bir tavır takınmanı kolaylaştırıyor. Merkür'ün üçüncü evine girişi ise yazışmalarında, sözleşmelerinde ve kardeşlerle diyaloglarında net bir odaklanma getiriyor. Dağınık düşünceler yerini somut ve uygulanabilir planlara bırakıyor. Önemli bir anlaşma veya araştırma üzerinde sakince çalışabilirsin.",
-   "motivation": "Derin sükunet etki yaratır.",
-   "basis": "Venüs burcunda ve Ay ile üçgen açıda; Merkür 3. evine geçiyor.",
-   "sky_events": [
-    "Merkür bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 3°34'",
-    "Ay Yengeç'te 22°18'",
-    "Merkür Yay'da 29°23'",
-    "Venüs Akrep'te 17°02'",
-    "Mars Başak'ta 8°52'",
-    "Jüpiter Aslan'da 26°46' ℞",
-    "Satürn Koç'ta 8°07'",
-    "Uranüs İkizler'de 2°30' ℞",
-    "Neptün Koç'ta 1°39'",
-    "Plüton Kova'da 4°09'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-26",
    "focus": "Mesleki Sorumluluk",
@@ -236,6 +211,32 @@
     "Uranüs İkizler'de 2°15' ℞",
     "Neptün Koç'ta 1°44'",
     "Plüton Kova'da 4°23'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-03",
+   "focus": "Kişisel İrade",
+   "short": "Kendi isteklerinle çevrenin beklentilerini dengede tut.",
+   "text": "Güne kendi kararların ve dış görünümünle ilgili taze başlangıç enerjisiyle başlıyorsun. Akşam saatlerine doğru Ay finansal alanına geçiş yaparak kaynaklarını gözden geçirmeni isteyecek. Venüs burcundayken Jüpiter'den aldığı sert açı, ilişkilerde veya harcamalarda aşırıya kaçma riskini tetikleyebilir. Duygusal tepkilerini kontrol altında tutmak faydalı olacaktır.",
+   "motivation": "İçsel gücünü sükûnetle kullan.",
+   "basis": "Ay 1. evden 2. evine geçiyor, Venüs Jüpiter'le karede.",
+   "sky_events": [
+    "Ay bugün Yay'a geçiyor.",
+    "Venüs ile Jüpiter arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 12°44'",
+    "Ay Akrep'te 23°58'",
+    "Merkür Oğlak'ta 13°43'",
+    "Venüs Akrep'te 25°53'",
+    "Mars Başak'ta 10°06'",
+    "Jüpiter Aslan'da 26°17' ℞",
+    "Satürn Koç'ta 8°25'",
+    "Uranüs İkizler'de 2°13' ℞",
+    "Neptün Koç'ta 1°44'",
+    "Plüton Kova'da 4°25'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

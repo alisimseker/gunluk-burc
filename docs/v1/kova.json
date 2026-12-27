@@ -1,33 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-26T18:40:15+03:00",
+ "updated": "2026-12-27T03:54:48+03:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "focus": "İçsel Muhasebe",
-   "short": "Günlük işlerini yoluna koyarken zihnini gereksiz yüklerden arındırabilirsin.",
-   "text": "Çalışma ortamında sergilediğin özen ve mesleki statündeki saygınlık, günlük sorumluluklarını rahatça tamamlamana zemin hazırlıyor. Merkür'ün bilinçaltı alanına geçişi ise seni bir süre düşüncelerini gizli tutmaya ve içsel bir planlama yapmaya davet ediyor. Kalabalıkların gürültüsünden biraz uzaklaşıp yalnız başına çalışmak üretkenliğini artıracaktır. Yargılamadan gözlem yapmayı tercih et.",
-   "motivation": "Sessiz odaklanma güç toplar.",
-   "basis": "Merkür bugün 12. evine geçiyor ve 6. evindeki Ay Venüs ile üçgen açıda.",
-   "sky_events": [
-    "Merkür bugün Oğlak'a geçiyor.",
-    "Ay ile Venüs arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 3°34'",
-    "Ay Yengeç'te 22°18'",
-    "Merkür Yay'da 29°23'",
-    "Venüs Akrep'te 17°02'",
-    "Mars Başak'ta 8°52'",
-    "Jüpiter Aslan'da 26°46' ℞",
-    "Satürn Koç'ta 8°07'",
-    "Uranüs İkizler'de 2°30' ℞",
-    "Neptün Koç'ta 1°39'",
-    "Plüton Kova'da 4°09'"
-   ],
-   "moon_phase": "Dolunay"
-  },
   {
    "date": "2026-12-26",
    "focus": "İkili Uzlaşma",
@@ -236,6 +211,32 @@
     "Uranüs İkizler'de 2°15' ℞",
     "Neptün Koç'ta 1°44'",
     "Plüton Kova'da 4°23'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-03",
+   "focus": "Mesleki Sorumluluk",
+   "short": "Kariyer hedeflerinde ve sosyal çevrede dengeli ol.",
+   "text": "İş hayatın, kariyer planların ve toplumsal duruşun günün odak noktasını oluşturuyor. Ay'ın gün içinde sosyal çevre alanına geçişi, arkadaşlarınla daha fazla vakit geçirmeni sağlayabilir. Gökyüzündeki sert açılar, iş ve sosyal hayat arasındaki dengeyi sarsabilir; bu nedenle sorumluluklarını ihmal etmeden hareket etmelisin. Planlı olmak işini kolaylaştıracaktır.",
+   "motivation": "Rotanı sağduyuyla çiz.",
+   "basis": "Ay 10. evden 11. evine geçerken Jüpiter ile kareleşiyor.",
+   "sky_events": [
+    "Ay bugün Yay'a geçiyor.",
+    "Venüs ile Jüpiter arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 12°44'",
+    "Ay Akrep'te 23°58'",
+    "Merkür Oğlak'ta 13°43'",
+    "Venüs Akrep'te 25°53'",
+    "Mars Başak'ta 10°06'",
+    "Jüpiter Aslan'da 26°17' ℞",
+    "Satürn Koç'ta 8°25'",
+    "Uranüs İkizler'de 2°13' ℞",
+    "Neptün Koç'ta 1°44'",
+    "Plüton Kova'da 4°25'"
    ],
    "moon_phase": "Küçülen Hilal"
   }
