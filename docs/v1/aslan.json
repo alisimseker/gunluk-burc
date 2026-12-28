@@ -1,36 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-27T19:07:41+03:00",
+ "updated": "2026-12-28T04:27:42+03:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "focus": "Özgüvenli Adımlar",
-   "short": "İsteklerini ön plana alıp kararlılıkla hareket edebileceğin bir gün.",
-   "text": "Günün getirdiği canlılık doğrudan kişisel duruşuna yansıyor. Burcuna yerleşen Ay, dokuzuncu alandaki Satürn desteğiyle ideallerine doğru daha sağlam adımlarla ilerlemeni kolaylaştırıyor. Çalışma ortamında iletişim kazalarına mahal vermemek için yazışmalarını dikkatle kontrol etmende fayda var. Kendine vakit ayırıp seni geliştiren hedeflere odaklanmak bugünün anahtarı.",
-   "motivation": "Kendi ışığına güvenle sarıl.",
-   "basis": "Ay burcuna geçip 9. evdeki Satürn'e üçgen oluşturuyor.",
-   "sky_events": [
-    "Ay bugün Aslan'a geçiyor.",
-    "Merkür ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 4°35'",
-    "Ay Aslan'da 7°21'",
-    "Merkür Oğlak'ta 0°57'",
-    "Venüs Akrep'te 17°59'",
-    "Mars Başak'ta 9°03'",
-    "Jüpiter Aslan'da 26°44' ℞",
-    "Satürn Koç'ta 8°08'",
-    "Uranüs İkizler'de 2°28' ℞",
-    "Neptün Koç'ta 1°40'",
-    "Plüton Kova'da 4°11'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-27",
    "focus": "Kişisel Duruş",
@@ -237,6 +209,33 @@
     "Uranüs İkizler'de 2°13' ℞",
     "Neptün Koç'ta 1°44'",
     "Plüton Kova'da 4°25'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-04",
+   "focus": "Yaratıcı İlham",
+   "short": "İçindeki hevesi disiplinli bir uğraşla somut esere dönüştür.",
+   "text": "Beşinci evinde parlayan Ay, hayatın neşeli ve üretken taraflarına yönelmeni destekliyor. Dokuzuncu evdeki Satürn'ün desteği, sanatsal ya da kişisel bir projeyi uzun soluklu bir yapıya kavuşturabileceğini gösteriyor. Maddi konulardaki ani harcama isteklerine karşı kontrollü davranman faydana olur. Bugün yeteneklerini geliştirecek bir araştırmaya veya hobine vakit ayırabilirsin.",
+   "motivation": "Tutku disiplinle şekillenir.",
+   "basis": "Ay 5. evinde, 9. evindeki Satürn ile üçgen açıda.",
+   "sky_events": [
+    "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 13°45'",
+    "Ay Yay'da 6°02'",
+    "Merkür Oğlak'ta 15°20'",
+    "Venüs Akrep'te 26°54'",
+    "Mars Başak'ta 10°11'",
+    "Jüpiter Aslan'da 26°13' ℞",
+    "Satürn Koç'ta 8°28'",
+    "Uranüs İkizler'de 2°12' ℞",
+    "Neptün Koç'ta 1°45'",
+    "Plüton Kova'da 4°27'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

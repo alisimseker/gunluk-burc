@@ -1,36 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-27T19:07:41+03:00",
+ "updated": "2026-12-28T04:27:42+03:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "focus": "Yaratıcı İletişim",
-   "short": "Özgün fikirlerini çevrenle paylaşırken detayları gözden kaçırma.",
-   "text": "Zihnindeki parlak düşünceleri çevrene aktarma arzun belirginleşiyor. Sosyal çevrenden alacağın yapıcı geri bildirimler, aklındaki projeleri somutlaştırmana yardım edebilir. Ancak ortaklaşa maddi konularda veya verilen sözlerde detayları iki kez kontrol etmende fayda var; belirsiz ifadelere karşı uyanık ol. Bugün aklına gelen orijinal bir fikri hemen not et ve güvendiğin bir dostunla sakince müzakere et.",
-   "motivation": "Özgün düşünce netlikle parlar.",
-   "basis": "Ay 3. evinde ilerlerken 1. evindeki Uranüs ile sekstil, 11. evindeki Satürn ile üçgen açı yapıyor.",
-   "sky_events": [
-    "Ay bugün Aslan'a geçiyor.",
-    "Merkür ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 4°35'",
-    "Ay Aslan'da 7°21'",
-    "Merkür Oğlak'ta 0°57'",
-    "Venüs Akrep'te 17°59'",
-    "Mars Başak'ta 9°03'",
-    "Jüpiter Aslan'da 26°44' ℞",
-    "Satürn Koç'ta 8°08'",
-    "Uranüs İkizler'de 2°28' ℞",
-    "Neptün Koç'ta 1°40'",
-    "Plüton Kova'da 4°11'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-27",
    "focus": "İletişim ve Düzen",
@@ -237,6 +209,33 @@
     "Uranüs İkizler'de 2°13' ℞",
     "Neptün Koç'ta 1°44'",
     "Plüton Kova'da 4°25'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-04",
+   "focus": "İkili Anlaşmalar",
+   "short": "Karşındaki insanla net ve olgun sınırlar çizmek güven verecektir.",
+   "text": "Karşıt burcun Yay'da konaklayan Ay, dikkatini muhatap olduğun kişilere ve işbirliklerine çekiyor. Sosyal çevrendeki dostlarından alacağın yapıcı telkinler, ortak bir karara varmayı kolaylaştırabilir. Ev içindeki ufak tefek aksaklıkların ikili bağlarına yansımasına izin vermemelisin. Fikir ayrılıklarını bir tartışma vesilesi yapmak yerine, yazılı ya da sözlü mutabakatları netleştirmeye odaklan.",
+   "motivation": "Olgun diyalog bağı korur.",
+   "basis": "Ay 7. evinde, 11. evindeki Satürn ile üçgen açıda.",
+   "sky_events": [
+    "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 13°45'",
+    "Ay Yay'da 6°02'",
+    "Merkür Oğlak'ta 15°20'",
+    "Venüs Akrep'te 26°54'",
+    "Mars Başak'ta 10°11'",
+    "Jüpiter Aslan'da 26°13' ℞",
+    "Satürn Koç'ta 8°28'",
+    "Uranüs İkizler'de 2°12' ℞",
+    "Neptün Koç'ta 1°45'",
+    "Plüton Kova'da 4°27'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

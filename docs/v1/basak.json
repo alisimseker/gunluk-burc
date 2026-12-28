@@ -1,36 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-27T19:07:41+03:00",
+ "updated": "2026-12-28T04:27:42+03:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "focus": "İçsel Dinlenme",
-   "short": "Geri planda kalıp iç dünyanı toparlamak sana aradığın dinginliği sunar.",
-   "text": "Dış dünyanın temposundan bir adım geriye çekilip nefes almak isteyebilirsin. On ikinci hanene geçen Ay, sekizinci alandaki Satürn etkileşimi sayesinde içsel gerginlikleri yatıştırmana yardım ediyor. Sosyal ortamlarda ya da eğlenceli planlarda yanlış anlaşılmalar olabileceğinden sınırlarını net belirlemelisin. Kendinle baş başa kalacağın sessiz bir köşe yaratmak sana çok iyi gelecektir.",
-   "motivation": "İçsel sükunet gücünü tazeler.",
-   "basis": "Ay 12. evinde bulunup 8. evdeki Satürn'e üçgen açı gönderiyor.",
-   "sky_events": [
-    "Ay bugün Aslan'a geçiyor.",
-    "Merkür ile Neptün arasında kare açısı bugün tam oluyor.",
-    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
-    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 4°35'",
-    "Ay Aslan'da 7°21'",
-    "Merkür Oğlak'ta 0°57'",
-    "Venüs Akrep'te 17°59'",
-    "Mars Başak'ta 9°03'",
-    "Jüpiter Aslan'da 26°44' ℞",
-    "Satürn Koç'ta 8°08'",
-    "Uranüs İkizler'de 2°28' ℞",
-    "Neptün Koç'ta 1°40'",
-    "Plüton Kova'da 4°11'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-27",
    "focus": "İçsel Muhasebe",
@@ -237,6 +209,33 @@
     "Uranüs İkizler'de 2°13' ℞",
     "Neptün Koç'ta 1°44'",
     "Plüton Kova'da 4°25'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-04",
+   "focus": "Hane İçi Sükunet",
+   "short": "Evdeki sorumluluklar ile kişisel heveslerin arasındaki dengeyi koru.",
+   "text": "Evin ve ailenle ilgili konular bugün zihnini meşgul edebilir. Kendi burcunda ilerleyen Mars'ın getirdiği sabırsızlığı yaşam alanına taşımamaya özen göstermelisin. İçindeki huzuru korumak için fiziksel enerjini evi düzenlemeye ya da yarım kalan işleri tamamlamaya yönlendirebilirsin. Sakin bir yaklaşımla hareket edersen günün sonunda ferahlayacaksın.",
+   "motivation": "İçsel huzurunu korumayı seç.",
+   "basis": "Ay 4. evinde, burcundaki Mars ile kare açıda.",
+   "sky_events": [
+    "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Mars arasında kare açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 13°45'",
+    "Ay Yay'da 6°02'",
+    "Merkür Oğlak'ta 15°20'",
+    "Venüs Akrep'te 26°54'",
+    "Mars Başak'ta 10°11'",
+    "Jüpiter Aslan'da 26°13' ℞",
+    "Satürn Koç'ta 8°28'",
+    "Uranüs İkizler'de 2°12' ℞",
+    "Neptün Koç'ta 1°45'",
+    "Plüton Kova'da 4°27'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

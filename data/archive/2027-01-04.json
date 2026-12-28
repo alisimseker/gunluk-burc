@@ -1,0 +1,112 @@
+{
+ "date": "2027-01-04",
+ "generated_at": "2026-12-28T04:27:42+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 13°45'",
+   "Ay Yay'da 6°02'",
+   "Merkür Oğlak'ta 15°20'",
+   "Venüs Akrep'te 26°54'",
+   "Mars Başak'ta 10°11'",
+   "Jüpiter Aslan'da 26°13' ℞",
+   "Satürn Koç'ta 8°28'",
+   "Uranüs İkizler'de 2°12' ℞",
+   "Neptün Koç'ta 1°45'",
+   "Plüton Kova'da 4°27'"
+  ],
+  "events": [
+   "Ay ile Plüton arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+   "Ay ile Satürn arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Mars arasında kare açısı bugün tam oluyor.",
+   "Ay ile Neptün arasında üçgen açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Küçülen Hilal"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Genişleyen Ufuklar",
+   "short": "Geleceğe dair tasarılarını olgun bir bakışla somutlaştırabilirsin.",
+   "text": "Yay burcunda ilerleyen Ay, inançlarını ve öğrenme şevkini canlandırıyor. Kendi burcundaki Satürn ile kurulan uyumlu bağ, hayallerini gerçekçi zeminlere oturtman için sağlam bir disiplin sunuyor. Ancak iş ortamındaki ayrıntılar anlık bir sabırsızlık yaratabilir; telaşa kapılmadan tek bir konuya odaklanmak zihnini rahatlatacaktır. Yeni bir eğitime başlamak ya da resmi bir başvuruyu tamamlamak adına günü verimli kılabilirsin.",
+   "motivation": "İnanç sabırla birleşince yol açılır.",
+   "basis": "Ay 9. evinde, 1. evindeki Satürn ile üçgen açıda."
+  },
+  "boga": {
+   "focus": "Finansal Paylaşımlar",
+   "short": "Harcama ve borç dengeni sakin bir planlamayla netleştirebilirsin.",
+   "text": "Sekizinci evinde bulunan Ay, ortaklaşa bütçeleri ve ertelenmiş ödemeleri gündeme getiriyor. On ikinci evindeki Satürn desteğiyle hislerine güvenip arka plandaki hesapları düzene sokabilirsin. Yaratıcı heveslerin ya da keyfi harcama dürtün bütçeni zorlamaya kalkışırsa acele kararlar alma. Bugün bir gider tablosu çıkarmak veya gereksiz abonelikleri sonlandırmak içini ferahlatacaktır.",
+   "motivation": "Sessiz tedbir güven inşa eder.",
+   "basis": "Ay 8. evinde, 12. evindeki Satürn ile üçgen açıda."
+  },
+  "ikizler": {
+   "focus": "İkili Anlaşmalar",
+   "short": "Karşındaki insanla net ve olgun sınırlar çizmek güven verecektir.",
+   "text": "Karşıt burcun Yay'da konaklayan Ay, dikkatini muhatap olduğun kişilere ve işbirliklerine çekiyor. Sosyal çevrendeki dostlarından alacağın yapıcı telkinler, ortak bir karara varmayı kolaylaştırabilir. Ev içindeki ufak tefek aksaklıkların ikili bağlarına yansımasına izin vermemelisin. Fikir ayrılıklarını bir tartışma vesilesi yapmak yerine, yazılı ya da sözlü mutabakatları netleştirmeye odaklan.",
+   "motivation": "Olgun diyalog bağı korur.",
+   "basis": "Ay 7. evinde, 11. evindeki Satürn ile üçgen açıda."
+  },
+  "yengec": {
+   "focus": "Çalışma Temposu",
+   "short": "Gündelik görevlerini sıraya koymak zihnindeki yükü hafifletir.",
+   "text": "Altıncı evindeki Ay hareketi, mesai düzenini ve bedensel ihtiyaçlarını ön plana çıkarıyor. Mesleki hedeflerini simgeleyen alandaki Satürn, sorumluluklarını ciddiyetle ele almana yardım ediyor. İletişimde kullandığın üslubun aceleci olmamasına özen gösterirsen yanlış anlaşılmaların önüne geçersin. Masandaki işleri önem sırasına dizmek ve beslenme düzenine dikkat etmek gününü toparlayacaktır.",
+   "motivation": "İntizamlı çaba zihni ferahlatır.",
+   "basis": "Ay 6. evinde, 10. evindeki Satürn ile üçgen açıda."
+  },
+  "aslan": {
+   "focus": "Yaratıcı İlham",
+   "short": "İçindeki hevesi disiplinli bir uğraşla somut esere dönüştür.",
+   "text": "Beşinci evinde parlayan Ay, hayatın neşeli ve üretken taraflarına yönelmeni destekliyor. Dokuzuncu evdeki Satürn'ün desteği, sanatsal ya da kişisel bir projeyi uzun soluklu bir yapıya kavuşturabileceğini gösteriyor. Maddi konulardaki ani harcama isteklerine karşı kontrollü davranman faydana olur. Bugün yeteneklerini geliştirecek bir araştırmaya veya hobine vakit ayırabilirsin.",
+   "motivation": "Tutku disiplinle şekillenir.",
+   "basis": "Ay 5. evinde, 9. evindeki Satürn ile üçgen açıda."
+  },
+  "basak": {
+   "focus": "Hane İçi Sükunet",
+   "short": "Evdeki sorumluluklar ile kişisel heveslerin arasındaki dengeyi koru.",
+   "text": "Evin ve ailenle ilgili konular bugün zihnini meşgul edebilir. Kendi burcunda ilerleyen Mars'ın getirdiği sabırsızlığı yaşam alanına taşımamaya özen göstermelisin. İçindeki huzuru korumak için fiziksel enerjini evi düzenlemeye ya da yarım kalan işleri tamamlamaya yönlendirebilirsin. Sakin bir yaklaşımla hareket edersen günün sonunda ferahlayacaksın.",
+   "motivation": "İçsel huzurunu korumayı seç.",
+   "basis": "Ay 4. evinde, burcundaki Mars ile kare açıda."
+  },
+  "terazi": {
+   "focus": "Fikir İletişimi",
+   "short": "Düşüncelerini olgunlukla aktarmak ilişkilerini güçlendirecektir.",
+   "text": "Üçüncü evindeki Ay, haberleşme trafiğini ve zihinsel merakını tetikliyor. İkili ilişkiler alanındaki Satürn ile kurulan ahenk, sözleşmelerde ve önemli diyaloglarda ciddiyet kazanmanı sağlıyor. İç dünyandaki huzursuzlukların konuşmalarına sertlik katmasına fırsat verme. Kısa bir yolculuk planı yapmak veya ertelenmiş bir yazışmayı tamamlamak adına elverişli bir andasın.",
+   "motivation": "Sağduyulu kelam bağları kenetler.",
+   "basis": "Ay 3. evinde, 7. evindeki Satürn ile üçgen açıda."
+  },
+  "akrep": {
+   "focus": "Kaynak Güvencesi",
+   "short": "Maddi dengelerini sağlama almak için pratik adımlar atabilirsin.",
+   "text": "İkinci evinde ilerleyen Ay, sahip olduğun değerleri ve gelirlerini titizlikle gözden geçirmeni istiyor. Altıncı evindeki Satürn desteği, çalışma disiplinin sayesinde kazancını koruyabileceğini hatırlatıyor. Sosyal çevrenden gelebilecek ani öneriler karşısında bütçeni sarsacak adımlardan kaçın. Elindeki imkanları akılcı bir liste haline getirmek geleceğe dönük kaygılarını azaltacaktır.",
+   "motivation": "Özenli tedbir bereketi büyütür.",
+   "basis": "Ay 2. evinde, 6. evindeki Satürn ile üçgen açıda."
+  },
+  "yay": {
+   "focus": "Kişisel Öncelikler",
+   "short": "İşteki aceleci baskılara kapılmadan kendi yaratıcı ritmine tutun.",
+   "text": "Kendi isteklerinle mesleki beklentiler arasındaki gerginlik seni aceleci kararlar almaya itebilir. İş ortamındaki kusursuzluk arayışı sabrını zorlasa da fevri çıkışlar yerine üretkenliğine sığınmalısın. Yaratıcı projelere veya keyif aldığın uğraşlara ayıracağın zaman, dağılan odağını toparlamanı kolaylaştıracak. Bugün aklına gelen fikirleri hemen savunmak yerine onları yazılı bir taslağa döküp olgunlaşmaya bırak.",
+   "motivation": "Kendi hızında parılda.",
+   "basis": "Ay 1. evinde yer alırken 10. evindeki Mars ile kare, 5. evindeki Satürn ile üçgen açı kuruyor."
+  },
+  "oglak": {
+   "focus": "Zihinsel Dinlenme",
+   "short": "Kendi içine çekilip olayları uzaktan tartmak ferahlık verir.",
+   "text": "On ikinci evindeki Ay, kalabalıklardan bir nebze uzaklaşarak zihnini dinlendirmen gerektiğine işaret ediyor. Dördüncü evindeki Satürn ile kurulan bağ, iç huzurunu koruyacak sağlam bir güven alanı bulmanı kolaylaştırıyor. Uzaklarla ilgili fikir ayrılıklarında inatlaşmak yerine olayları akışına bırakmayı seçebilirsin. Bugün sadece kendine vakit ayırmak ve zihnindeki fazlalıkları elemek seni tazeleyecektir.",
+   "motivation": "Dingin duruş gücü tazeler.",
+   "basis": "Ay 12. evinde, 4. evindeki Satürn ile üçgen açıda."
+  },
+  "kova": {
+   "focus": "Sosyal Dönüşüm",
+   "short": "Gelecek hayallerini arkadaşlarınla paylaşarak güçlü bağlar kurabilirsin.",
+   "text": "Sosyal çevren ve umutların bugün gündeminin ön sırasına yerleşiyor. Burcundaki Plüton desteğiyle, dahil olduğun topluluklarda güçlü ve dönüştürücü bir etki bırakabilirsin. Ortak harcamalar veya duygusal anlaşmazlıklar nedeniyle oluşabilecek gerilimleri sakinlikle aşabilirsin. Zihnindeki yapıcı fikirleri çevrenle paylaşmaktan çekinme.",
+   "motivation": "Geleceğe güvenle ve hevesle bak.",
+   "basis": "Ay 11. evinde, burcundaki Plüton ile altmışlık açıda."
+  },
+  "balik": {
+   "focus": "Kariyer Hedefleri",
+   "short": "İşindeki ciddiyet ve sorumluluk bilinci görünür hale geliyor.",
+   "text": "Onuncu evindeki Ay, mesleki duruşunu ve toplum önündeki hedeflerini aydınlatıyor. İkinci evindeki Satürn ile oluşan üçgen açı, emeğinin karşılığını somutlaştırma konusunda sana dirayet kazandırıyor. Ortaklıklardaki eleştirel tutumların şevkini kırmasına müsaade etmeden planlarına sadık kal. Üzerine aldığın bir görevi eksiksiz tamamlamak itibarını pekiştirecektir.",
+   "motivation": "Sebatla yürüyen hedefe varır.",
+   "basis": "Ay 10. evinde, 2. evindeki Satürn ile üçgen açıda."
+  }
+ }
+}
