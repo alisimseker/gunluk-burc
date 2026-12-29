@@ -1,32 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-28T22:59:03+03:00",
+ "updated": "2026-12-29T06:48:40+03:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "focus": "İletişim ve Düzen",
-   "short": "Fikirlerini aktarırken günlük iş ortamındaki detayları gözden kaçırma.",
-   "text": "Yakın çevrenle yapacağın konuşmalarda hevesli bir tavır sergileyebilirsin. Ancak çalışma ortamındaki işlerin getirdiği yük veya iş arkadaşlarınla arandaki ufak sürtüşmeler zihnini dağıtabilir. Aceleyle verilmiş sözler sonradan günlük planını zorlaştırabilir; bu yüzden net ve uygulanabilir sözler vermeye özen göster. Evindeki düzeni korumak enerjini toparlar.",
-   "motivation": "Sözün sadeliği zihni rahatlatır.",
-   "basis": "Ay üçüncü evindeyken altıncı evindeki Venüs ile kare açı oluşturuyor.",
-   "sky_events": [
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 5°36'",
-    "Ay Aslan'da 22°04'",
-    "Merkür Oğlak'ta 2°32'",
-    "Venüs Akrep'te 18°57'",
-    "Mars Başak'ta 9°13'",
-    "Jüpiter Aslan'da 26°41' ℞",
-    "Satürn Koç'ta 8°10'",
-    "Uranüs İkizler'de 2°26' ℞",
-    "Neptün Koç'ta 1°40'",
-    "Plüton Kova'da 4°13'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-28",
    "focus": "Evdeki Sorumluluklar",
@@ -236,6 +212,28 @@
     "Uranüs İkizler'de 2°12' ℞",
     "Neptün Koç'ta 1°45'",
     "Plüton Kova'da 4°27'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-05",
+   "focus": "Uzlaşma Zemini",
+   "short": "Birebir görüşmelerde açık tavırlar sergilemek işlerini kolaylaştırır.",
+   "text": "Muhataplarınla yapacağın temaslar ve ikili diyaloglar günün seyrini belirliyor. Hane içindeki düzeni koruma telaşı seni yorsa da karşı tarafla konuşurken yapıcı bir üslup benimsemelisin. İş ortamında verilen taahhütlerin sınırlarını doğru çizmen, sonradan oluşabilecek kafa karışıklıklarını engeller. Fikir alışverişinde bulunurken kendi sınırlarını koruyup ortak zeminde buluşmayı dene.",
+   "motivation": "Diyalogda berraklık güven tazeler.",
+   "basis": "Ay 7. evinde ilerlerken 6. evindeki Venüs, Jüpiter ile kare açı kuruyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 14°46'",
+    "Ay Yay'da 17°59'",
+    "Merkür Oğlak'ta 16°58'",
+    "Venüs Akrep'te 27°55'",
+    "Mars Başak'ta 10°15'",
+    "Jüpiter Aslan'da 26°08' ℞",
+    "Satürn Koç'ta 8°30'",
+    "Uranüs İkizler'de 2°10' ℞",
+    "Neptün Koç'ta 1°46'",
+    "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

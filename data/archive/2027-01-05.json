@@ -1,0 +1,107 @@
+{
+ "date": "2027-01-05",
+ "generated_at": "2026-12-29T06:48:40+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 14°46'",
+   "Ay Yay'da 17°59'",
+   "Merkür Oğlak'ta 16°58'",
+   "Venüs Akrep'te 27°55'",
+   "Mars Başak'ta 10°15'",
+   "Jüpiter Aslan'da 26°08' ℞",
+   "Satürn Koç'ta 8°30'",
+   "Uranüs İkizler'de 2°10' ℞",
+   "Neptün Koç'ta 1°46'",
+   "Plüton Kova'da 4°28'"
+  ],
+  "events": [],
+  "moon_phase": "Küçülen Hilal"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Vizyon ve Görevler",
+   "short": "Geleceğe dair tasarılarını masadaki somut işlerinle birleştiriyorsun.",
+   "text": "Zihnini tazeleyen yeni arayışlar ile gündelik işlerinin getirdiği ayrıntılar arasında bir denge kurman gerekiyor. Çalışma ortamında yöntemli adımlar atarak birikmiş evrakları ya da görevleri toparlayabilirsin. Harcamalarında ise aşırıya kaçmadan, gerçekçi bir bütçeyle hareket etmek seni rahatlatacaktır. Önündeki hedeflere varmanın yolu, bugünkü rutinlerini sabırla ve eksiksiz yönetmekten geçiyor.",
+   "motivation": "Büyük resmi ayrıntıyla birleştir.",
+   "basis": "Yay burcundaki Ay 9. evinde ilerlerken Mars 6. evinde yer alıyor."
+  },
+  "boga": {
+   "focus": "Yaratıcı Disiplin",
+   "short": "Becerilerini özenle sergileyeceğin üretken bir ritim yakalıyorsun.",
+   "text": "Yeteneğini titizlikle işlemek, keyif aldığın projelere belirgin bir ivme kazandırabilir. El emeği gerektiren hobilerinle ilgilenebilir, tasarladığın bir fikri zevkle şekillendirebilirsin. Kendini gösterirken gösterişten uzak ve net bir tutum benimsemen etrafındakilerin de takdirini çeker. Günün temposunu sevdiğin küçük ayrıntılarla renklendir.",
+   "motivation": "Titiz dokunuşlar eserini yüceltir.",
+   "basis": "Mars, beşinci evinde Başak burcunda hareket ediyor."
+  },
+  "ikizler": {
+   "focus": "Uzlaşma Zemini",
+   "short": "Birebir görüşmelerde açık tavırlar sergilemek işlerini kolaylaştırır.",
+   "text": "Muhataplarınla yapacağın temaslar ve ikili diyaloglar günün seyrini belirliyor. Hane içindeki düzeni koruma telaşı seni yorsa da karşı tarafla konuşurken yapıcı bir üslup benimsemelisin. İş ortamında verilen taahhütlerin sınırlarını doğru çizmen, sonradan oluşabilecek kafa karışıklıklarını engeller. Fikir alışverişinde bulunurken kendi sınırlarını koruyup ortak zeminde buluşmayı dene.",
+   "motivation": "Diyalogda berraklık güven tazeler.",
+   "basis": "Ay 7. evinde ilerlerken 6. evindeki Venüs, Jüpiter ile kare açı kuruyor."
+  },
+  "yengec": {
+   "focus": "İş Rutini",
+   "short": "Gündelik akışındaki pürüzleri planlı hareket ederek kolayca çözebilirsin.",
+   "text": "Ofis ortamındaki işleri sıraya koymak ve bedensel sağlığına özen göstermek öne çıkıyor. Yakın çevrenle yürüttüğün görüşmelerde net ve sade ifadeler kullanman, yanlış anlaşılmaların önüne geçer. Keyif aldığın konulara para harcarken ölçüyü kaçırmamaya dikkat etmelisin. Yapılacaklar listeni maddeler halinde tamamlamak, günün sonunda aradığın iç rahatlığını sana kazandıracaktır.",
+   "motivation": "Sıralı gayret netice verir.",
+   "basis": "Ay Yay burcunda 6. evinde seyrederken Mars 3. evinde bulunuyor."
+  },
+  "aslan": {
+   "focus": "Yaşam Sevinci",
+   "short": "Yeteneklerini sergilerken bütçenin sınırlarını aşmamaya özen göstermelisin.",
+   "text": "Kendini neşeyle ortaya koymak ve hobilerine vakit ayırmak sana büyük bir heves veriyor. Ancak ev ve aile kaynaklı harcamalarda ya da kişisel isteklerinde ölçüyü kaçırma eğilimi belirebilir. Kazançlarını ve harcamalarını titizlikle hesaplayarak hareket edersen sonradan sıkıntı yaşamazsın. Kendi değerini dış dünyadaki onaylarla değil, ortaya koyduğun pratik emekle inşa etmeyi seç.",
+   "motivation": "Ölçülü coşku bereketi besler.",
+   "basis": "Ay 5. evinde parıldarken 4. evindeki Venüs, burcundaki Jüpiter ile kare yapıyor."
+  },
+  "basak": {
+   "focus": "Kökler ve Düzen",
+   "short": "Yaşam alanındaki ihtiyaçları planlayarak zihnindeki karmaşayı dağıtabilirsin.",
+   "text": "Aileni veya yaşadığın mekanı ilgilendiren konulara odaklanman gerekebilir. Kendi burcundaki Mars sana güçlü bir hareket kabiliyeti verirken, aşırı eleştirel olmaktan kaçınarak işlerine pratik çözümler getirmelisin. Yakın çevrenle konuşurken abartılı vaatlerde bulunmamaya özen göster. Evdeki eksikleri gidermek ve sakin bir ortam oluşturmak hem enerjini yeniler hem de iç dengeni kurmanı sağlar.",
+   "motivation": "Yalın düzen zihni arındırır.",
+   "basis": "Ay 4. evinde yer alırken Mars 1. evinde hareket ediyor."
+  },
+  "terazi": {
+   "focus": "Bilgi Paylaşımı",
+   "short": "Gelen haberleri doğru süzgeçten geçirerek net kararlar verebilirsin.",
+   "text": "Yazışmalar, telefon görüşmeleri ve kısa planlar zihnini oldukça hareketlendiriyor. Maddi konularda geleceğe dönük fazlaca hevesli kararlar almak yerine elindeki somut imkanlara odaklanmalısın. Kendi kabuğuna çekilip arka planda yapacağın hazırlıklar, gün içindeki karmaşayı kontrol altına almanı kolaylaştıracaktır. Sözlerinde seçici davranarak gerçekten önem taşıyan mevzulara odaklan.",
+   "motivation": "Doğru bilgi yolu kısaltır.",
+   "basis": "Ay 3. evinde bulunurken 2. evindeki Venüs, Jüpiter ile kare açı yapıyor."
+  },
+  "akrep": {
+   "focus": "Maddi Öncelikler",
+   "short": "Bütçeni koruma arzun artarken harcamalarında tedbiri elden bırakmamalısın.",
+   "text": "Kişisel kazançların ve maddi güvencen üzerine daha fazla düşünme ihtiyacı duyabilirsin. Burcundaki Venüs sana cazibe ve özgüven sağlasa da kariyer hedeflerinde haddinden fazla iyimser vaatlere kapılmamalısın. Arkadaş gruplarınla yapacağın planlarda görev dağılımını titizlikle belirlemek işini kolaylaştırır. Elindeki bütçeyi korumak ve sağlam adımlarla ilerlemek sana güç katacaktır.",
+   "motivation": "Mütevazı adımlar zemini pekiştirir.",
+   "basis": "Ay 2. evinde ilerlerken burcundaki Venüs, Jüpiter ile kare açı kuruyor."
+  },
+  "yay": {
+   "focus": "Yeni Girişimler",
+   "short": "Bireysel isteklerinin arkasında dururken iş hayatındaki ayrıntıları unutma.",
+   "text": "Burcunda ilerleyen Ay, kendini doğrudan ortaya koyma ve yeni kararlar alma isteğini yükseltiyor. Mesleki alanda senden beklenen titizliği elden bırakmadan, sorumluluklarını disiplinle yerine getirmelisin. İç dünyanda büyüttüğün beklentileri abartmaktan kaçınarak somut verilere tutunmayı dene. Kendi yolunu çizerken atacağın gerçekçi adımlar, uzun soluklu bir tatmin sağlayacaktır.",
+   "motivation": "Kararlı yürüyüş yolu aydınlatır.",
+   "basis": "Ay 1. evinde hareket ederken Mars 10. evinde konumlanıyor."
+  },
+  "oglak": {
+   "focus": "İçsel Gözlem",
+   "short": "Geri planda kalarak planlarını gözden geçirmek sana zihinsel dinginlik verir.",
+   "text": "Biraz yavaşlamak ve dış dünyanın gürültüsünden uzaklaşarak kendine dönmek için uygun bir gündesin. Burcundaki Güneş ve Merkür sana net bir ifade kabiliyeti sunarken, bu gücü stratejilerini sessizce geliştirmek için kullanabilirsin. Sosyal çevrende ortaya çıkabilecek abartılı talepleri sükunetle karşılamalı, sınırlarını korumalısın. Sakin kalarak durumu izlemek en doğru hamleyi yapmanı sağlar.",
+   "motivation": "Derin sükût feraset kazandırır.",
+   "basis": "Ay 12. evinde bulunurken Güneş ve Merkür 1. evinde yer alıyor."
+  },
+  "kova": {
+   "focus": "Ekip Ruhu",
+   "short": "Arkadaşlarınla geleceğe dönük planlar yaparken gerçekçi sınırları gözet.",
+   "text": "Dostlarınla bir araya gelmek ve ortak idealler etrafında toplanmak sana canlılık katabilir. Toplum önündeki duruşun veya hedeflerin konusunda aşırı beklentilere girmeden, ölçüyü korumaya çalışmalısın. Ortaklaşa işlerde veya paylaşılan bütçelerde detayları iyi incelemen seni olası aksaklıklardan korur. Birlikte üretmenin heyecanını yaşarken ayaklarının yere basmasına özen göster.",
+   "motivation": "Gerçekçi birlik hedefe taşır.",
+   "basis": "Ay 11. evinde seyrederken Venüs 10. evinde Jüpiter ile kare açı yapıyor."
+  },
+  "balik": {
+   "focus": "Statü ve İlerleme",
+   "short": "Göz önünde olduğun işlerde sakin kalarak pürüzleri kolayca yönetebilirsin.",
+   "text": "Hedeflerin ve toplum içindeki sorumlulukların bugün daha görünür hale geliyor. Karşındaki insanlarla yürüttüğün işbirliklerinde eleştirel tutumlara kapılmadan, yapıcı bir iş bölümü kurmaya bakmalısın. İnançlarında ya da beklentilerinde abartılı bir iyimserliğe kapılmak yerine elindeki görevleri sırayla bitirmeyi seç. Gösterdiğin serinkanlı gayret, saygınlığını doğal biçimde koruyacaktır.",
+   "motivation": "İşine adanış kapıları aralar.",
+   "basis": "Ay 10. evinde ilerlerken Mars 7. evinde karşıt konumda yer alıyor."
+  }
+ }
+}

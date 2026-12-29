@@ -1,32 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-28T22:59:03+03:00",
+ "updated": "2026-12-29T06:48:40+03:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "focus": "Kişisel Duruş",
-   "short": "Kendi arzuların ile ailenin talepleri arasında bir uyum yakalamalısın.",
-   "text": "Kendini net biçimde ortaya koymak istediğin bir gündesin; ancak aile içi dinamikler veya evle ilgili sorumluluklar üzerinde baskı yaratabilir. Sevdiklerinle inatlaşmak yerine onların duygusal ihtiyaçlarını da hesaba katan bir yol izlemelisin. Günlük rutinlerini aksatmadan, sakin kalarak ilerlemek hem itibarını hem de iç huzurunu korur.",
-   "motivation": "Esnek tavır gücünü çoğaltır.",
-   "basis": "Burcundaki Ay, dördüncü evindeki Venüs ile kare açı yapıyor.",
-   "sky_events": [
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 5°36'",
-    "Ay Aslan'da 22°04'",
-    "Merkür Oğlak'ta 2°32'",
-    "Venüs Akrep'te 18°57'",
-    "Mars Başak'ta 9°13'",
-    "Jüpiter Aslan'da 26°41' ℞",
-    "Satürn Koç'ta 8°10'",
-    "Uranüs İkizler'de 2°26' ℞",
-    "Neptün Koç'ta 1°40'",
-    "Plüton Kova'da 4°13'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-28",
    "focus": "Gelir Gider Dengesi",
@@ -236,6 +212,28 @@
     "Uranüs İkizler'de 2°12' ℞",
     "Neptün Koç'ta 1°45'",
     "Plüton Kova'da 4°27'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-05",
+   "focus": "Yaşam Sevinci",
+   "short": "Yeteneklerini sergilerken bütçenin sınırlarını aşmamaya özen göstermelisin.",
+   "text": "Kendini neşeyle ortaya koymak ve hobilerine vakit ayırmak sana büyük bir heves veriyor. Ancak ev ve aile kaynaklı harcamalarda ya da kişisel isteklerinde ölçüyü kaçırma eğilimi belirebilir. Kazançlarını ve harcamalarını titizlikle hesaplayarak hareket edersen sonradan sıkıntı yaşamazsın. Kendi değerini dış dünyadaki onaylarla değil, ortaya koyduğun pratik emekle inşa etmeyi seç.",
+   "motivation": "Ölçülü coşku bereketi besler.",
+   "basis": "Ay 5. evinde parıldarken 4. evindeki Venüs, burcundaki Jüpiter ile kare yapıyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 14°46'",
+    "Ay Yay'da 17°59'",
+    "Merkür Oğlak'ta 16°58'",
+    "Venüs Akrep'te 27°55'",
+    "Mars Başak'ta 10°15'",
+    "Jüpiter Aslan'da 26°08' ℞",
+    "Satürn Koç'ta 8°30'",
+    "Uranüs İkizler'de 2°10' ℞",
+    "Neptün Koç'ta 1°46'",
+    "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

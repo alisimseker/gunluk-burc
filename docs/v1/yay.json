@@ -1,32 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-28T22:59:03+03:00",
+ "updated": "2026-12-29T06:48:40+03:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "focus": "İnançlar ve Sezgiler",
-   "short": "Geleceğe dair vizyonunu gizli endişelerin gölgesinde bırakma.",
-   "text": "Uzak hedefler, eğitim veya yeni bakış açıları zihnini meşgul ederken, bilinçaltından yükselen bazı şüpheler adımlarını yavaşlatabilir. Geçmişe dayalı kırgınlıkların hevesini kırmasına izin vermemelisin. İş hayatındaki somut gerekliliklere odaklanmak, zihnindeki soyut çelişkileri yatıştırmanın en sağlam yoludur.",
-   "motivation": "Berrak niyet yolu netleştirir.",
-   "basis": "Dokuzuncu evindeki Ay, on ikinci evindeki Venüs ile kare açı oluşturuyor.",
-   "sky_events": [
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 5°36'",
-    "Ay Aslan'da 22°04'",
-    "Merkür Oğlak'ta 2°32'",
-    "Venüs Akrep'te 18°57'",
-    "Mars Başak'ta 9°13'",
-    "Jüpiter Aslan'da 26°41' ℞",
-    "Satürn Koç'ta 8°10'",
-    "Uranüs İkizler'de 2°26' ℞",
-    "Neptün Koç'ta 1°40'",
-    "Plüton Kova'da 4°13'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-28",
    "focus": "Kariyer Hedefleri",
@@ -236,6 +212,28 @@
     "Uranüs İkizler'de 2°12' ℞",
     "Neptün Koç'ta 1°45'",
     "Plüton Kova'da 4°27'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-05",
+   "focus": "Yeni Girişimler",
+   "short": "Bireysel isteklerinin arkasında dururken iş hayatındaki ayrıntıları unutma.",
+   "text": "Burcunda ilerleyen Ay, kendini doğrudan ortaya koyma ve yeni kararlar alma isteğini yükseltiyor. Mesleki alanda senden beklenen titizliği elden bırakmadan, sorumluluklarını disiplinle yerine getirmelisin. İç dünyanda büyüttüğün beklentileri abartmaktan kaçınarak somut verilere tutunmayı dene. Kendi yolunu çizerken atacağın gerçekçi adımlar, uzun soluklu bir tatmin sağlayacaktır.",
+   "motivation": "Kararlı yürüyüş yolu aydınlatır.",
+   "basis": "Ay 1. evinde hareket ederken Mars 10. evinde konumlanıyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 14°46'",
+    "Ay Yay'da 17°59'",
+    "Merkür Oğlak'ta 16°58'",
+    "Venüs Akrep'te 27°55'",
+    "Mars Başak'ta 10°15'",
+    "Jüpiter Aslan'da 26°08' ℞",
+    "Satürn Koç'ta 8°30'",
+    "Uranüs İkizler'de 2°10' ℞",
+    "Neptün Koç'ta 1°46'",
+    "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

@@ -1,32 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-28T22:59:03+03:00",
+ "updated": "2026-12-29T06:48:40+03:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "focus": "Harcama ve Keyif",
-   "short": "Eğlence arzun ile bütçe sınırların arasında denge kurman gereken bir gün.",
-   "text": "Sevdiğin aktivitelere zaman ayırmak ve yaratıcı yönünü öne çıkarmak isteyebilirsin. Ancak ortaklaşa kaynaklar veya anlık harcamalar konusunda duygusal kararlar vermeye yatkınsın. Keyif aldığın şeylere bütçe ayırırken sınırlarını korumayı ihmal etme. İş ortamında detay gerektiren sorumluluklara yönelmek, gün içindeki dalgalanmaları yatıştırmana yardımcı olur.",
-   "motivation": "Ölçülü heves huzuru korur.",
-   "basis": "Ay beşinci evinde ilerlerken sekizinci evindeki Venüs ile kare açı yapıyor.",
-   "sky_events": [
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 5°36'",
-    "Ay Aslan'da 22°04'",
-    "Merkür Oğlak'ta 2°32'",
-    "Venüs Akrep'te 18°57'",
-    "Mars Başak'ta 9°13'",
-    "Jüpiter Aslan'da 26°41' ℞",
-    "Satürn Koç'ta 8°10'",
-    "Uranüs İkizler'de 2°26' ℞",
-    "Neptün Koç'ta 1°40'",
-    "Plüton Kova'da 4°13'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-28",
    "focus": "Çalışma Temposu",
@@ -236,6 +212,28 @@
     "Uranüs İkizler'de 2°12' ℞",
     "Neptün Koç'ta 1°45'",
     "Plüton Kova'da 4°27'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-05",
+   "focus": "Vizyon ve Görevler",
+   "short": "Geleceğe dair tasarılarını masadaki somut işlerinle birleştiriyorsun.",
+   "text": "Zihnini tazeleyen yeni arayışlar ile gündelik işlerinin getirdiği ayrıntılar arasında bir denge kurman gerekiyor. Çalışma ortamında yöntemli adımlar atarak birikmiş evrakları ya da görevleri toparlayabilirsin. Harcamalarında ise aşırıya kaçmadan, gerçekçi bir bütçeyle hareket etmek seni rahatlatacaktır. Önündeki hedeflere varmanın yolu, bugünkü rutinlerini sabırla ve eksiksiz yönetmekten geçiyor.",
+   "motivation": "Büyük resmi ayrıntıyla birleştir.",
+   "basis": "Yay burcundaki Ay 9. evinde ilerlerken Mars 6. evinde yer alıyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 14°46'",
+    "Ay Yay'da 17°59'",
+    "Merkür Oğlak'ta 16°58'",
+    "Venüs Akrep'te 27°55'",
+    "Mars Başak'ta 10°15'",
+    "Jüpiter Aslan'da 26°08' ℞",
+    "Satürn Koç'ta 8°30'",
+    "Uranüs İkizler'de 2°10' ℞",
+    "Neptün Koç'ta 1°46'",
+    "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

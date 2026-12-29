@@ -1,32 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2026-12-28T22:59:03+03:00",
+ "updated": "2026-12-29T06:48:40+03:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "focus": "İlişki Dengeleri",
-   "short": "Özel hayatındaki talepler ile mesleki sorumluluklarını uzlaştır.",
-   "text": "İkili ilişkilerinde ilgi ve onay beklentisi artabilir; ancak kariyerindeki zorunluluklar dikkatini başka yöne çekebilir. Karşındaki kişiyi ihmal etmemek adına açık bir diyalog kurmalı, suçlayıcı tavırlardan uzak durmalısın. Kendi sınırlarını korurken başkalarının duygularını önemsemek ilişkilerindeki gerilimi azaltır.",
-   "motivation": "Dürüst paylaşım köprüleri onarır.",
-   "basis": "Yedinci evindeki Ay, onuncu evindeki Venüs ile kare açıda bulunuyor.",
-   "sky_events": [
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 5°36'",
-    "Ay Aslan'da 22°04'",
-    "Merkür Oğlak'ta 2°32'",
-    "Venüs Akrep'te 18°57'",
-    "Mars Başak'ta 9°13'",
-    "Jüpiter Aslan'da 26°41' ℞",
-    "Satürn Koç'ta 8°10'",
-    "Uranüs İkizler'de 2°26' ℞",
-    "Neptün Koç'ta 1°40'",
-    "Plüton Kova'da 4°13'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-28",
    "focus": "Derin Paylaşımlar",
@@ -236,6 +212,28 @@
     "Uranüs İkizler'de 2°12' ℞",
     "Neptün Koç'ta 1°45'",
     "Plüton Kova'da 4°27'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-05",
+   "focus": "Ekip Ruhu",
+   "short": "Arkadaşlarınla geleceğe dönük planlar yaparken gerçekçi sınırları gözet.",
+   "text": "Dostlarınla bir araya gelmek ve ortak idealler etrafında toplanmak sana canlılık katabilir. Toplum önündeki duruşun veya hedeflerin konusunda aşırı beklentilere girmeden, ölçüyü korumaya çalışmalısın. Ortaklaşa işlerde veya paylaşılan bütçelerde detayları iyi incelemen seni olası aksaklıklardan korur. Birlikte üretmenin heyecanını yaşarken ayaklarının yere basmasına özen göster.",
+   "motivation": "Gerçekçi birlik hedefe taşır.",
+   "basis": "Ay 11. evinde seyrederken Venüs 10. evinde Jüpiter ile kare açı yapıyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 14°46'",
+    "Ay Yay'da 17°59'",
+    "Merkür Oğlak'ta 16°58'",
+    "Venüs Akrep'te 27°55'",
+    "Mars Başak'ta 10°15'",
+    "Jüpiter Aslan'da 26°08' ℞",
+    "Satürn Koç'ta 8°30'",
+    "Uranüs İkizler'de 2°10' ℞",
+    "Neptün Koç'ta 1°46'",
+    "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

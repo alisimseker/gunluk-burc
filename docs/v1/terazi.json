@@ -1,32 +1,8 @@
 {
  "sign": "terazi",
  "name": "Terazi",
- "updated": "2026-12-28T22:59:03+03:00",
+ "updated": "2026-12-29T06:48:40+03:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "focus": "Sosyal Sınırlar",
-   "short": "Arkadaş ortamındaki beklentiler ile maddi imkanlarını tartmalısın.",
-   "text": "Grup etkinliklerinde yer almak ve dostlarınla vakit geçirmek isteyebilirsin. Ne var ki sosyal ortamlarda yapılacak harcamalar veya başkalarının talepleri bütçeni zorlayabilir. Değerini başkalarının onayına bağlamadan, sınırlarını kibarca çizmen gereken anlar olabilir. Kendi iç dünyana çekilip dinlenmek günün karmaşasını hafifletir.",
-   "motivation": "Öz saygın en büyük rehberindir.",
-   "basis": "On birinci evindeki Ay, ikinci evindeki Venüs ile kare açı gerçekleştiriyor.",
-   "sky_events": [
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 5°36'",
-    "Ay Aslan'da 22°04'",
-    "Merkür Oğlak'ta 2°32'",
-    "Venüs Akrep'te 18°57'",
-    "Mars Başak'ta 9°13'",
-    "Jüpiter Aslan'da 26°41' ℞",
-    "Satürn Koç'ta 8°10'",
-    "Uranüs İkizler'de 2°26' ℞",
-    "Neptün Koç'ta 1°40'",
-    "Plüton Kova'da 4°13'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-28",
    "focus": "İçsel Sadeleşme",
@@ -236,6 +212,28 @@
     "Uranüs İkizler'de 2°12' ℞",
     "Neptün Koç'ta 1°45'",
     "Plüton Kova'da 4°27'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-05",
+   "focus": "Bilgi Paylaşımı",
+   "short": "Gelen haberleri doğru süzgeçten geçirerek net kararlar verebilirsin.",
+   "text": "Yazışmalar, telefon görüşmeleri ve kısa planlar zihnini oldukça hareketlendiriyor. Maddi konularda geleceğe dönük fazlaca hevesli kararlar almak yerine elindeki somut imkanlara odaklanmalısın. Kendi kabuğuna çekilip arka planda yapacağın hazırlıklar, gün içindeki karmaşayı kontrol altına almanı kolaylaştıracaktır. Sözlerinde seçici davranarak gerçekten önem taşıyan mevzulara odaklan.",
+   "motivation": "Doğru bilgi yolu kısaltır.",
+   "basis": "Ay 3. evinde bulunurken 2. evindeki Venüs, Jüpiter ile kare açı yapıyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 14°46'",
+    "Ay Yay'da 17°59'",
+    "Merkür Oğlak'ta 16°58'",
+    "Venüs Akrep'te 27°55'",
+    "Mars Başak'ta 10°15'",
+    "Jüpiter Aslan'da 26°08' ℞",
+    "Satürn Koç'ta 8°30'",
+    "Uranüs İkizler'de 2°10' ℞",
+    "Neptün Koç'ta 1°46'",
+    "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

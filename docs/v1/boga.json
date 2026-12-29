@@ -1,32 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-28T22:59:03+03:00",
+ "updated": "2026-12-29T06:48:40+03:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "focus": "Ev ve Ortaklık",
-   "short": "İç dünyandaki beklentiler ile ikili ilişkilerindeki tavırlar çatışabilir.",
-   "text": "Kendi alanında huzur bulmak ve dinlenmek isterken, partnerinin veya ortaklarının ilgisizliği ya da aşırı talepleri seni düşündürebilir. İlişkilerde tutkulu ama gergin tutumlar sergilemek yerine beklentilerini açıkça ifade etmelisin. Alınganlıkları büyütmeden önce olaylara daha geniş bir perspektiften bakmayı dene. Sakin kalmak bağları sağlamlaştırır.",
-   "motivation": "Anlayış gerilimi şefkatle çözer.",
-   "basis": "Dördüncü evindeki Ay, yedinci evindeki Venüs ile kare açı kuruyor.",
-   "sky_events": [
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 5°36'",
-    "Ay Aslan'da 22°04'",
-    "Merkür Oğlak'ta 2°32'",
-    "Venüs Akrep'te 18°57'",
-    "Mars Başak'ta 9°13'",
-    "Jüpiter Aslan'da 26°41' ℞",
-    "Satürn Koç'ta 8°10'",
-    "Uranüs İkizler'de 2°26' ℞",
-    "Neptün Koç'ta 1°40'",
-    "Plüton Kova'da 4°13'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-28",
    "focus": "Üretken İlham",
@@ -236,6 +212,28 @@
     "Uranüs İkizler'de 2°12' ℞",
     "Neptün Koç'ta 1°45'",
     "Plüton Kova'da 4°27'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-05",
+   "focus": "Yaratıcı Disiplin",
+   "short": "Becerilerini özenle sergileyeceğin üretken bir ritim yakalıyorsun.",
+   "text": "Yeteneğini titizlikle işlemek, keyif aldığın projelere belirgin bir ivme kazandırabilir. El emeği gerektiren hobilerinle ilgilenebilir, tasarladığın bir fikri zevkle şekillendirebilirsin. Kendini gösterirken gösterişten uzak ve net bir tutum benimsemen etrafındakilerin de takdirini çeker. Günün temposunu sevdiğin küçük ayrıntılarla renklendir.",
+   "motivation": "Titiz dokunuşlar eserini yüceltir.",
+   "basis": "Mars, beşinci evinde Başak burcunda hareket ediyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 14°46'",
+    "Ay Yay'da 17°59'",
+    "Merkür Oğlak'ta 16°58'",
+    "Venüs Akrep'te 27°55'",
+    "Mars Başak'ta 10°15'",
+    "Jüpiter Aslan'da 26°08' ℞",
+    "Satürn Koç'ta 8°30'",
+    "Uranüs İkizler'de 2°10' ℞",
+    "Neptün Koç'ta 1°46'",
+    "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
   }

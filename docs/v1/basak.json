@@ -1,32 +1,8 @@
 {
  "sign": "basak",
  "name": "Başak",
- "updated": "2026-12-28T22:59:03+03:00",
+ "updated": "2026-12-29T06:48:40+03:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "focus": "İçsel Muhasebe",
-   "short": "Zihnindeki gizli kaygıları yakın çevrenle paylaşırken seçici ol.",
-   "text": "Dışarıdan sakin görünsen de iç dünyanda derin sorgulamalar yaşayabilirsin. Yakın çevrenle yapacağın diyaloglarda alınganlıklardan kaçınmalı ve her sözün altında özel bir niyet aramamaya çalışmalısın. Kendi başına kalıp kişisel hedeflerini gözden geçirmek ve bedenine özen göstermek, günün getirdiği gerilimi verimli bir dinginliğe çevirir.",
-   "motivation": "Sessiz sağduyu karmaşayı dağıtır.",
-   "basis": "On ikinci evindeki Ay, üçüncü evindeki Venüs ile kare açı kuruyor.",
-   "sky_events": [
-    "Ay ile Venüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 5°36'",
-    "Ay Aslan'da 22°04'",
-    "Merkür Oğlak'ta 2°32'",
-    "Venüs Akrep'te 18°57'",
-    "Mars Başak'ta 9°13'",
-    "Jüpiter Aslan'da 26°41' ℞",
-    "Satürn Koç'ta 8°10'",
-    "Uranüs İkizler'de 2°26' ℞",
-    "Neptün Koç'ta 1°40'",
-    "Plüton Kova'da 4°13'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-28",
    "focus": "Kişisel Netlik",
@@ -236,6 +212,28 @@
     "Uranüs İkizler'de 2°12' ℞",
     "Neptün Koç'ta 1°45'",
     "Plüton Kova'da 4°27'"
+   ],
+   "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-05",
+   "focus": "Kökler ve Düzen",
+   "short": "Yaşam alanındaki ihtiyaçları planlayarak zihnindeki karmaşayı dağıtabilirsin.",
+   "text": "Aileni veya yaşadığın mekanı ilgilendiren konulara odaklanman gerekebilir. Kendi burcundaki Mars sana güçlü bir hareket kabiliyeti verirken, aşırı eleştirel olmaktan kaçınarak işlerine pratik çözümler getirmelisin. Yakın çevrenle konuşurken abartılı vaatlerde bulunmamaya özen göster. Evdeki eksikleri gidermek ve sakin bir ortam oluşturmak hem enerjini yeniler hem de iç dengeni kurmanı sağlar.",
+   "motivation": "Yalın düzen zihni arındırır.",
+   "basis": "Ay 4. evinde yer alırken Mars 1. evinde hareket ediyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 14°46'",
+    "Ay Yay'da 17°59'",
+    "Merkür Oğlak'ta 16°58'",
+    "Venüs Akrep'te 27°55'",
+    "Mars Başak'ta 10°15'",
+    "Jüpiter Aslan'da 26°08' ℞",
+    "Satürn Koç'ta 8°30'",
+    "Uranüs İkizler'de 2°10' ℞",
+    "Neptün Koç'ta 1°46'",
+    "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
   }
