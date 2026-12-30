@@ -1,35 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-29T20:13:09+03:00",
+ "updated": "2026-12-30T04:53:41+03:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "focus": "Gelir Gider Dengesi",
-   "short": "Maddi konuları planlı yönetmek içsel güvenceni pekiştirir.",
-   "text": "Cüzdanını ve harcamalarını gözden geçirerek pratik bir bütçe oluşturabilirsin. Günlük işlerini aksatmadan sürdürürken gereksiz masrafları ayıklamak sana ferahlık sağlayacaktır. Sosyal ortamlarda aniden beliren harcama baskılarına karşı soğukkanlı duruşunu korumalısın. Emeğinin karşılığını korumak için bugün ölçülü adımlar atmayı tercih et.",
-   "motivation": "Hesaplı olmak özgürlük getirir.",
-   "basis": "2. eve geçen Ay'ın 6. evdeki Güneş ve Merkür ile kurduğu üçgen açı.",
-   "sky_events": [
-    "Ay bugün Başak'a geçiyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 6°37'",
-    "Ay Başak'ta 6°22'",
-    "Merkür Oğlak'ta 4°07'",
-    "Venüs Akrep'te 19°55'",
-    "Mars Başak'ta 9°23'",
-    "Jüpiter Aslan'da 26°38' ℞",
-    "Satürn Koç'ta 8°12'",
-    "Uranüs İkizler'de 2°24' ℞",
-    "Neptün Koç'ta 1°41'",
-    "Plüton Kova'da 4°14'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-29",
    "focus": "Maddi Güvenlik",
@@ -236,6 +209,32 @@
     "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-06",
+   "focus": "Çalışma Düzeni",
+   "short": "Masanı ve ajandanı toparlamak günün verimini belirgin biçimde artırıyor.",
+   "text": "Güne keyifli bir akışla başlasan da ilerleyen saatler seni daha sistemli olmaya çağırıyor. Ay'ın Oğlak burcuna adım atmasıyla günlük sorumluluklar ve bedensel sağlığın ön plana geçiyor. Burcundaki geri hareketteki Jüpiter ile Ay arasındaki üçgen açı, yeteneklerini doğru bir planla birleştirdiğinde sana moral katacak. Yarım kalan evrakları düzenlemek veya beslenme düzenini gözden geçirmek adına çok uygun bir zaman.",
+   "motivation": "Planlı emek gücünü büyütür.",
+   "basis": "Ay 5. evden 6. eve geçiyor ve 1. evdeki Jüpiter ile üçgen açı yapıyor.",
+   "sky_events": [
+    "Ay bugün Oğlak'a geçiyor.",
+    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 15°48'",
+    "Ay Yay'da 29°51'",
+    "Merkür Oğlak'ta 18°36'",
+    "Venüs Akrep'te 28°57'",
+    "Mars Başak'ta 10°19'",
+    "Jüpiter Aslan'da 26°04' ℞",
+    "Satürn Koç'ta 8°33'",
+    "Uranüs İkizler'de 2°08' ℞",
+    "Neptün Koç'ta 1°47'",
+    "Plüton Kova'da 4°30'"
+   ],
+   "moon_phase": "Yeniay"
   }
  ]
 }

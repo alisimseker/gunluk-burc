@@ -1,35 +1,8 @@
 {
  "sign": "balik",
  "name": "Balık",
- "updated": "2026-12-29T20:13:09+03:00",
+ "updated": "2026-12-30T04:53:41+03:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "focus": "Ortaklık Dinamikleri",
-   "short": "Karşındaki insanı dikkatle dinleyerek ilişkini güçlendirebilirsin.",
-   "text": "Birebir ilişkilerinde yapıcı ve düzenleyici bir tutum sergilemek sana kapılar açabilir. Sosyal çevrenden gelen fikirleri partnerinle veya iş ortağınla paylaşarak uyum yakalayabilirsin. Ev ortamından kaynaklanan ani gerginliklere karşı sakinliğini koruman huzurunu güvenceye alır. İkili diyaloglarda net ve şeffaf olmak her iki tarafa da rahatlık verir.",
-   "motivation": "Özenli dinleyiş güven inşa eder.",
-   "basis": "7. eve geçen Ay'ın 11. evdeki Güneş ve Merkür ile üçgen açısı.",
-   "sky_events": [
-    "Ay bugün Başak'a geçiyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 6°37'",
-    "Ay Başak'ta 6°22'",
-    "Merkür Oğlak'ta 4°07'",
-    "Venüs Akrep'te 19°55'",
-    "Mars Başak'ta 9°23'",
-    "Jüpiter Aslan'da 26°38' ℞",
-    "Satürn Koç'ta 8°12'",
-    "Uranüs İkizler'de 2°24' ℞",
-    "Neptün Koç'ta 1°41'",
-    "Plüton Kova'da 4°14'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-29",
    "focus": "İkili Dengeler",
@@ -236,6 +209,32 @@
     "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-06",
+   "focus": "Gelecek Planları",
+   "short": "Grup çalışmaları ve ortak idealler günün temposunu belirliyor.",
+   "text": "Mesleki koşturmacanın yoğunluğu hafiflerken, Ay'ın Oğlak burcuna geçmesiyle birlikte ekip projeleri ve sosyal hedefler öne çıkıyor. Çevrendeki güvenilir insanlarla bir araya gelerek somut tasarıları masaya yatırabilirsin. 2. evindeki Neptün ile Ay arasındaki kare açı, parasal konularda yanılgılara düşmemek için harcama planlarını yazılı yapmanı gerektiriyor. Akrep'teki Venüs sana inandığın ideallerde manevi bir direnç sağlıyor.",
+   "motivation": "Hedefe ortak akılla yürü.",
+   "basis": "Ay 10. evden 11. eve geçiyor ve 2. evdeki Neptün ile kare açı yapıyor.",
+   "sky_events": [
+    "Ay bugün Oğlak'a geçiyor.",
+    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 15°48'",
+    "Ay Yay'da 29°51'",
+    "Merkür Oğlak'ta 18°36'",
+    "Venüs Akrep'te 28°57'",
+    "Mars Başak'ta 10°19'",
+    "Jüpiter Aslan'da 26°04' ℞",
+    "Satürn Koç'ta 8°33'",
+    "Uranüs İkizler'de 2°08' ℞",
+    "Neptün Koç'ta 1°47'",
+    "Plüton Kova'da 4°30'"
+   ],
+   "moon_phase": "Yeniay"
   }
  ]
 }

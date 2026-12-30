@@ -1,35 +1,8 @@
 {
  "sign": "terazi",
  "name": "Terazi",
- "updated": "2026-12-29T20:13:09+03:00",
+ "updated": "2026-12-30T04:53:41+03:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "focus": "İçsel Sadeleşme",
-   "short": "Gürültüden uzaklaşarak zihnini dinlendirmek gününü hafifletir.",
-   "text": "Biraz yavaşlamak ve kafandaki düşünceleri sıraya koymak bugün sana çok iyi gelebilir. Evinde sakin vakit geçirip iç sesini dinlemek, son günlerin yorgunluğunu üzerinden atmana yardım eder. Uzaklarla veya resmi işlerle ilgili beklenmedik gelişmeleri sakince gözlemlemelisin. Kendine şefkatli bir alan tanıyıp gereksiz telaşlardan geri çekil.",
-   "motivation": "Sessizlik ruhu dinlendirir.",
-   "basis": "12. eve geçen Ay'ın 4. evdeki Güneş ve Merkür ile üçgen açısı.",
-   "sky_events": [
-    "Ay bugün Başak'a geçiyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 6°37'",
-    "Ay Başak'ta 6°22'",
-    "Merkür Oğlak'ta 4°07'",
-    "Venüs Akrep'te 19°55'",
-    "Mars Başak'ta 9°23'",
-    "Jüpiter Aslan'da 26°38' ℞",
-    "Satürn Koç'ta 8°12'",
-    "Uranüs İkizler'de 2°24' ℞",
-    "Neptün Koç'ta 1°41'",
-    "Plüton Kova'da 4°14'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-29",
    "focus": "Ruhsal Dinlenme",
@@ -236,6 +209,32 @@
     "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-06",
+   "focus": "Açık Beklentiler",
+   "short": "Karşılıklı konuşmalarda belirsiz ifadeleri netleştirerek ilerlemelisin.",
+   "text": "Günün ilk yarısında başkalarıyla kurduğun temaslarda yanlış anlaşılmalara zemin hazırlayan belirsiz sözler öne çıkabilir. Karşındaki kişilerin niyetini tahmin etmeye çalışmak yerine doğrudan sormak işini oldukça kolaylaştırır. Özellikle ortak yürütülen planlarda şartları açıkça konuşup netleştirmek sonradan yaşanabilecek karışıklıkları önler. Akşama doğru kendi kabuğuna çekilip dinlenmek zihnindeki fazlalıkları ayıklamana yardım edecektir.",
+   "motivation": "Net soru sisi dağıtır.",
+   "basis": "Ay ile Neptün arasındaki kare açı.",
+   "sky_events": [
+    "Ay bugün Oğlak'a geçiyor.",
+    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 15°48'",
+    "Ay Yay'da 29°51'",
+    "Merkür Oğlak'ta 18°36'",
+    "Venüs Akrep'te 28°57'",
+    "Mars Başak'ta 10°19'",
+    "Jüpiter Aslan'da 26°04' ℞",
+    "Satürn Koç'ta 8°33'",
+    "Uranüs İkizler'de 2°08' ℞",
+    "Neptün Koç'ta 1°47'",
+    "Plüton Kova'da 4°30'"
+   ],
+   "moon_phase": "Yeniay"
   }
  ]
 }

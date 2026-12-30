@@ -1,35 +1,8 @@
 {
  "sign": "oglak",
  "name": "Oğlak",
- "updated": "2026-12-29T20:13:09+03:00",
+ "updated": "2026-12-30T04:53:41+03:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "focus": "Yeni Bakışlar",
-   "short": "Geleceğe dair vizyonunu somut detaylarla besleyebilirsin.",
-   "text": "Burcundaki Güneş ve Merkür ile uyumlanan gökyüzü, düşüncelerini netlikle ifade etmene olanak tanıyor. Eğitim, araştırma veya seyahat planlarında rasyonel ayrıntılara odaklanmak sana ivme kazandırır. Günlük koşturmacanın getirdiği ani aksaklıklara takılmadan genel tabloyu göz önünde tutmalısın. Edindiğin bilgileri pratiğe dökerek ilerle.",
-   "motivation": "Geniş ufuk somut adımlarla örülür.",
-   "basis": "9. eve geçen Ay'ın 1. evdeki Güneş ve Merkür ile üçgen açısı.",
-   "sky_events": [
-    "Ay bugün Başak'a geçiyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 6°37'",
-    "Ay Başak'ta 6°22'",
-    "Merkür Oğlak'ta 4°07'",
-    "Venüs Akrep'te 19°55'",
-    "Mars Başak'ta 9°23'",
-    "Jüpiter Aslan'da 26°38' ℞",
-    "Satürn Koç'ta 8°12'",
-    "Uranüs İkizler'de 2°24' ℞",
-    "Neptün Koç'ta 1°41'",
-    "Plüton Kova'da 4°14'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-29",
    "focus": "Gelecek Vizyonu",
@@ -236,6 +209,32 @@
     "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-06",
+   "focus": "Kişisel Kararlılık",
+   "short": "Ay'ın burcuna gelişiyle ipleri eline alıp duruşunu sergiliyorsun.",
+   "text": "Günün ilk yarısındaki geri çekilme ihtiyacın, Ay'ın burcuna yerleşmesiyle birlikte yerini aktif bir kararlılığa devrediyor. Merkür ve Güneş'in de desteğiyle aklındaki planları görünür kılmak için kuvvetli bir zemin buluyorsun. 4. evindeki Neptün ile Ay karesi, aile içindeki belirsiz duyguların seni yavaşlatmasına izin vermemen gerektiğini söylüyor. Önceliklerini belirle ve ertelediğin kişisel başlangıçlara cesaretle adım at.",
+   "motivation": "Kendi rotanı kendin belirle.",
+   "basis": "Ay 12. evden 1. eve geçiyor ve 4. evdeki Neptün ile kare açı yapıyor.",
+   "sky_events": [
+    "Ay bugün Oğlak'a geçiyor.",
+    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 15°48'",
+    "Ay Yay'da 29°51'",
+    "Merkür Oğlak'ta 18°36'",
+    "Venüs Akrep'te 28°57'",
+    "Mars Başak'ta 10°19'",
+    "Jüpiter Aslan'da 26°04' ℞",
+    "Satürn Koç'ta 8°33'",
+    "Uranüs İkizler'de 2°08' ℞",
+    "Neptün Koç'ta 1°47'",
+    "Plüton Kova'da 4°30'"
+   ],
+   "moon_phase": "Yeniay"
   }
  ]
 }

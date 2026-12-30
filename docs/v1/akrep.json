@@ -1,35 +1,8 @@
 {
  "sign": "akrep",
  "name": "Akrep",
- "updated": "2026-12-29T20:13:09+03:00",
+ "updated": "2026-12-30T04:53:41+03:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "focus": "Ortak Projeler",
-   "short": "Arkadaşlarınla ortak fikirler etrafında buluşup sonuç üretebilirsin.",
-   "text": "Grup çalışmalarında ya da sosyal planlarda yapıcı önerilerinle öne çıkabilirsin. İletişim trafiğinin yoğunlaştığı bu süreçte düşüncelerini net aktarman işleri hızlandıracaktır. Beklenmedik maddi pürüzler karşına çıkarsa aceleyle değil, akılcı bir planla yaklaşmayı dene. Çevrenden alacağın destekle hedeflerine yönelik adımları sağlamlaştır.",
-   "motivation": "Birlikte üretmek yolu kısaltır.",
-   "basis": "11. eve geçen Ay'ın 3. evdeki Güneş ve Merkür ile üçgen açısı.",
-   "sky_events": [
-    "Ay bugün Başak'a geçiyor.",
-    "Güneş ile Ay arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 6°37'",
-    "Ay Başak'ta 6°22'",
-    "Merkür Oğlak'ta 4°07'",
-    "Venüs Akrep'te 19°55'",
-    "Mars Başak'ta 9°23'",
-    "Jüpiter Aslan'da 26°38' ℞",
-    "Satürn Koç'ta 8°12'",
-    "Uranüs İkizler'de 2°24' ℞",
-    "Neptün Koç'ta 1°41'",
-    "Plüton Kova'da 4°14'"
-   ],
-   "moon_phase": "Küçülen Ay"
-  },
   {
    "date": "2026-12-29",
    "focus": "Grup Dinamikleri",
@@ -236,6 +209,32 @@
     "Plüton Kova'da 4°28'"
    ],
    "moon_phase": "Küçülen Hilal"
+  },
+  {
+   "date": "2027-01-06",
+   "focus": "Sözleşmeler ve Yazışmalar",
+   "short": "Kelimelerini tartarak seçmek profesyonel adımlarını güçlendirecek.",
+   "text": "Gündemindeki harcamaları düzenledikten sonra zihinsel odaklanma gerektiren konulara yöneliyorsun. Ay'ın Oğlak burcuna intikali, resmi evraklar, yazışmalar ve yakın çevreyle olan temasları hızlandırıyor. 6. evindeki Neptün ile Ay arasındaki sert açı, iş ortamında gözden kaçabilecek detaylara karşı uyanık olmanı salık veriyor. Burcundaki Venüs ise nezaketini ve ikna gücünü koruduğun sürece kapıları rahatça açmanı sağlıyor.",
+   "motivation": "Özenli söz güven tazeler.",
+   "basis": "Ay 2. evden 3. eve geçiyor ve 6. evdeki Neptün ile kare açı yapıyor.",
+   "sky_events": [
+    "Ay bugün Oğlak'a geçiyor.",
+    "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
+    "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 15°48'",
+    "Ay Yay'da 29°51'",
+    "Merkür Oğlak'ta 18°36'",
+    "Venüs Akrep'te 28°57'",
+    "Mars Başak'ta 10°19'",
+    "Jüpiter Aslan'da 26°04' ℞",
+    "Satürn Koç'ta 8°33'",
+    "Uranüs İkizler'de 2°08' ℞",
+    "Neptün Koç'ta 1°47'",
+    "Plüton Kova'da 4°30'"
+   ],
+   "moon_phase": "Yeniay"
   }
  ]
 }

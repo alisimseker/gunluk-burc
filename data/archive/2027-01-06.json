@@ -1,0 +1,111 @@
+{
+ "date": "2027-01-06",
+ "generated_at": "2026-12-30T04:53:41+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 15°48'",
+   "Ay Yay'da 29°51'",
+   "Merkür Oğlak'ta 18°36'",
+   "Venüs Akrep'te 28°57'",
+   "Mars Başak'ta 10°19'",
+   "Jüpiter Aslan'da 26°04' ℞",
+   "Satürn Koç'ta 8°33'",
+   "Uranüs İkizler'de 2°08' ℞",
+   "Neptün Koç'ta 1°47'",
+   "Plüton Kova'da 4°30'"
+  ],
+  "events": [
+   "Ay bugün Oğlak'a geçiyor.",
+   "Ay ile Neptün arasında kare açısı bugün tam oluyor.",
+   "Ay ile Jüpiter arasında üçgen açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Yeniay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Mesleki Ciddiyet",
+   "short": "Günün ikinci yarısında kariyerine dair somut adımlar öne çıkıyor.",
+   "text": "Güne başlarken zihnini kurcalayan belirsizlikler, Ay'ın burç değiştirmesiyle yerini net bir iş disiplinine bırakıyor. Toplantılarda veya üstlerinle kurduğun temaslarda gerçekçi detaylara odaklanmak sana alan kazandıracak. Koç burcundaki Neptün ile Ay arasındaki sert temas, sabah saatlerinde kişisel isteklerinle sorumlulukların arasında kafa karışıklığı yaratabilir. Öğleden sonra işlerini sıraya koyup hedefine kilitlenmen en doğrusu.",
+   "motivation": "Net duruşunla yolunu aç.",
+   "basis": "Ay 9. evden 10. eve geçiyor ve 1. evdeki Neptün ile kare açı yapıyor."
+  },
+  "boga": {
+   "focus": "Uzak Hedefler",
+   "short": "Zihnini toparlayıp uzun soluklu tasarılarına odaklanabileceğin bir gün.",
+   "text": "Ortaklaşa meselelerin getirdiği zihinsel sisi geride bırakıp daha geniş bir çerçeveye bakmaya başlıyorsun. Öğleden sonra Ay'ın Oğlak burcuna geçmesi, eğitim, seyahat veya resmi işlerde somut ilerlemeler kaydetmene zemin hazırlıyor. 12. evindeki Neptün'ün Ay ile yaptığı kare açı, sabah saatlerinde içsel kaygılara kapılmaman gerektiğini hatırlatıyor. İleriyi planlarken elindeki belgelere ve tecrübene güvenerek hareket et.",
+   "motivation": "Gerçekçi adımlarla ufkunu tazele.",
+   "basis": "Ay 8. evden 9. eve geçiyor ve 12. evdeki Neptün ile kare açı yapıyor."
+  },
+  "ikizler": {
+   "focus": "Bütçe ve Paylaşım",
+   "short": "Maddi dengeleri netleştirmek içini rahatlatacak somut adımlar sunuyor.",
+   "text": "İkili görüşmelerdeki hareketliliğin ardından günün ritmi daha derin finansal konulara kayıyor. Ay'ın Oğlak alanına ilerlemesiyle birlikte bekleyen ödemeler, faturalar veya paylaşımlı kaynaklar gündemini belirleyebilir. 11. evindeki Neptün ile Ay karesi, arkadaş çevrenle olan para meselelerinde açık ve net olmanı gerektiriyor. Giderlerini kalem kalem yazıp gözden geçirmek bugün zihnini toparlamanı kolaylaştıracaktır.",
+   "motivation": "Açık hesap kafayı rahatlatır.",
+   "basis": "Ay 7. evden 8. eve geçiyor ve 11. evdeki Neptün ile kare açı yapıyor."
+  },
+  "yengec": {
+   "focus": "İkili Anlaşmalar",
+   "short": "İlişkilerinde somut beklentileri konuşmak taşları yerine oturtuyor.",
+   "text": "Rutin işleri tamamladıktan sonra günün ilerleyen saatlerinde karşındaki kişilerin tutumu önem kazanıyor. Ay'ın karşıt burcuna geçişiyle beraber partnerin veya çalışma ortağınla müşterek kararlar alabilirsin. Kariyer alanındaki Neptün ile oluşan kare açı, sabah saatlerinde mesleki konularda yanlış anlaşılmalara zemin hazırlayabilir; bu yüzden her sözü teyit et. Net, dürüst ve gerçekçi bir dil kurmak pürüzleri engeller.",
+   "motivation": "Açık söz sağlam zemin.",
+   "basis": "Ay 6. evden 7. eve geçiyor ve 10. evdeki Neptün ile kare açı yapıyor."
+  },
+  "aslan": {
+   "focus": "Çalışma Düzeni",
+   "short": "Masanı ve ajandanı toparlamak günün verimini belirgin biçimde artırıyor.",
+   "text": "Güne keyifli bir akışla başlasan da ilerleyen saatler seni daha sistemli olmaya çağırıyor. Ay'ın Oğlak burcuna adım atmasıyla günlük sorumluluklar ve bedensel sağlığın ön plana geçiyor. Burcundaki geri hareketteki Jüpiter ile Ay arasındaki üçgen açı, yeteneklerini doğru bir planla birleştirdiğinde sana moral katacak. Yarım kalan evrakları düzenlemek veya beslenme düzenini gözden geçirmek adına çok uygun bir zaman.",
+   "motivation": "Planlı emek gücünü büyütür.",
+   "basis": "Ay 5. evden 6. eve geçiyor ve 1. evdeki Jüpiter ile üçgen açı yapıyor."
+  },
+  "basak": {
+   "focus": "Yaratıcı Disiplin",
+   "short": "Hobilerine ve sevdiklerine vakit ayırırken disiplini elden bırakmıyorsun.",
+   "text": "Evdeki hareketliliğin ardından gün, seni daha üretken ve kendinden emin kılan bir alana taşıyor. Ay'ın Oğlak burcuna geçmesiyle birlikte kendini ifade etme arzun somut bir projeye dönüşebilir. Burcundaki Mars sana güçlü bir ataklık verirken, 8. evindeki Neptün ile Ay karesi harcamalarda sınırlarını korumanı fısıldıyor. Sevdiklerinle zaman geçirirken duygularını abartısız ama sağlam temellere oturtmayı seç.",
+   "motivation": "Özünü ortaya koymaktan çekinme.",
+   "basis": "Ay 4. evden 5. eve geçiyor ve 8. evdeki Neptün ile kare açı yapıyor."
+  },
+  "terazi": {
+   "focus": "Açık Beklentiler",
+   "short": "Karşılıklı konuşmalarda belirsiz ifadeleri netleştirerek ilerlemelisin.",
+   "text": "Günün ilk yarısında başkalarıyla kurduğun temaslarda yanlış anlaşılmalara zemin hazırlayan belirsiz sözler öne çıkabilir. Karşındaki kişilerin niyetini tahmin etmeye çalışmak yerine doğrudan sormak işini oldukça kolaylaştırır. Özellikle ortak yürütülen planlarda şartları açıkça konuşup netleştirmek sonradan yaşanabilecek karışıklıkları önler. Akşama doğru kendi kabuğuna çekilip dinlenmek zihnindeki fazlalıkları ayıklamana yardım edecektir.",
+   "motivation": "Net soru sisi dağıtır.",
+   "basis": "Ay ile Neptün arasındaki kare açı."
+  },
+  "akrep": {
+   "focus": "Sözleşmeler ve Yazışmalar",
+   "short": "Kelimelerini tartarak seçmek profesyonel adımlarını güçlendirecek.",
+   "text": "Gündemindeki harcamaları düzenledikten sonra zihinsel odaklanma gerektiren konulara yöneliyorsun. Ay'ın Oğlak burcuna intikali, resmi evraklar, yazışmalar ve yakın çevreyle olan temasları hızlandırıyor. 6. evindeki Neptün ile Ay arasındaki sert açı, iş ortamında gözden kaçabilecek detaylara karşı uyanık olmanı salık veriyor. Burcundaki Venüs ise nezaketini ve ikna gücünü koruduğun sürece kapıları rahatça açmanı sağlıyor.",
+   "motivation": "Özenli söz güven tazeler.",
+   "basis": "Ay 2. evden 3. eve geçiyor ve 6. evdeki Neptün ile kare açı yapıyor."
+  },
+  "yay": {
+   "focus": "Maddi Netlik",
+   "short": "Bütçeni somut verilere dayandırmak özgüvenini tazeleyecek adımlar getirir.",
+   "text": "Günün ilk saatlerindeki hareketli mizacın, Ay'ın burcundan çıkıp Oğlak'a geçmesiyle yerini hesap kitap işlerine bırakıyor. Kendi emeğini, yeteneklerini ve kazanç kapılarını daha ciddi bir gözle değerlendireceksin. 5. evindeki Neptün ile Ay'ın kurduğu kare açı, anlık heveslerle bütçeyi zorlamaman gerektiğine işaret ediyor. 9. evindeki Jüpiter üçgeni ise sağlam bir vizyonla ilerlediğinde imkanlarının genişleyeceğini hatırlatıyor.",
+   "motivation": "Zemini sağlam tutarak ilerle.",
+   "basis": "Ay 1. evden 2. eve geçiyor ve 9. evdeki Jüpiter ile üçgen açı yapıyor."
+  },
+  "oglak": {
+   "focus": "Kişisel Kararlılık",
+   "short": "Ay'ın burcuna gelişiyle ipleri eline alıp duruşunu sergiliyorsun.",
+   "text": "Günün ilk yarısındaki geri çekilme ihtiyacın, Ay'ın burcuna yerleşmesiyle birlikte yerini aktif bir kararlılığa devrediyor. Merkür ve Güneş'in de desteğiyle aklındaki planları görünür kılmak için kuvvetli bir zemin buluyorsun. 4. evindeki Neptün ile Ay karesi, aile içindeki belirsiz duyguların seni yavaşlatmasına izin vermemen gerektiğini söylüyor. Önceliklerini belirle ve ertelediğin kişisel başlangıçlara cesaretle adım at.",
+   "motivation": "Kendi rotanı kendin belirle.",
+   "basis": "Ay 12. evden 1. eve geçiyor ve 4. evdeki Neptün ile kare açı yapıyor."
+  },
+  "kova": {
+   "focus": "Zihinsel Arınma",
+   "short": "Geri planda kalıp planlarını gözden geçirmek sana berraklık sunuyor.",
+   "text": "Sosyal gruplardaki hareketliliğin ardından dinlenmeye ve iç sesini dinlemeye ihtiyaç duyabilirsin. Ay'ın Oğlak alanına ilerlemesi, biraz kalabalıktan uzaklaşıp stratejilerini tek başına olgunlaştırman için zemin oluşturuyor. 3. evindeki Neptün ile Ay arasındaki gergin açı, duyduğun her habere hemen inanmaman gerektiğini hatırlatıyor. Bugün enerjini dışarıya dağıtmak yerine yarım kalan işleri sessizce toparlamak sana çok daha faydalı olacaktır.",
+   "motivation": "Sessizlikte gücünü topla.",
+   "basis": "Ay 11. evden 12. eve geçiyor ve 3. evdeki Neptün ile kare açı yapıyor."
+  },
+  "balik": {
+   "focus": "Gelecek Planları",
+   "short": "Grup çalışmaları ve ortak idealler günün temposunu belirliyor.",
+   "text": "Mesleki koşturmacanın yoğunluğu hafiflerken, Ay'ın Oğlak burcuna geçmesiyle birlikte ekip projeleri ve sosyal hedefler öne çıkıyor. Çevrendeki güvenilir insanlarla bir araya gelerek somut tasarıları masaya yatırabilirsin. 2. evindeki Neptün ile Ay arasındaki kare açı, parasal konularda yanılgılara düşmemek için harcama planlarını yazılı yapmanı gerektiriyor. Akrep'teki Venüs sana inandığın ideallerde manevi bir direnç sağlıyor.",
+   "motivation": "Hedefe ortak akılla yürü.",
+   "basis": "Ay 10. evden 11. eve geçiyor ve 2. evdeki Neptün ile kare açı yapıyor."
+  }
+ }
+}
