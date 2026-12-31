@@ -1,0 +1,112 @@
+{
+ "date": "2027-01-07",
+ "generated_at": "2026-12-31T04:48:28+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 16°49'",
+   "Ay Oğlak'ta 11°41'",
+   "Merkür Oğlak'ta 20°14'",
+   "Venüs Yay'da 0°00'",
+   "Mars Başak'ta 10°21'",
+   "Jüpiter Aslan'da 25°59' ℞",
+   "Satürn Koç'ta 8°36'",
+   "Uranüs İkizler'de 2°07' ℞",
+   "Neptün Koç'ta 1°48'",
+   "Plüton Kova'da 4°32'"
+  ],
+  "events": [
+   "Bugün Yeniay (Oğlak burcunda) gerçekleşiyor.",
+   "Venüs bugün Yay'a geçiyor.",
+   "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Satürn arasında kare açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Yeniay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Kariyer Girişimleri",
+   "short": "Hedeflerinde somut adımlar atma vakti; sorumlulukları cesurca sırtlan.",
+   "text": "Tepedeki hedeflerin için yepyeni bir sayfa açılıyor. Gündelik işlerinde gösterdiğin titizlik, mesleki kararlarında sağlam adımlar atmanı kolaylaştıracak. Kendi sınırlarını çizerken aceleci tepkilerden kaçın; yapıcı bir tavırla ilerlemek sana saygınlık kazandırır. Bugün önemli bir projenin taslağını netleştirebilirsin.",
+   "motivation": "Sebatla atılan adım menzili yaklaştırır.",
+   "basis": "10. evinde gerçekleşen Oğlak Yeniayı, 6. evindeki Mars ile tam üçgen açı yapıyor."
+  },
+  "boga": {
+   "focus": "Yaşam Perspektifi",
+   "short": "Ufkunu açan fikirlere odaklan, yeteneklerini disiplinle somutlaştır.",
+   "text": "Geleceğe dair tasarılarını hayata geçirmek adına verimli bir zemin buluyorsun. Severek ilgilendiğin bir alana emek vermek, bakış açını derinleştirirken motivasyonunu da artıracaktır. İçsel kuşkulara takılmak yerine pratik çözümlere odaklan. İlgini çeken bir eğitim ya da seyahat fikrini plan dahilinde somutlaştırabilirsin.",
+   "motivation": "Öğrenme hevesi ufku berraklaştırır.",
+   "basis": "9. evindeki Oğlak Yeniayı, 5. evindeki Mars ile üçgen açı oluşturuyor."
+  },
+  "ikizler": {
+   "focus": "Ortak Kaynaklar",
+   "short": "Mali dengeleri gözden geçirip ikili ilişkilerde güven tazeleyebilirsin.",
+   "text": "Maddi paylaşımları ve bütçe ayrıntılarını netleştirmek için uygun koşullar altındasın. Ev içindeki pratik düzenlemeler, kafandaki yükü hafifletmeye doğrudan katkı sağlayacak. Karşındaki insanlarla kurduğun temasta dürüst ve doğrudan bir dil kullanman aradaki bağı kuvvetlendirir. Harcama ve tasarruf dengeni masaya yatır.",
+   "motivation": "Açık niyet ortaklığı güçlendirir.",
+   "basis": "8. evinde Yeniay gerçekleşirken, Venüs 7. evine geçiş yapıyor."
+  },
+  "yengec": {
+   "focus": "Sözleşmeler ve Ortaklık",
+   "short": "İlişkilerinde yeni bir dönem başlıyor; net konuşmak güven verir.",
+   "text": "Birlikte yürüttüğün işlerde ya da özel hayatında sağlam temeller atmak adına önemli bir eşiktesin. Düşüncelerini karşı tarafa aktarırken sergilediğin net ve yapıcı yaklaşım olası pürüzleri büyümeden çözer. Sorumlulukların ağırlığı seni yormasın, sınırlarını açıkça belirlemelisin. Bir iş birliğinin şartlarını bugün netliğe kavuştur.",
+   "motivation": "Dürüst diyalog bağı perçinler.",
+   "basis": "7. evinde gerçekleşen Oğlak Yeniayı, 3. evindeki Mars ile üçgen açı yapıyor."
+  },
+  "aslan": {
+   "focus": "Gündelik İntizam",
+   "short": "Çalışma ortamını düzene sokarak enerjini üretkenliğe dönüştür.",
+   "text": "İşlerini belirli bir sıraya koymak zihnini rahatlatacak ve verimini artıracaktır. Maddi konularda atacağın küçük ama tutarlı adımlar, günlük koşturmacanın getirdiği stresi azaltır. Keyif aldığın uğraşlara da zaman ayırarak dengeni korumayı unutma. Masanı toparlamak ya da rutinlerini güncellemek için iyi bir fırsat.",
+   "motivation": "Sıralı emek bereketi çoğaltır.",
+   "basis": "6. evindeki Oğlak Yeniayı, 2. evindeki Mars ile üçgen açıda."
+  },
+  "basak": {
+   "focus": "Yaratıcı Atılım",
+   "short": "Yeteneklerini ortaya koymaktan çekinme; gayretin karşılık buluyor.",
+   "text": "Kendini ifade etmek istediğin konularda güçlü bir kararlılık hissedebilirsin. Kişisel çaban ve özenin, başladığın işleri somut birer başarıya dönüştürmeni destekliyor. Paylaşımlı konularda gereksiz kaygılara kapılmak yerine elindeki işe odaklanmayı seçmelisin. Severek ürettiğin bir tasarıyı bugün görünür kıl.",
+   "motivation": "Kendine güvenin emeğine yansısın.",
+   "basis": "5. evindeki Oğlak Yeniayı, 1. evindeki Mars ile tam üçgen açı kuruyor."
+  },
+  "terazi": {
+   "focus": "Temel Düzenlemeler",
+   "short": "İç dünyanı ve yaşam alanını sadeleştirerek huzuru yakalayabilirsin.",
+   "text": "Yaşam alanındaki ihtiyaçları belirlemek ve kişisel alanını derleyip toplamak adına taze bir başlangıç yapabilirsin. Sessizce yürüttüğün hazırlıklar, zihnindeki karmaşayı dağıtmana yardımcı olacaktır. İkili temaslarda gerçekçi beklentiler koruyarak ilerlemek hayal kırıklığını önler. Evinde fazlalıklardan arınmak sana ferahlık verir.",
+   "motivation": "Sakin mekan zihne sığınaktır.",
+   "basis": "4. evinde Oğlak Yeniayı gerçekleşirken, Venüs 3. evine geçiş yapıyor."
+  },
+  "akrep": {
+   "focus": "Fikir Alışverişi",
+   "short": "Düşüncelerini kararlılıkla dile getir, yakın çevrenle bağını güçlendir.",
+   "text": "Zihnini meşgul eden konuları netleştirmek ve önemli yazışmaları halletmek için elverişli bir zemin var. Çevrendeki insanlarla iş birliği içinde olmak, projelerini daha hızlı yürütmeni sağlayacaktır. Günlük işlerin yoğunluğu seni yavaşlatmasın; planını adım adım uygula. Bekleyen bir görüşmeyi ertelemeden tamamlamalısın.",
+   "motivation": "Açık ifade engelleri siler.",
+   "basis": "3. evinde gerçekleşen Oğlak Yeniayı, 11. evindeki Mars ile üçgen açı yapıyor."
+  },
+  "yay": {
+   "focus": "Maddi Güvence",
+   "short": "Bütçeni akılcı yönet, kişisel çekiciliğini doğru hedeflere yönelt.",
+   "text": "Gelirlerini ve sahip olduklarını güvenceye almak adına ciddi kararlar alabilirsin. Mesleki alanda gösterdiğin istikrar, kazanç kapılarını daha sağlam kılmana destek veriyor. Kişisel enerjin tazelenirken, gereksiz heveslere kapılmadan bütçeni korumak en doğru yaklaşım olacaktır. Maddi bir hedef belirleyip ona sadık kal.",
+   "motivation": "Sağlam duruş kazancı pekiştirir.",
+   "basis": "Venüs burcuna adım atarken, 2. evinde Oğlak Yeniayı gerçekleşiyor."
+  },
+  "oglak": {
+   "focus": "Bireysel Başlangıç",
+   "short": "Tüm dikkatler üzerinde; hedeflerini kararlılıkla hayata geçir.",
+   "text": "Hayatında yepyeni bir sayfa aralanırken, ne istediğini çok daha iyi biliyorsun. İnandığın prensipler doğrultusunda göstereceğin gayret, seni arzuladığın noktaya adım adım taşıyacaktır. Ailevi ya da geçmişe dayalı meselelerin seni durdurmasına izin vermeden ileriye odaklan. Kendin için ertelediğin bir adımı bugün at.",
+   "motivation": "Kendi gücüne sadakatle bağlan.",
+   "basis": "1. evinde Yeniay gerçekleşirken, 9. evindeki Mars ile Ay arasında üçgen açı var."
+  },
+  "kova": {
+   "focus": "İçsel Yenilenme",
+   "short": "Zihnini yoran yükleri arkanda bırak; dostlukların değerini bil.",
+   "text": "Kendi içine dönüp önceliklerini yeniden tartmak için oldukça elverişli bir ortamdasın. Maddi ya da manevi paylaşımlarda yapıcı bir tutum sergilemek, içsel bir ferahlık kazanmanı sağlayacak. İletişimdeki sert yaklaşımlardan uzak durup dost meclislerinde fikir tazeleyebilirsin. Biraz dinlenmek ve planlarını gözden geçirmek iyi gelecektir.",
+   "motivation": "İçsel sükun berraklık bağışlar.",
+   "basis": "12. evinde gerçekleşen Oğlak Yeniayı, 8. evindeki Mars ile üçgen açı kuruyor."
+  },
+  "balik": {
+   "focus": "Topluluk Dinamikleri",
+   "short": "Bulunduğun çevrelerde taze başlangıçlar yaparken ortak adımlarla güç kazanacaksın.",
+   "text": "11. evinde gerçekleşen Oğlak Yeniayı, dahil olduğun çevrelerde ve arkadaşlık ilişkilerinde yepyeni bir sayfa açıyor. Partnerinin veya yakın bir dostunun yapıcı desteği, hedeflerini hayata geçirirken sana pratik bir hız kazandırabilir. Ancak parasal meselelerde Satürn'ün yarattığı temkini elden bırakmamalı, bütçeni aşan grup harcamalarına karşı sınırlarını baştan çizmelisin. Ortak ideallere sahip insanlarla bir araya gelip somut sorumluluklar üstlenmek moralini tazeleyecektir.",
+   "motivation": "Birlikte yürümek umudu yeşertir.",
+   "basis": "Oğlak burcundaki Yeniay 11. evinde doğarken Ay, 7. evindeki Mars ile üçgen açı kuruyor."
+  }
+ }
+}

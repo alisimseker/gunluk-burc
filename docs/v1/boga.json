@@ -1,32 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-30T19:58:14+03:00",
+ "updated": "2026-12-31T04:48:28+03:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "focus": "Gönül Bağı",
-   "short": "Sevdiğin uğraşlar ve ikili diyaloglar keyifli bir akış yakalıyor.",
-   "text": "Birlikte vakit geçirmekten hoşlandığın kişilerle planlar yapmak için oldukça elverişli bir gündesin. Yaratıcılık gerektiren bir projeyi partnerinle ya da güvendiğin biriyle paylaşmak aranızdaki bağı güçlendirebilir. Karşındakini incelikle dinlemek, dile getirilmemiş beklentileri anlamanı kolaylaştıracak. Sanatsal zevklerine vakit ayır.",
-   "motivation": "Gönülden nezaket bağı pekiştirir.",
-   "basis": "5. evindeki Ay ile 7. evindeki Venüs sekstil açı yapıyor.",
-   "sky_events": [
-    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 7°38'",
-    "Ay Başak'ta 20°12'",
-    "Merkür Oğlak'ta 5°42'",
-    "Venüs Akrep'te 20°53'",
-    "Mars Başak'ta 9°31'",
-    "Jüpiter Aslan'da 26°35' ℞",
-    "Satürn Koç'ta 8°14'",
-    "Uranüs İkizler'de 2°23' ℞",
-    "Neptün Koç'ta 1°41'",
-    "Plüton Kova'da 4°16'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-30",
    "focus": "Çalışma Temposu",
@@ -233,6 +209,33 @@
     "Uranüs İkizler'de 2°08' ℞",
     "Neptün Koç'ta 1°47'",
     "Plüton Kova'da 4°30'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-07",
+   "focus": "Yaşam Perspektifi",
+   "short": "Ufkunu açan fikirlere odaklan, yeteneklerini disiplinle somutlaştır.",
+   "text": "Geleceğe dair tasarılarını hayata geçirmek adına verimli bir zemin buluyorsun. Severek ilgilendiğin bir alana emek vermek, bakış açını derinleştirirken motivasyonunu da artıracaktır. İçsel kuşkulara takılmak yerine pratik çözümlere odaklan. İlgini çeken bir eğitim ya da seyahat fikrini plan dahilinde somutlaştırabilirsin.",
+   "motivation": "Öğrenme hevesi ufku berraklaştırır.",
+   "basis": "9. evindeki Oğlak Yeniayı, 5. evindeki Mars ile üçgen açı oluşturuyor.",
+   "sky_events": [
+    "Bugün Yeniay (Oğlak burcunda) gerçekleşiyor.",
+    "Venüs bugün Yay'a geçiyor.",
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 16°49'",
+    "Ay Oğlak'ta 11°41'",
+    "Merkür Oğlak'ta 20°14'",
+    "Venüs Yay'da 0°00'",
+    "Mars Başak'ta 10°21'",
+    "Jüpiter Aslan'da 25°59' ℞",
+    "Satürn Koç'ta 8°36'",
+    "Uranüs İkizler'de 2°07' ℞",
+    "Neptün Koç'ta 1°48'",
+    "Plüton Kova'da 4°32'"
    ],
    "moon_phase": "Yeniay"
   }

@@ -1,32 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-30T19:58:14+03:00",
+ "updated": "2026-12-31T04:48:28+03:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "focus": "Maddi Güvenlik",
-   "short": "Kendi bütçeni düzenlerken ailenden gelebilecek yapıcı destekleri fark et.",
-   "text": "Harcamalarını somut verilere dayanarak gözden geçirmek sana belirgin bir güven hissi kazandıracak. Evine değer katacak pratik alışverişler yapabilir, bütçeni sarsmadan konforunu artırmanın yollarını bulabilirsin. Sahip olduğun yetenekleri gelire dönüştürmek adına temkinli ama sağlam adımlar atma zamanı. Kendi hesabını bilerek ilerle.",
-   "motivation": "Hesabını bilen zeminini sağlamlaştırır.",
-   "basis": "2. evindeki Ay ile 4. evindeki Venüs arasında altmışlık açı var.",
-   "sky_events": [
-    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 7°38'",
-    "Ay Başak'ta 20°12'",
-    "Merkür Oğlak'ta 5°42'",
-    "Venüs Akrep'te 20°53'",
-    "Mars Başak'ta 9°31'",
-    "Jüpiter Aslan'da 26°35' ℞",
-    "Satürn Koç'ta 8°14'",
-    "Uranüs İkizler'de 2°23' ℞",
-    "Neptün Koç'ta 1°41'",
-    "Plüton Kova'da 4°16'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-30",
    "focus": "Fikir Dengesi",
@@ -233,6 +209,33 @@
     "Uranüs İkizler'de 2°08' ℞",
     "Neptün Koç'ta 1°47'",
     "Plüton Kova'da 4°30'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-07",
+   "focus": "Gündelik İntizam",
+   "short": "Çalışma ortamını düzene sokarak enerjini üretkenliğe dönüştür.",
+   "text": "İşlerini belirli bir sıraya koymak zihnini rahatlatacak ve verimini artıracaktır. Maddi konularda atacağın küçük ama tutarlı adımlar, günlük koşturmacanın getirdiği stresi azaltır. Keyif aldığın uğraşlara da zaman ayırarak dengeni korumayı unutma. Masanı toparlamak ya da rutinlerini güncellemek için iyi bir fırsat.",
+   "motivation": "Sıralı emek bereketi çoğaltır.",
+   "basis": "6. evindeki Oğlak Yeniayı, 2. evindeki Mars ile üçgen açıda.",
+   "sky_events": [
+    "Bugün Yeniay (Oğlak burcunda) gerçekleşiyor.",
+    "Venüs bugün Yay'a geçiyor.",
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 16°49'",
+    "Ay Oğlak'ta 11°41'",
+    "Merkür Oğlak'ta 20°14'",
+    "Venüs Yay'da 0°00'",
+    "Mars Başak'ta 10°21'",
+    "Jüpiter Aslan'da 25°59' ℞",
+    "Satürn Koç'ta 8°36'",
+    "Uranüs İkizler'de 2°07' ℞",
+    "Neptün Koç'ta 1°48'",
+    "Plüton Kova'da 4°32'"
    ],
    "moon_phase": "Yeniay"
   }

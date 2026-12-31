@@ -1,32 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-30T19:58:14+03:00",
+ "updated": "2026-12-31T04:48:28+03:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "focus": "Yaşam Alanı",
-   "short": "Ev ortamındaki düzenlemeler günlük yükünü gözle görülür şekilde azaltacak.",
-   "text": "Hane içinde uzun süredir ihmal ettiğin küçük tadilat veya düzenleme işlerini ele alabilirsin. Yaşam alanını ferahlatmak, çalışma temponu doğrudan hafifleterek zihnine nefes aldıracak. Aile fertleriyle kuracağın sakin iletişim, gün içinde karşılaşabileceğin ufak aksilikleri büyümeden çözecektir. Temiz ve düzenli bir alan yaratmaya odaklan.",
-   "motivation": "Yalın ortam zihne dinginliktir.",
-   "basis": "4. evindeki Ay ile 6. evindeki Venüs arasında altmışlık açı oluşuyor.",
-   "sky_events": [
-    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 7°38'",
-    "Ay Başak'ta 20°12'",
-    "Merkür Oğlak'ta 5°42'",
-    "Venüs Akrep'te 20°53'",
-    "Mars Başak'ta 9°31'",
-    "Jüpiter Aslan'da 26°35' ℞",
-    "Satürn Koç'ta 8°14'",
-    "Uranüs İkizler'de 2°23' ℞",
-    "Neptün Koç'ta 1°41'",
-    "Plüton Kova'da 4°16'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-30",
    "focus": "Yaratıcı Öncelikler",
@@ -233,6 +209,33 @@
     "Uranüs İkizler'de 2°08' ℞",
     "Neptün Koç'ta 1°47'",
     "Plüton Kova'da 4°30'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-07",
+   "focus": "Ortak Kaynaklar",
+   "short": "Mali dengeleri gözden geçirip ikili ilişkilerde güven tazeleyebilirsin.",
+   "text": "Maddi paylaşımları ve bütçe ayrıntılarını netleştirmek için uygun koşullar altındasın. Ev içindeki pratik düzenlemeler, kafandaki yükü hafifletmeye doğrudan katkı sağlayacak. Karşındaki insanlarla kurduğun temasta dürüst ve doğrudan bir dil kullanman aradaki bağı kuvvetlendirir. Harcama ve tasarruf dengeni masaya yatır.",
+   "motivation": "Açık niyet ortaklığı güçlendirir.",
+   "basis": "8. evinde Yeniay gerçekleşirken, Venüs 7. evine geçiş yapıyor.",
+   "sky_events": [
+    "Bugün Yeniay (Oğlak burcunda) gerçekleşiyor.",
+    "Venüs bugün Yay'a geçiyor.",
+    "Ay ile Mars arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında kare açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 16°49'",
+    "Ay Oğlak'ta 11°41'",
+    "Merkür Oğlak'ta 20°14'",
+    "Venüs Yay'da 0°00'",
+    "Mars Başak'ta 10°21'",
+    "Jüpiter Aslan'da 25°59' ℞",
+    "Satürn Koç'ta 8°36'",
+    "Uranüs İkizler'de 2°07' ℞",
+    "Neptün Koç'ta 1°48'",
+    "Plüton Kova'da 4°32'"
    ],
    "moon_phase": "Yeniay"
   }
