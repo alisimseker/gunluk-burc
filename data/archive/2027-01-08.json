@@ -1,0 +1,107 @@
+{
+ "date": "2027-01-08",
+ "generated_at": "2027-01-01T04:58:07+03:00",
+ "model": "gemini-3.6-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 17°50'",
+   "Ay Oğlak'ta 23°30'",
+   "Merkür Oğlak'ta 21°53'",
+   "Venüs Yay'da 1°02'",
+   "Mars Başak'ta 10°23'",
+   "Jüpiter Aslan'da 25°54' ℞",
+   "Satürn Koç'ta 8°39'",
+   "Uranüs İkizler'de 2°05' ℞",
+   "Neptün Koç'ta 1°49'",
+   "Plüton Kova'da 4°34'"
+  ],
+  "events": [],
+  "moon_phase": "Yeniay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Sorumluluk Düzenlemesi",
+   "short": "İş odaklı görüşmelerde net ve gerçekçi kalmak elini güçlendirecek.",
+   "text": "İş hayatında veya uzun vadeli hedeflerinde zihnini kurcalayan konuları netleştirmek adına uygun bir gün. Üstlerinle ya da sorumluluk üstlendiğin kişilerle yapacağın konuşmalarda somut veriler sunmak elini güçlendirir. Bugün planlarını kağıda dökmek, adımlarını görünür kılacaktır. Günlük koşturmacada detaylara takılmadan büyük resmi çizmeye gayret et.",
+   "motivation": "Somut adımlar rotayı netleştirir.",
+   "basis": "Ay 10. evinde Merkür ile kavuşuyor."
+  },
+  "boga": {
+   "focus": "Zihinsel Genişleme",
+   "short": "Yeni fikirlerini somut detaylarla planlayarak adımlarını sağlam atabilirsin.",
+   "text": "Uzun süredir zihnini meşgul eden bir eğitimi, seyahati ya da hukuki konuyu yeniden ele alabilirsin. Düşüncelerini mantık çerçevesinde ifade etmek, çevrendekilerle ortak paydada buluşmanı kolaylaştırır. Yeni fikirleri projelendirirken somut kanıtlardan destek almak faydalı olur. Zihnini yoran belirsizlikleri net kararlarla netleştirme vaktindesin.",
+   "motivation": "Bilginin gücü zemini sağlamlaştırır.",
+   "basis": "Ay 9. evinde Merkür ile kavuşum yapıyor."
+  },
+  "ikizler": {
+   "focus": "Anlaşma ve Denge",
+   "short": "İlişkilerde gelişen beklenmedik durumları soğukkanlılıkla yönetebilirsin.",
+   "text": "Ortaklaşa işlerde veya özel ilişkinde beklenmedik fikir ayrılıkları gündeme gelebilir. Karşındaki kişinin ani tepkileri karşında sakin kalmak, olayları büyümeden çözmeni sağlar. Beklentilerini esnek tutmak zihnini rahatlatacaktır. Diyalog kurarken yapıcı bir dil seçmek ilişkilerdeki gerilimi yatıştırır.",
+   "motivation": "Esnek zihin dengeli bağlar kurar.",
+   "basis": "Venüs 7. evinde Uranüs ile karşıt konumda."
+  },
+  "yengec": {
+   "focus": "Ortak Diyalog",
+   "short": "İlişkilerde net konuşmak ve detayları netleştirmek güven tazeler.",
+   "text": "Partnerinle ya da iş ortaklarınla net diyaloglar kurabileceğin bir atmosfer var. Kafandaki soru işaretlerini açıkça dile getirmek, karşılıklı güveni sağlamlaştırır. Birlikte karar alırken somut ve ölçülebilir hedefler koymak fayda getirecek. Karşı tarafın beklentilerini dikkatle dinlemek ortak paydayı büyütür.",
+   "motivation": "Berrak iletişim güveni büyütür.",
+   "basis": "Ay 7. evinde Merkür ile kavuşumda."
+  },
+  "aslan": {
+   "focus": "Günlük Düzen",
+   "short": "Çalışma temponu sıraya koymak zihnindeki yükü belirgin şekilde hafifletir.",
+   "text": "Masandaki işleri ve yapılacaklar listenizi düzenlemek için zihinsel odaklanman yüksek. Çalışma ortamında planlı ilerlemek panik havasını tamamen dağıtır. Günlük alışkanlıklarına pratik yenilikler eklemek sana vakit kazandıracaktır. Küçük görevleri tamamladıkça günün verimi hissedilir şekilde artar.",
+   "motivation": "Yöntemli çalışmak verimi katlar.",
+   "basis": "Ay 6. evinde Merkür ile kavuşumda."
+  },
+  "basak": {
+   "focus": "Yaratıcı Disiplin",
+   "short": "İlham aldığın konuları disiplinli bir planla somutlaştırabilirsin.",
+   "text": "Yeteneklerini ve hobilerini ciddiyetle ele almak isteyeceğin bir gündesin. Projelerini disiplinli bir süzgeçten geçirmek, somut çıktılar almanızı kolaylaştırır. Çocuklarla ya da sevdiklerinle yapacağın planlarda net ifadeler seçmeye özen göster. İçindeki üretken gücü gerçekçi adımlarla dışarı aktarabilirsin.",
+   "motivation": "Disiplin yeteneği kalıcı kılar.",
+   "basis": "Ay 5. evinde Merkür ile kavuşumda."
+  },
+  "terazi": {
+   "focus": "Empatik İletişim",
+   "short": "Sohbetlerinde sergileyeceğin anlayışlı dil ilişkilerine derinlik katar.",
+   "text": "İletişim dilinde empati ve zarafet ön plana çıkıyor. Yakın çevrenle yapacağın sohbetlerde sezgilerin sana doğru yolu gösterebilir. Kardeşler veya komşularla olan ilişkilerde uzlaşmacı bir tavır sergilemek iç huzurunu korur. Sanatsal ya da ilham gerektiren konulara vakit ayırmak sana çok iyi gelecektir.",
+   "motivation": "Anlayışlı kelimeler kalplere dokunur.",
+   "basis": "Venüs 3. evinde Neptün ile üçgen açıda."
+  },
+  "akrep": {
+   "focus": "Net İletişim",
+   "short": "Yazışma ve konuşmalarında net kalmak işlerini hızla sonuçlandırır.",
+   "text": "Düşüncelerini toparlamak, maillerini ve evraklarını düzenlemek için verimli bir gün. Yakın çevrenle net ve somut mesajlaşmalar gerçekleştirebilirsin. Bir konuyu öğrenmek ya da analiz etmek istediğinde dikkatin oldukça keskin. Sözlerini açık ifade ederek yanlış anlamaların önüne rahatlıkla geçebilirsin.",
+   "motivation": "Net kelam belirsizliği yok eder.",
+   "basis": "Ay 3. evinde Merkür ile kavuşum yapıyor."
+  },
+  "yay": {
+   "focus": "Kişisel Denge",
+   "short": "Ani kararlar yerine sakin kalarak duruşunu koruman faydalı olur.",
+   "text": "Kendi isteklerin ile başkalarının beklentileri arasında beklenmedik gerilimler doğabilir. İmajında veya duruşunda ani değişiklikler yapmak yerine dengeli kalmak avantaj sağlar. İlişkilerde fevri çıkışlardan kaçınarak serinkanlı bir yaklaşım benimsemelisin. Kendi çizgini korurken esnek olmayı ihmal etme.",
+   "motivation": "Soğukkanlı tavır gücü korur.",
+   "basis": "Venüs 1. evinde Uranüs ile karşıt açıda."
+  },
+  "oglak": {
+   "focus": "Kişisel Kararlılık",
+   "short": "Kendini ifade ederken sergilediğin netlik yolunu belirginleştirir.",
+   "text": "Kendini ifade etme gücün ve zihinsel berraklığın oldukça yüksek. Almak istediğin kararları çevrendekilere mantıklı gerekçelerle aktarabilirsin. Kendi hedeflerini gözden geçirip adımlarını sıraya koymak sana büyük bir kontrol hissi verir. Duruşundaki kararlılık işlerini kolayca yürütmeni sağlar.",
+   "motivation": "Kararlı duruş güven tazeler.",
+   "basis": "Ay 1. evinde Merkür ile kavuşuyor."
+  },
+  "kova": {
+   "focus": "Sosyal Uyum",
+   "short": "Dostlarınla kurduğun samimi bağlar zihinsel ferahlık getirecek.",
+   "text": "Arkadaş çevrenden gelen samimi öneriler iç dünyanda güzel bir ferahlık yaratabilir. Geleceğe dair hayallerini güvendiğin insanlarla paylaşmak ilham verici olacaktır. Kalabalık gruplar içinde empatik ve yardımsever tavrın öne çıkıyor. Birlikte hayal kurarken pratik detayları da gözden kaçırmamaya çalış.",
+   "motivation": "İçten bağlar umudu büyütür.",
+   "basis": "Venüs 11. evinde Neptün ile üçgen açıda."
+  },
+  "balik": {
+   "focus": "Gruba Katkı",
+   "short": "Sosyal projelerde mantıklı fikirlerinle çevrene yön verebilirsin.",
+   "text": "Dahil olduğun gruplarda veya projelerde mantıklı önerilerinle öne çıkabilirsin. Geleceğe dönük hedeflerini arkadaşlarınla istişare etmek ufkunu aydınlatır. Ortak amaca hizmet eden organizasyonlarda somut görevler üstlenmek yararlı olur. Paylaşılan fikirleri yapılandırarak eyleme dönüştürebilirsin.",
+   "motivation": "Ortak akıl hedefe yaklaştırır.",
+   "basis": "Ay 11. evinde Merkür ile kavuşumda."
+  }
+ }
+}

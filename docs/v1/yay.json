@@ -1,38 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2026-12-31T20:08:57+03:00",
+ "updated": "2027-01-01T04:58:07+03:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "focus": "Sosyal Seçicilik",
-   "short": "Arkadaş çevrende seni yoran beklentileri ayıklayabilirsin.",
-   "text": "Dostluk ilişkilerinde adalet ve denge arayışın bugün belirginleşiyor. Sosyal planlarla maddi durumun arasındaki dengeyi kaçırmamak için ölçülü hareket etmende yarar var. Terazi burcundaki Son Dördün, enerjini tüketen ortamlardan uzaklaşman adına iyi bir fırsattır. Gerçekten yanında olmasını istediğin kişilere odaklanmak sana zaman kazandırır.",
-   "motivation": "Seçici dostluk güven inşa eder.",
-   "basis": "Ay 11. evinde Terazi Son Dördün fazında bulunuyor.",
-   "sky_events": [
-    "Bugün Son Dördün (Terazi burcunda) gerçekleşiyor.",
-    "Ay bugün Terazi'ye geçiyor.",
-    "Güneş ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 8°39'",
-    "Ay Terazi'de 3°37'",
-    "Merkür Oğlak'ta 7°18'",
-    "Venüs Akrep'te 21°52'",
-    "Mars Başak'ta 9°40'",
-    "Jüpiter Aslan'da 26°32' ℞",
-    "Satürn Koç'ta 8°16'",
-    "Uranüs İkizler'de 2°21' ℞",
-    "Neptün Koç'ta 1°42'",
-    "Plüton Kova'da 4°18'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-31",
    "focus": "Kariyer Kazanımları",
@@ -236,6 +206,28 @@
     "Uranüs İkizler'de 2°07' ℞",
     "Neptün Koç'ta 1°48'",
     "Plüton Kova'da 4°32'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-08",
+   "focus": "Kişisel Denge",
+   "short": "Ani kararlar yerine sakin kalarak duruşunu koruman faydalı olur.",
+   "text": "Kendi isteklerin ile başkalarının beklentileri arasında beklenmedik gerilimler doğabilir. İmajında veya duruşunda ani değişiklikler yapmak yerine dengeli kalmak avantaj sağlar. İlişkilerde fevri çıkışlardan kaçınarak serinkanlı bir yaklaşım benimsemelisin. Kendi çizgini korurken esnek olmayı ihmal etme.",
+   "motivation": "Soğukkanlı tavır gücü korur.",
+   "basis": "Venüs 1. evinde Uranüs ile karşıt açıda.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 17°50'",
+    "Ay Oğlak'ta 23°30'",
+    "Merkür Oğlak'ta 21°53'",
+    "Venüs Yay'da 1°02'",
+    "Mars Başak'ta 10°23'",
+    "Jüpiter Aslan'da 25°54' ℞",
+    "Satürn Koç'ta 8°39'",
+    "Uranüs İkizler'de 2°05' ℞",
+    "Neptün Koç'ta 1°49'",
+    "Plüton Kova'da 4°34'"
    ],
    "moon_phase": "Yeniay"
   }

@@ -1,38 +1,8 @@
 {
  "sign": "terazi",
  "name": "Terazi",
- "updated": "2026-12-31T20:08:57+03:00",
+ "updated": "2027-01-01T04:58:07+03:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "focus": "Kişisel Sadeleşme",
-   "short": "Kendi isteklerinle başkalarının talepleri arasında sınır çizmelisin.",
-   "text": "Burcunda gerçekleşen Son Dördün, omuzlarındaki fazla yükleri silkip atmak için net bir çağrı yapıyor. Ailevi sorumluluklar veya geçmiş meseleler seni yorsa da kendi merkezinde kalmayı başarabilirsin. Plüton ve Uranüs ile Ay'ın kurduğu uyumlu açılar, yenilikçi kararlar almanı destekliyor. İkili temaslarda sınırlarını kibarca belirlemek iç huzurunu koruyacaktır.",
-   "motivation": "Kendi dengen en kıymetli hazinendir.",
-   "basis": "Ay burcunda Son Dördün fazında olup 4. evdeki Güneş ile kare açı yapıyor.",
-   "sky_events": [
-    "Bugün Son Dördün (Terazi burcunda) gerçekleşiyor.",
-    "Ay bugün Terazi'ye geçiyor.",
-    "Güneş ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 8°39'",
-    "Ay Terazi'de 3°37'",
-    "Merkür Oğlak'ta 7°18'",
-    "Venüs Akrep'te 21°52'",
-    "Mars Başak'ta 9°40'",
-    "Jüpiter Aslan'da 26°32' ℞",
-    "Satürn Koç'ta 8°16'",
-    "Uranüs İkizler'de 2°21' ℞",
-    "Neptün Koç'ta 1°42'",
-    "Plüton Kova'da 4°18'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-31",
    "focus": "İçsel Toparlanma",
@@ -236,6 +206,28 @@
     "Uranüs İkizler'de 2°07' ℞",
     "Neptün Koç'ta 1°48'",
     "Plüton Kova'da 4°32'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-08",
+   "focus": "Empatik İletişim",
+   "short": "Sohbetlerinde sergileyeceğin anlayışlı dil ilişkilerine derinlik katar.",
+   "text": "İletişim dilinde empati ve zarafet ön plana çıkıyor. Yakın çevrenle yapacağın sohbetlerde sezgilerin sana doğru yolu gösterebilir. Kardeşler veya komşularla olan ilişkilerde uzlaşmacı bir tavır sergilemek iç huzurunu korur. Sanatsal ya da ilham gerektiren konulara vakit ayırmak sana çok iyi gelecektir.",
+   "motivation": "Anlayışlı kelimeler kalplere dokunur.",
+   "basis": "Venüs 3. evinde Neptün ile üçgen açıda.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 17°50'",
+    "Ay Oğlak'ta 23°30'",
+    "Merkür Oğlak'ta 21°53'",
+    "Venüs Yay'da 1°02'",
+    "Mars Başak'ta 10°23'",
+    "Jüpiter Aslan'da 25°54' ℞",
+    "Satürn Koç'ta 8°39'",
+    "Uranüs İkizler'de 2°05' ℞",
+    "Neptün Koç'ta 1°49'",
+    "Plüton Kova'da 4°34'"
    ],
    "moon_phase": "Yeniay"
   }

@@ -1,38 +1,8 @@
 {
  "sign": "boga",
  "name": "Boğa",
- "updated": "2026-12-31T20:08:57+03:00",
+ "updated": "2027-01-01T04:58:07+03:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "focus": "Çalışma Temposu",
-   "short": "Gündelik işlerinde sadeleşmeye giderek zihnini toparlayabilirsin.",
-   "text": "Çalışma ortamındaki detayları toparlamak ve ertelediğin işleri bitirmek için uygun bir gün. Uzun vadeli tasarılarınla gündelik görevlerin çatıştığı anlarda adımlarını bölerek ilerle. Terazi burcuna geçen Ay, iş arkadaşlarınla arandaki pürüzleri diplomatik bir tavırla çözmene imkan tanıyor. Sağlığını ve dinlenme saatlerini ihmal etmeden programına sadık kal.",
-   "motivation": "Ölçülü adımlar yükü hafifletir.",
-   "basis": "Ay 6. evinde ilerlerken 9. evdeki Merkür ile kare açı yapıyor.",
-   "sky_events": [
-    "Bugün Son Dördün (Terazi burcunda) gerçekleşiyor.",
-    "Ay bugün Terazi'ye geçiyor.",
-    "Güneş ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 8°39'",
-    "Ay Terazi'de 3°37'",
-    "Merkür Oğlak'ta 7°18'",
-    "Venüs Akrep'te 21°52'",
-    "Mars Başak'ta 9°40'",
-    "Jüpiter Aslan'da 26°32' ℞",
-    "Satürn Koç'ta 8°16'",
-    "Uranüs İkizler'de 2°21' ℞",
-    "Neptün Koç'ta 1°42'",
-    "Plüton Kova'da 4°18'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-31",
    "focus": "Zihinsel Projeler",
@@ -236,6 +206,28 @@
     "Uranüs İkizler'de 2°07' ℞",
     "Neptün Koç'ta 1°48'",
     "Plüton Kova'da 4°32'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-08",
+   "focus": "Zihinsel Genişleme",
+   "short": "Yeni fikirlerini somut detaylarla planlayarak adımlarını sağlam atabilirsin.",
+   "text": "Uzun süredir zihnini meşgul eden bir eğitimi, seyahati ya da hukuki konuyu yeniden ele alabilirsin. Düşüncelerini mantık çerçevesinde ifade etmek, çevrendekilerle ortak paydada buluşmanı kolaylaştırır. Yeni fikirleri projelendirirken somut kanıtlardan destek almak faydalı olur. Zihnini yoran belirsizlikleri net kararlarla netleştirme vaktindesin.",
+   "motivation": "Bilginin gücü zemini sağlamlaştırır.",
+   "basis": "Ay 9. evinde Merkür ile kavuşum yapıyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 17°50'",
+    "Ay Oğlak'ta 23°30'",
+    "Merkür Oğlak'ta 21°53'",
+    "Venüs Yay'da 1°02'",
+    "Mars Başak'ta 10°23'",
+    "Jüpiter Aslan'da 25°54' ℞",
+    "Satürn Koç'ta 8°39'",
+    "Uranüs İkizler'de 2°05' ℞",
+    "Neptün Koç'ta 1°49'",
+    "Plüton Kova'da 4°34'"
    ],
    "moon_phase": "Yeniay"
   }

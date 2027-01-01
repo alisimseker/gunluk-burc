@@ -1,38 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2026-12-31T20:08:57+03:00",
+ "updated": "2027-01-01T04:58:07+03:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "focus": "Karşılıklı Beklentiler",
-   "short": "İkili ilişkilerinde adil bir denge kurmak işlerini kolaylaştıracak.",
-   "text": "Karşındaki insanlarla uzlaşmaya varmak bugün önceliğin haline gelebilir. Kariyerindeki yoğun sorumluluklar ile bireysel hedeflerin arasında sıkışmış hissettiğinde, ortak bir dille konuşmayı dene. Terazi burcundaki Son Dördün, gereksiz iddialaşmaları bırakıp uzlaşma zemini araman gerektiğini fısıldıyor. Profesyonel talepleri karşılarken nezaketi elden bırakmamak sana alan kazandıracaktır.",
-   "motivation": "Dengeyi gözeten bağlar güçlenir.",
-   "basis": "Terazi burcundaki Son Dördün 7. evinde gerçekleşirken Güneş ve Satürn karesi devrede.",
-   "sky_events": [
-    "Bugün Son Dördün (Terazi burcunda) gerçekleşiyor.",
-    "Ay bugün Terazi'ye geçiyor.",
-    "Güneş ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 8°39'",
-    "Ay Terazi'de 3°37'",
-    "Merkür Oğlak'ta 7°18'",
-    "Venüs Akrep'te 21°52'",
-    "Mars Başak'ta 9°40'",
-    "Jüpiter Aslan'da 26°32' ℞",
-    "Satürn Koç'ta 8°16'",
-    "Uranüs İkizler'de 2°21' ℞",
-    "Neptün Koç'ta 1°42'",
-    "Plüton Kova'da 4°18'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-31",
    "focus": "Görev Dağılımı",
@@ -236,6 +206,28 @@
     "Uranüs İkizler'de 2°07' ℞",
     "Neptün Koç'ta 1°48'",
     "Plüton Kova'da 4°32'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-08",
+   "focus": "Sorumluluk Düzenlemesi",
+   "short": "İş odaklı görüşmelerde net ve gerçekçi kalmak elini güçlendirecek.",
+   "text": "İş hayatında veya uzun vadeli hedeflerinde zihnini kurcalayan konuları netleştirmek adına uygun bir gün. Üstlerinle ya da sorumluluk üstlendiğin kişilerle yapacağın konuşmalarda somut veriler sunmak elini güçlendirir. Bugün planlarını kağıda dökmek, adımlarını görünür kılacaktır. Günlük koşturmacada detaylara takılmadan büyük resmi çizmeye gayret et.",
+   "motivation": "Somut adımlar rotayı netleştirir.",
+   "basis": "Ay 10. evinde Merkür ile kavuşuyor.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 17°50'",
+    "Ay Oğlak'ta 23°30'",
+    "Merkür Oğlak'ta 21°53'",
+    "Venüs Yay'da 1°02'",
+    "Mars Başak'ta 10°23'",
+    "Jüpiter Aslan'da 25°54' ℞",
+    "Satürn Koç'ta 8°39'",
+    "Uranüs İkizler'de 2°05' ℞",
+    "Neptün Koç'ta 1°49'",
+    "Plüton Kova'da 4°34'"
    ],
    "moon_phase": "Yeniay"
   }

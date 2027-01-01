@@ -1,38 +1,8 @@
 {
  "sign": "ikizler",
  "name": "İkizler",
- "updated": "2026-12-31T20:08:57+03:00",
+ "updated": "2027-01-01T04:58:07+03:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "focus": "Yaratıcı Öncelikler",
-   "short": "Kendine keyif veren konulara odaklanarak zihnini ferahlatabilirsin.",
-   "text": "Sosyal hedeflerin ve mali sorumlulukların getirdiği ağırlığı, keyif aldığın uğraşlara vakit ayırarak dengeleyebilirsin. Terazi burcundaki Son Dördün, duygusal beklentilerini sadeleştirmen için bir fırsat sunuyor. Burcundaki Uranüs ile Ay arasındaki uyum, beklenmedik yaratıcı çözümler üretmeni kolaylaştıracak. Maddi planlarını gözden geçirirken sezgilerine de kulak ver.",
-   "motivation": "Ferah zihin doğruyu tartar.",
-   "basis": "Ay 5. evinde yer alırken 1. evindeki Uranüs ile üçgen açı kuruyor.",
-   "sky_events": [
-    "Bugün Son Dördün (Terazi burcunda) gerçekleşiyor.",
-    "Ay bugün Terazi'ye geçiyor.",
-    "Güneş ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 8°39'",
-    "Ay Terazi'de 3°37'",
-    "Merkür Oğlak'ta 7°18'",
-    "Venüs Akrep'te 21°52'",
-    "Mars Başak'ta 9°40'",
-    "Jüpiter Aslan'da 26°32' ℞",
-    "Satürn Koç'ta 8°16'",
-    "Uranüs İkizler'de 2°21' ℞",
-    "Neptün Koç'ta 1°42'",
-    "Plüton Kova'da 4°18'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-31",
    "focus": "Hane Düzenlemesi",
@@ -236,6 +206,28 @@
     "Uranüs İkizler'de 2°07' ℞",
     "Neptün Koç'ta 1°48'",
     "Plüton Kova'da 4°32'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-08",
+   "focus": "Anlaşma ve Denge",
+   "short": "İlişkilerde gelişen beklenmedik durumları soğukkanlılıkla yönetebilirsin.",
+   "text": "Ortaklaşa işlerde veya özel ilişkinde beklenmedik fikir ayrılıkları gündeme gelebilir. Karşındaki kişinin ani tepkileri karşında sakin kalmak, olayları büyümeden çözmeni sağlar. Beklentilerini esnek tutmak zihnini rahatlatacaktır. Diyalog kurarken yapıcı bir dil seçmek ilişkilerdeki gerilimi yatıştırır.",
+   "motivation": "Esnek zihin dengeli bağlar kurar.",
+   "basis": "Venüs 7. evinde Uranüs ile karşıt konumda.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 17°50'",
+    "Ay Oğlak'ta 23°30'",
+    "Merkür Oğlak'ta 21°53'",
+    "Venüs Yay'da 1°02'",
+    "Mars Başak'ta 10°23'",
+    "Jüpiter Aslan'da 25°54' ℞",
+    "Satürn Koç'ta 8°39'",
+    "Uranüs İkizler'de 2°05' ℞",
+    "Neptün Koç'ta 1°49'",
+    "Plüton Kova'da 4°34'"
    ],
    "moon_phase": "Yeniay"
   }

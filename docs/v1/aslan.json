@@ -1,38 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2026-12-31T20:08:57+03:00",
+ "updated": "2027-01-01T04:58:07+03:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "focus": "Fikir Dengesi",
-   "short": "Görüşmelerinde sakin ve adil kalarak işleri yoluna koyabilirsin.",
-   "text": "Günlük koşturmaca sırasında çevrendekilerle kurduğun diyaloglarda dengeyi korumaya gayret et. Üzerindeki iş yükü konuşmalarına gerginlik yansıtmasın; kelimelerini özenle seçmek fayda sağlar. Terazi burcuna geçen Ay, yakınlarınla arandaki iletişimi yumuşatman için destek veriyor. Önemli bir karara varmadan önce farklı fikirleri tarafsızca dinlemeyi dene.",
-   "motivation": "Yumuşak üslup mesafeleri kısaltır.",
-   "basis": "Ay 3. evinde ilerlerken 6. evdeki Merkür ile kare açı yapıyor.",
-   "sky_events": [
-    "Bugün Son Dördün (Terazi burcunda) gerçekleşiyor.",
-    "Ay bugün Terazi'ye geçiyor.",
-    "Güneş ile Satürn arasında kare açısı bugün tam oluyor.",
-    "Ay ile Plüton arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
-    "Ay ile Merkür arasında kare açısı bugün tam oluyor.",
-    "Güneş ile Ay arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 8°39'",
-    "Ay Terazi'de 3°37'",
-    "Merkür Oğlak'ta 7°18'",
-    "Venüs Akrep'te 21°52'",
-    "Mars Başak'ta 9°40'",
-    "Jüpiter Aslan'da 26°32' ℞",
-    "Satürn Koç'ta 8°16'",
-    "Uranüs İkizler'de 2°21' ℞",
-    "Neptün Koç'ta 1°42'",
-    "Plüton Kova'da 4°18'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2026-12-31",
    "focus": "Bütçe ve Emek",
@@ -236,6 +206,28 @@
     "Uranüs İkizler'de 2°07' ℞",
     "Neptün Koç'ta 1°48'",
     "Plüton Kova'da 4°32'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-08",
+   "focus": "Günlük Düzen",
+   "short": "Çalışma temponu sıraya koymak zihnindeki yükü belirgin şekilde hafifletir.",
+   "text": "Masandaki işleri ve yapılacaklar listenizi düzenlemek için zihinsel odaklanman yüksek. Çalışma ortamında planlı ilerlemek panik havasını tamamen dağıtır. Günlük alışkanlıklarına pratik yenilikler eklemek sana vakit kazandıracaktır. Küçük görevleri tamamladıkça günün verimi hissedilir şekilde artar.",
+   "motivation": "Yöntemli çalışmak verimi katlar.",
+   "basis": "Ay 6. evinde Merkür ile kavuşumda.",
+   "sky_events": [],
+   "sky_summary": [
+    "Güneş Oğlak'ta 17°50'",
+    "Ay Oğlak'ta 23°30'",
+    "Merkür Oğlak'ta 21°53'",
+    "Venüs Yay'da 1°02'",
+    "Mars Başak'ta 10°23'",
+    "Jüpiter Aslan'da 25°54' ℞",
+    "Satürn Koç'ta 8°39'",
+    "Uranüs İkizler'de 2°05' ℞",
+    "Neptün Koç'ta 1°49'",
+    "Plüton Kova'da 4°34'"
    ],
    "moon_phase": "Yeniay"
   }
