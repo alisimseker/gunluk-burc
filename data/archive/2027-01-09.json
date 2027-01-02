@@ -1,0 +1,114 @@
+{
+ "date": "2027-01-09",
+ "generated_at": "2027-01-02T05:06:31+03:00",
+ "model": "gemini-3.8-flash",
+ "sky": {
+  "summary": [
+   "Güneş Oğlak'ta 18°51'",
+   "Ay Kova'da 5°20'",
+   "Merkür Oğlak'ta 23°32'",
+   "Venüs Yay'da 2°06'",
+   "Mars Başak'ta 10°25'",
+   "Jüpiter Aslan'da 25°49' ℞",
+   "Satürn Koç'ta 8°42'",
+   "Uranüs İkizler'de 2°04' ℞",
+   "Neptün Koç'ta 1°49'",
+   "Plüton Kova'da 4°36'"
+  ],
+  "events": [
+   "Ay bugün Kova'ya geçiyor.",
+   "Venüs ile Neptün arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+   "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
+   "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+   "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+  ],
+  "moon_phase": "Yeniay"
+ },
+ "signs": {
+  "koc": {
+   "focus": "Grup Çalışmaları",
+   "short": "Arkadaş grubunla fikir alışverişi yapmak hedeflerini berraklaştırabilir.",
+   "text": "Sosyal çevrenle kurduğun bağlar günün akışını hareketlendiriyor. Ay'ın Kova burcuna gelişiyle beraber, dost meclislerinde yeni projeler tartışabilirsin. Kendi burcundaki Satürn'den destek alan bu yerleşim, hayallerini gerçekçi temellere oturtman için zemin hazırlıyor. Bencil davranmak yerine ortak çıkarları gözetmek sana güç kazandıracaktır.",
+   "motivation": "Fikrini cesaretle topluluğa aç.",
+   "basis": "Ay'ın 11. evde Kova'da bulunup Koç'taki Satürn ile sekstil açı kurması."
+  },
+  "boga": {
+   "focus": "Mesleki Rota",
+   "short": "İş hayatında yenilikçi yaklaşımlar sergilemek sana alan açacaktır.",
+   "text": "Göz önünde olduğun iş ortamında özgün fikirlerinle öne çıkabileceğin bir gündesin. Kova burcundaki Ay'ın Uranüs ile kurduğu üçgen bağ, kariyerinde alışılmışın dışına çıkmanı kolaylaştırıyor. Rutin yöntemlerde ısrarcı olmak yerine teknolojiyi veya yeni yöntemleri denemek işlerini hafifletebilir. Üstlendiğin sorumlulukları net adımlarla yönetmeye odaklan.",
+   "motivation": "Üretkenliğini mesleğine güvenle yansıt.",
+   "basis": "Ay'ın 10. evde Kova'da bulunup 2. evdeki Uranüs ile üçgen açı oluşturması."
+  },
+  "ikizler": {
+   "focus": "Ufuk Turu",
+   "short": "Öğrenmeye açık duruşun, yeni yolları kolaylıkla keşfetmeni sağlar.",
+   "text": "Zihnin genişlemeye ve yeni bilgiler edinmeye oldukça hevesli. Ay'ın Kova burcundaki konumu, burcundaki Uranüs ile el ele vererek ezberlerini bozmana imkan tanıyor. Yabancılarla yapılacak görüşmeler ya da akademik konular günün ana gündemini oluşturabilir. Fikirlerini karşı tarafa dayatmadan, karşılıklı anlayışla paylaşmak ilişkilerine tazelik katacaktır.",
+   "motivation": "Zihnini kalıpların ötesine taşı.",
+   "basis": "Ay'ın 9. evde Kova'da ilerleyip 1. evdeki Uranüs ile üçgen açı yapması."
+  },
+  "yengec": {
+   "focus": "Maddi Dengeler",
+   "short": "Maddi paylaşımlarda şeffaf olmak zihnini fazlasıyla rahatlatır.",
+   "text": "Başkalarıyla ortak yürüttüğün bütçe veya harcamaları gözden geçirmek isteyebilirsin. Ay'ın Kova burcundaki hareketi, finansal yükümlülükleri daha nesnel bir gözle değerlendirmeni sağlıyor. Venüs ile gerçekleşen destekleyici görünüm, çalışma arkadaşlarınla iş bölümü yaparken uzlaşmayı kolaylaştırır. Kafandaki soru işaretlerini ertelemek yerine açıkça konuşmayı tercih etmelisin.",
+   "motivation": "Belirsizliği giderip huzuru seç.",
+   "basis": "Ay'ın 8. evde Kova'da yer alarak 6. evdeki Venüs ile sekstil açı kurması."
+  },
+  "aslan": {
+   "focus": "İkili Anlayış",
+   "short": "Karşındaki insanlarla kurduğun temasta nezaket ve açıklık güven tazeleyecek.",
+   "text": "Birebir ilişkilerinde karşı tarafın duygu ve düşüncelerine alan açmak aranızdaki ahengi güçlendirebilir. Sanatsal ya da keyif veren ortak uğraşlar sayesinde iletişiminizdeki gerginlikler yerini yapıcı bir ortama bırakıyor. Sosyal çevrende seni destekleyen kişilerin varlığıyla geleceğe daha rahat odaklanabilirsin. Karşındakini kesintiye uğratmadan dinlemek bugün ilişkilerine derinlik katacaktır.",
+   "motivation": "Nezaket ahengi büyütür.",
+   "basis": "7. evdeki Ay'ın 5. evdeki Venüs ile yaptığı altmışlık açı."
+  },
+  "basak": {
+   "focus": "Çalışma Temposu",
+   "short": "Günlük işlerini toparlarken üretkenliğini pratik yöntemlerle destekle.",
+   "text": "Masanda biriken görevleri sıraya dizmek ve çalışma alanını düzenlemek zihnini berraklaştırabilir. Hane içindeki huzurlu atmosfer, gündelik koşturmacanın getirdiği yorgunluğu hafifletmeye yardımcı oluyor. Bedeninin ihtiyaçlarına kulak vererek dinlenme aralıklarını atlamamaya özen göstermelisin. Bugün yarım kalan bir evrak işini nihayete erdirmeyi dene.",
+   "motivation": "Düzenli akış zihni ferahlatır.",
+   "basis": "6. evdeki Ay'ın 10. evdeki Uranüs ile üçgen açısı."
+  },
+  "terazi": {
+   "focus": "Yaratıcı İlham",
+   "short": "Keyif aldığın hobilerine vakit ayırmak yaşama sevincini canlandırabilir.",
+   "text": "Zihnindeki parlak fikirleri somutlaştırmak ve sanatsal taraflarını beslemek için elverişli koşullar var. Yakın çevrenle geliştireceğin samimi ve yapıcı diyaloglar sayesinde günün akışı daha hafif geçebilir. Eğlenceli bir projeye adım atarken gerçekçi sınırları da göz ardı etmemeye dikkat etmelisin. Kendine sadece sevdiğin şeylerle ilgilenebileceğin kısa bir zaman dilimi yarat.",
+   "motivation": "İlhamla beslenen neşe tazelenir.",
+   "basis": "5. evdeki Ay'ın 3. evdeki Venüs ile kurduğu sekstil açı."
+  },
+  "akrep": {
+   "focus": "Hane Sükuneti",
+   "short": "Ev ortamında huzuru bulmak ve iç dengeni tazelemek için sakin kal.",
+   "text": "Yaşam alanındaki ufak değişiklikler ve dingin bir ortam, günün karmaşasından sıyrılmanı kolaylaştırabilir. Kendi kaynaklarını koruma arzusuyla hareket ederken aile fertlerinin taleplerine karşı anlayışlı olmak fayda sağlayacaktır. İç dünyanda biriktirdiğin gereksiz kuruntuları geride bırakmak için elverişli bir zemin yakalayabilirsin. Evinde kendine ait sessiz bir köşe oluşturup dinlenmeye çekil.",
+   "motivation": "Huzurlu köşe dinginlik aşılar.",
+   "basis": "4. evdeki Ay'ın 2. evdeki Venüs ile oluşturduğu altmışlık açı."
+  },
+  "yay": {
+   "focus": "Yaratıcı İfade",
+   "short": "Zihnindeki parlak düşünceleri çevrenle paylaşmaktan çekinme.",
+   "text": "Burcunda parıldayan Venüs, yaratıcı yönünü ve çekiciliğini artırırken çevrene neşe saçmanı sağlıyor. Kova'daki Ay ile Venüs'ün oluşturduğu sekstil bağ, kardeşler veya yakın dostlarla yapıcı konuşmaların kapısını aralıyor. Neptün'ün sunduğu ilham sayesinde sanatsal ya da edebi çalışmalarında verim yakalayabilirsin. Kafandaki projeyi yazıya dökerek somutlaştırabilirsin.",
+   "motivation": "İçindeki ilhamı sözünle taçlandır.",
+   "basis": "Yay burcundaki Venüs'ün 3. evdeki Ay ile sekstil ve 5. evdeki Neptün ile üçgen açısı."
+  },
+  "oglak": {
+   "focus": "Kaynak Yönetimi",
+   "short": "Maddi dengelerini korumak ve güvenli adımlar atmak adına uygun bir gün.",
+   "text": "Sahip olduğun imkanları doğru yönetmek ve bütçeni kontrol altına almak bugün önceliğin haline gelebilir. İçsel dünyanda oluşturduğun sakinlik, harcamalar konusundaki kararlarını çok daha makul kılacaktır. Günlük koşturmacanın getirdiği ani masraflara karşı hazırlıklı ve temkinli duruşunu korumalısın. Cüzdanındaki gereksiz abonelik veya harcamaları gözden geçirerek işe başla.",
+   "motivation": "Sağduyulu hesap emniyet sağlar.",
+   "basis": "2. evdeki Ay'ın 4. evdeki Satürn ile kurduğu altmışlık açı."
+  },
+  "kova": {
+   "focus": "Bireysel Yenilenme",
+   "short": "Kendi isteklerine odaklanabilir, yaratıcı enerjini rahatça yansıtabilirsin.",
+   "text": "Güneşin gölgesinden sıyrılıp kendi burcunda ilerleyen Ay ile birlikte adımlarını daha net atmaya başlıyorsun. Sosyal çevrenden gelen zarif destekler, bireysel projelerine olan inancını güçlendirebilir. Alışılmışın dışındaki fikirlerini mantık süzgecinden geçirerek çevrendekilerle paylaşmaktan çekinme. Kendine bir iyilik yapıp ertelediğin kişisel bir bakım veya dinlenme planını uygula.",
+   "motivation": "Özgün duruş ışığını parlatır.",
+   "basis": "Ay'ın Kova burcuna geçişi ve Venüs ile sekstil açısı."
+  },
+  "balik": {
+   "focus": "İçsel Arınma",
+   "short": "Zihnini dinlendirmek ve iç sesine kulak vermek sana derin bir dinginlik katacak.",
+   "text": "Dış dünyanın temposundan bir adım geri çekilerek kendi kabuğunda kalmak bugün sana iyi gelebilir. Mesleki hedeflerine dair beslediğin zarif hayaller, arka planda yürüttüğün planlarla daha sağlam bir çerçeve kazanıyor. Sezgilerinin getirdiği farkındalıkları mantığınla harmanladığında belirsizlikler dağılacaktır. Günün sonunda teknolojik aletlerden uzaklaşıp sadece kendi düşüncelerini dinle.",
+   "motivation": "Sessiz farkındalık yolu ışıtır.",
+   "basis": "12. evdeki Ay'ın 10. evdeki Venüs ile kurduğu altmışlık açı."
+  }
+ }
+}

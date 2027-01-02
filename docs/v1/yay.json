@@ -1,33 +1,8 @@
 {
  "sign": "yay",
  "name": "Yay",
- "updated": "2027-01-01T20:20:47+03:00",
+ "updated": "2027-01-02T05:06:31+03:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "focus": "Kariyer Kazanımları",
-   "short": "Mesleğinde gösterdiğin özenli tutum maddi gücünü sağlamlaştırmaya yarıyor.",
-   "text": "Kariyerinde sergilediğin disiplinli çalışma, gelirlerini ve özgüvenini gözle görülür biçimde güçlendiriyor. 10. evindeki Mars'ın getirdiği ayrıntılı çalışma azmi, 2. evindeki Güneş ile üçgen açı oluşturarak emeklerinin karşılığını somutlaştırmana yardım ediyor. Keyfi harcamalar veya hobiler konusundaki Satürn karesi ise bütçeni sınayabilir. Hesabını bilerek ilerlemek sana büyük bir güvence kazandırır.",
-   "motivation": "Sebatla işlenen emek değerlenir.",
-   "basis": "2. evdeki Güneş ile 10. evdeki Mars arasındaki üçgen açı tam oluyor.",
-   "sky_events": [
-    "Güneş ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Merkür ile Satürn arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 9°41'",
-    "Ay Terazi'de 16°38'",
-    "Merkür Oğlak'ta 8°54'",
-    "Venüs Akrep'te 22°51'",
-    "Mars Başak'ta 9°47'",
-    "Jüpiter Aslan'da 26°28' ℞",
-    "Satürn Koç'ta 8°18'",
-    "Uranüs İkizler'de 2°19' ℞",
-    "Neptün Koç'ta 1°42'",
-    "Plüton Kova'da 4°19'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2027-01-01",
    "focus": "Mesleki Kazanç",
@@ -228,6 +203,35 @@
     "Uranüs İkizler'de 2°05' ℞",
     "Neptün Koç'ta 1°49'",
     "Plüton Kova'da 4°34'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-09",
+   "focus": "Yaratıcı İfade",
+   "short": "Zihnindeki parlak düşünceleri çevrenle paylaşmaktan çekinme.",
+   "text": "Burcunda parıldayan Venüs, yaratıcı yönünü ve çekiciliğini artırırken çevrene neşe saçmanı sağlıyor. Kova'daki Ay ile Venüs'ün oluşturduğu sekstil bağ, kardeşler veya yakın dostlarla yapıcı konuşmaların kapısını aralıyor. Neptün'ün sunduğu ilham sayesinde sanatsal ya da edebi çalışmalarında verim yakalayabilirsin. Kafandaki projeyi yazıya dökerek somutlaştırabilirsin.",
+   "motivation": "İçindeki ilhamı sözünle taçlandır.",
+   "basis": "Yay burcundaki Venüs'ün 3. evdeki Ay ile sekstil ve 5. evdeki Neptün ile üçgen açısı.",
+   "sky_events": [
+    "Ay bugün Kova'ya geçiyor.",
+    "Venüs ile Neptün arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 18°51'",
+    "Ay Kova'da 5°20'",
+    "Merkür Oğlak'ta 23°32'",
+    "Venüs Yay'da 2°06'",
+    "Mars Başak'ta 10°25'",
+    "Jüpiter Aslan'da 25°49' ℞",
+    "Satürn Koç'ta 8°42'",
+    "Uranüs İkizler'de 2°04' ℞",
+    "Neptün Koç'ta 1°49'",
+    "Plüton Kova'da 4°36'"
    ],
    "moon_phase": "Yeniay"
   }

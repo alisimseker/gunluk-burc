@@ -1,33 +1,8 @@
 {
  "sign": "kova",
  "name": "Kova",
- "updated": "2027-01-01T20:20:47+03:00",
+ "updated": "2027-01-02T05:06:31+03:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "focus": "Bilinçaltı Dönüşümü",
-   "short": "Gözden ırak yürüttüğün işleri toparlamak içsel yüklerinden arındırıyor.",
-   "text": "Maddi ya da manevi borçları kapatmak, arka planda biriken pürüzleri temizlemek adına güçlü bir iradeye sahipsin. 8. evindeki Mars'ın dönüştürücü kuvveti, 12. evindeki Güneş ile kenetlenerek seni içsel bir arınmaya ve rahatlamaya götürüyor. Yakın çevrenle iletişimde çıkabilecek sert ifadelere karşı 3. evindeki Satürn uyarıda bulunuyor. Yanlış anlamalara mahal vermemek için sözlerini berrak tut.",
-   "motivation": "İçsel arınış berraklık kazandırır.",
-   "basis": "12. evdeki Güneş ile 8. evdeki Mars üçgen açısı tam olarak bağlanıyor.",
-   "sky_events": [
-    "Güneş ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Merkür ile Satürn arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 9°41'",
-    "Ay Terazi'de 16°38'",
-    "Merkür Oğlak'ta 8°54'",
-    "Venüs Akrep'te 22°51'",
-    "Mars Başak'ta 9°47'",
-    "Jüpiter Aslan'da 26°28' ℞",
-    "Satürn Koç'ta 8°18'",
-    "Uranüs İkizler'de 2°19' ℞",
-    "Neptün Koç'ta 1°42'",
-    "Plüton Kova'da 4°19'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2027-01-01",
    "focus": "İçsel Muhasebe",
@@ -228,6 +203,35 @@
     "Uranüs İkizler'de 2°05' ℞",
     "Neptün Koç'ta 1°49'",
     "Plüton Kova'da 4°34'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-09",
+   "focus": "Bireysel Yenilenme",
+   "short": "Kendi isteklerine odaklanabilir, yaratıcı enerjini rahatça yansıtabilirsin.",
+   "text": "Güneşin gölgesinden sıyrılıp kendi burcunda ilerleyen Ay ile birlikte adımlarını daha net atmaya başlıyorsun. Sosyal çevrenden gelen zarif destekler, bireysel projelerine olan inancını güçlendirebilir. Alışılmışın dışındaki fikirlerini mantık süzgecinden geçirerek çevrendekilerle paylaşmaktan çekinme. Kendine bir iyilik yapıp ertelediğin kişisel bir bakım veya dinlenme planını uygula.",
+   "motivation": "Özgün duruş ışığını parlatır.",
+   "basis": "Ay'ın Kova burcuna geçişi ve Venüs ile sekstil açısı.",
+   "sky_events": [
+    "Ay bugün Kova'ya geçiyor.",
+    "Venüs ile Neptün arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 18°51'",
+    "Ay Kova'da 5°20'",
+    "Merkür Oğlak'ta 23°32'",
+    "Venüs Yay'da 2°06'",
+    "Mars Başak'ta 10°25'",
+    "Jüpiter Aslan'da 25°49' ℞",
+    "Satürn Koç'ta 8°42'",
+    "Uranüs İkizler'de 2°04' ℞",
+    "Neptün Koç'ta 1°49'",
+    "Plüton Kova'da 4°36'"
    ],
    "moon_phase": "Yeniay"
   }

@@ -1,33 +1,8 @@
 {
  "sign": "koc",
  "name": "Koç",
- "updated": "2027-01-01T20:20:47+03:00",
+ "updated": "2027-01-02T05:06:31+03:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "focus": "Görev Dağılımı",
-   "short": "İş ortamındaki pratik adımların mesleki hedeflerine ivme kazandırıyor.",
-   "text": "Mesleki alanda aldığın sorumluluklar ile rutin işlerin kusursuz bir uyum yakalıyor. 6. evindeki Mars'ın getirdiği titizlik, üstlendiğin projeleri hızla toparlamana yardım edecek. Ancak kendi burcundaki Satürn ile Merkür arasındaki sert açı, üstlerinle konuşurken aceleci çıkışlardan kaçınman gerektiğini gösteriyor. Fikirlerini savunurken sabırlı ve somut verilere dayalı bir tutum sergile.",
-   "motivation": "Sakin duruş engeli eritmeye yeter.",
-   "basis": "10. evdeki Güneş ile 6. evdeki Mars arasındaki üçgen açı kesinleşiyor.",
-   "sky_events": [
-    "Güneş ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Merkür ile Satürn arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 9°41'",
-    "Ay Terazi'de 16°38'",
-    "Merkür Oğlak'ta 8°54'",
-    "Venüs Akrep'te 22°51'",
-    "Mars Başak'ta 9°47'",
-    "Jüpiter Aslan'da 26°28' ℞",
-    "Satürn Koç'ta 8°18'",
-    "Uranüs İkizler'de 2°19' ℞",
-    "Neptün Koç'ta 1°42'",
-    "Plüton Kova'da 4°19'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2027-01-01",
    "focus": "Kariyer Stratejisi",
@@ -228,6 +203,35 @@
     "Uranüs İkizler'de 2°05' ℞",
     "Neptün Koç'ta 1°49'",
     "Plüton Kova'da 4°34'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-09",
+   "focus": "Grup Çalışmaları",
+   "short": "Arkadaş grubunla fikir alışverişi yapmak hedeflerini berraklaştırabilir.",
+   "text": "Sosyal çevrenle kurduğun bağlar günün akışını hareketlendiriyor. Ay'ın Kova burcuna gelişiyle beraber, dost meclislerinde yeni projeler tartışabilirsin. Kendi burcundaki Satürn'den destek alan bu yerleşim, hayallerini gerçekçi temellere oturtman için zemin hazırlıyor. Bencil davranmak yerine ortak çıkarları gözetmek sana güç kazandıracaktır.",
+   "motivation": "Fikrini cesaretle topluluğa aç.",
+   "basis": "Ay'ın 11. evde Kova'da bulunup Koç'taki Satürn ile sekstil açı kurması.",
+   "sky_events": [
+    "Ay bugün Kova'ya geçiyor.",
+    "Venüs ile Neptün arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 18°51'",
+    "Ay Kova'da 5°20'",
+    "Merkür Oğlak'ta 23°32'",
+    "Venüs Yay'da 2°06'",
+    "Mars Başak'ta 10°25'",
+    "Jüpiter Aslan'da 25°49' ℞",
+    "Satürn Koç'ta 8°42'",
+    "Uranüs İkizler'de 2°04' ℞",
+    "Neptün Koç'ta 1°49'",
+    "Plüton Kova'da 4°36'"
    ],
    "moon_phase": "Yeniay"
   }

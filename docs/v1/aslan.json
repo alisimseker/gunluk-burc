@@ -1,33 +1,8 @@
 {
  "sign": "aslan",
  "name": "Aslan",
- "updated": "2027-01-01T20:20:47+03:00",
+ "updated": "2027-01-02T05:06:31+03:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "focus": "Bütçe ve Emek",
-   "short": "Günlük emeğinin somut kazanca dönüşmesi motivasyonunu yukarılara taşıyor.",
-   "text": "Çalışma hayatında sergilediğin özen ve dikkat, doğrudan maddi kazanımlarına yansıyor. 2. evindeki Mars'ın ayrıntıcı hesabı, 6. evindeki Güneş'in aydınlığıyla birleşip kaynaklarını çok daha verimli değerlendirmene zemin hazırlıyor. Uzak planlar veya resmi evraklarla ilgili Satürn karesi bazı gecikmelere işaret edebilir. Ayrıntıları aceleye getirmeden kontrol etmen olası aksaklıkları peşinen önler.",
-   "motivation": "Sorumlu adımlar bereketi çağırır.",
-   "basis": "6. evdeki Güneş ile 2. evdeki Mars arasındaki üçgen açı gerçekleşiyor.",
-   "sky_events": [
-    "Güneş ile Mars arasında üçgen açısı bugün tam oluyor.",
-    "Merkür ile Satürn arasında kare açısı bugün tam oluyor."
-   ],
-   "sky_summary": [
-    "Güneş Oğlak'ta 9°41'",
-    "Ay Terazi'de 16°38'",
-    "Merkür Oğlak'ta 8°54'",
-    "Venüs Akrep'te 22°51'",
-    "Mars Başak'ta 9°47'",
-    "Jüpiter Aslan'da 26°28' ℞",
-    "Satürn Koç'ta 8°18'",
-    "Uranüs İkizler'de 2°19' ℞",
-    "Neptün Koç'ta 1°42'",
-    "Plüton Kova'da 4°19'"
-   ],
-   "moon_phase": "Son Dördün"
-  },
   {
    "date": "2027-01-01",
    "focus": "Emek ve Değer",
@@ -228,6 +203,35 @@
     "Uranüs İkizler'de 2°05' ℞",
     "Neptün Koç'ta 1°49'",
     "Plüton Kova'da 4°34'"
+   ],
+   "moon_phase": "Yeniay"
+  },
+  {
+   "date": "2027-01-09",
+   "focus": "İkili Anlayış",
+   "short": "Karşındaki insanlarla kurduğun temasta nezaket ve açıklık güven tazeleyecek.",
+   "text": "Birebir ilişkilerinde karşı tarafın duygu ve düşüncelerine alan açmak aranızdaki ahengi güçlendirebilir. Sanatsal ya da keyif veren ortak uğraşlar sayesinde iletişiminizdeki gerginlikler yerini yapıcı bir ortama bırakıyor. Sosyal çevrende seni destekleyen kişilerin varlığıyla geleceğe daha rahat odaklanabilirsin. Karşındakini kesintiye uğratmadan dinlemek bugün ilişkilerine derinlik katacaktır.",
+   "motivation": "Nezaket ahengi büyütür.",
+   "basis": "7. evdeki Ay'ın 5. evdeki Venüs ile yaptığı altmışlık açı.",
+   "sky_events": [
+    "Ay bugün Kova'ya geçiyor.",
+    "Venüs ile Neptün arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Venüs arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Uranüs arasında üçgen açısı bugün tam oluyor.",
+    "Ay ile Satürn arasında altmışlık (sekstil) açısı bugün tam oluyor.",
+    "Ay ile Neptün arasında altmışlık (sekstil) açısı bugün tam oluyor."
+   ],
+   "sky_summary": [
+    "Güneş Oğlak'ta 18°51'",
+    "Ay Kova'da 5°20'",
+    "Merkür Oğlak'ta 23°32'",
+    "Venüs Yay'da 2°06'",
+    "Mars Başak'ta 10°25'",
+    "Jüpiter Aslan'da 25°49' ℞",
+    "Satürn Koç'ta 8°42'",
+    "Uranüs İkizler'de 2°04' ℞",
+    "Neptün Koç'ta 1°49'",
+    "Plüton Kova'da 4°36'"
    ],
    "moon_phase": "Yeniay"
   }
